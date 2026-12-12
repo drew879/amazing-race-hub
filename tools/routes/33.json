@@ -1,0 +1,124 @@
+{
+ "season": 33,
+ "start": {
+  "place": "Teams' home cities",
+  "country": "United States",
+  "lat": 39.8,
+  "lon": -98.6,
+  "venue": "Teams' homes (no starting line)",
+  "wiki": "",
+  "note": "Teams set off from their own homes; the point is the middle of the contiguous United States."
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "London",
+   "country": "England",
+   "lat": 51.496,
+   "lon": -0.176,
+   "venue": "Natural History Museum",
+   "wiki": "Natural History Museum, London",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "London",
+   "country": "England",
+   "lat": 51.523,
+   "lon": -0.124,
+   "venue": "Russell Square Metro Station - double-decker bus",
+   "wiki": "Russell Square tube station",
+   "note": "Pit Stop with no elimination; teams continued racing next leg."
+  },
+  {
+   "leg": 3,
+   "place": "Glasgow",
+   "country": "Scotland",
+   "lat": 55.872,
+   "lon": -4.288,
+   "venue": "University of Glasgow Cloisters",
+   "wiki": "University of Glasgow",
+   "note": "Filming suspended (COVID) after this leg; race resumed in St. Gallen after a long break."
+  },
+  {
+   "leg": 4,
+   "place": "Altstätten",
+   "country": "Switzerland",
+   "lat": 47.378,
+   "lon": 9.548,
+   "venue": "Marktgasse",
+   "wiki": "Altstätten",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Lugano",
+   "country": "Switzerland",
+   "lat": 46.004,
+   "lon": 8.957,
+   "venue": "Parco Ciani",
+   "wiki": "Lugano",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Giuncaggio, Corsica",
+   "country": "France",
+   "lat": 42.17,
+   "lon": 9.3,
+   "venue": "Camping Ernella (Cardiccia Dam)",
+   "wiki": "Giuncaggio",
+   "note": "Coordinates approximate (village centre); venue is a campsite near Cardiccia Dam in Corsica."
+  },
+  {
+   "leg": 7,
+   "place": "Bonifacio, Corsica",
+   "country": "France",
+   "lat": 41.386,
+   "lon": 9.158,
+   "venue": "Bonifacio Cliffs",
+   "wiki": "Bonifacio",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Nea Kallikrateia",
+   "country": "Greece",
+   "lat": 40.311,
+   "lon": 23.06,
+   "venue": "Nea Kallikrateia Pier",
+   "wiki": "Kallikrateia",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Thessaloniki",
+   "country": "Greece",
+   "lat": 40.626,
+   "lon": 22.948,
+   "venue": "White Tower of Thessaloniki",
+   "wiki": "White Tower of Thessaloniki",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Cabo Espichel",
+   "country": "Portugal",
+   "lat": 38.416,
+   "lon": -9.215,
+   "venue": "Farol de Cabo Espichel",
+   "wiki": "Cape Espichel Lighthouse",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Carson, California",
+   "country": "United States",
+   "lat": 33.864,
+   "lon": -118.261,
+   "venue": "Dignity Health Sports Park - Soccer Stadium",
+   "wiki": "Dignity Health Sports Park",
+   "note": ""
+  }
+ ]
+}

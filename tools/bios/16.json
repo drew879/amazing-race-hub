@@ -1,0 +1,203 @@
+{
+ "season": 16,
+ "teams": [
+  {
+   "id": "s16-dan-jordan",
+   "members": [
+    {
+     "name": "Dan",
+     "agePublished": 24,
+     "hometown": "Barrington, Rhode Island",
+     "occupation": "Financial advisor"
+    },
+    {
+     "name": "Jordan",
+     "agePublished": 22,
+     "hometown": "Barrington, Rhode Island",
+     "occupation": "Strategic consultant"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-jet-cord",
+   "members": [
+    {
+     "name": "Jet",
+     "agePublished": 30,
+     "hometown": "Ada, Oklahoma",
+     "occupation": "Cowboy"
+    },
+    {
+     "name": "Cord",
+     "agePublished": 29,
+     "hometown": "Tupelo, Oklahoma",
+     "occupation": "Professional bull rider"
+    }
+   ],
+   "note": "Jet: profile says Cowboy, infobox says Rancher; used profile."
+  },
+  {
+   "id": "s16-brent-caite",
+   "members": [
+    {
+     "name": "Brent",
+     "agePublished": 28,
+     "hometown": "Columbia, South Carolina",
+     "occupation": "Model"
+    },
+    {
+     "name": "Caite",
+     "agePublished": 20,
+     "hometown": "Lexington, South Carolina",
+     "occupation": "Model"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-louie-michael",
+   "members": [
+    {
+     "name": "Louie",
+     "agePublished": 47,
+     "hometown": "Providence, Rhode Island",
+     "occupation": "Undercover detective"
+    },
+    {
+     "name": "Michael",
+     "agePublished": 45,
+     "hometown": "Providence, Rhode Island",
+     "occupation": "Undercover detective"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-carol-brandy",
+   "members": [
+    {
+     "name": "Carol",
+     "agePublished": 47,
+     "hometown": "Los Angeles, California",
+     "occupation": "Consultant"
+    },
+    {
+     "name": "Brandy",
+     "agePublished": 40,
+     "hometown": "Los Angeles, California",
+     "occupation": "Actress"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-steve-allie",
+   "members": [
+    {
+     "name": "Steve",
+     "agePublished": 57,
+     "hometown": "Encinitas, California",
+     "occupation": "Professional baseball coach"
+    },
+    {
+     "name": "Allie",
+     "agePublished": 23,
+     "hometown": "Encinitas, California",
+     "occupation": "Marketing"
+    }
+   ],
+   "note": "Infobox misspells hometown 'Encinatas'; profile spelling used."
+  },
+  {
+   "id": "s16-jordan-jeff",
+   "members": [
+    {
+     "name": "Jordan",
+     "agePublished": 22,
+     "hometown": "Charlotte, North Carolina",
+     "occupation": "Receptionist"
+    },
+    {
+     "name": "Jeff",
+     "agePublished": 31,
+     "hometown": "Norridge, Illinois",
+     "occupation": "Salesman"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-joe-heidi",
+   "members": [
+    {
+     "name": "Joe",
+     "agePublished": 42,
+     "hometown": "El Segundo, California",
+     "occupation": "Software sales executive"
+    },
+    {
+     "name": "Heidi",
+     "agePublished": 37,
+     "hometown": "El Segundo, California",
+     "occupation": "Homemaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-monique-shawne",
+   "members": [
+    {
+     "name": "Monique",
+     "agePublished": 39,
+     "hometown": "West Orange, New Jersey",
+     "occupation": "Attorney"
+    },
+    {
+     "name": "Shawne",
+     "agePublished": 39,
+     "hometown": "Bowie, Maryland",
+     "occupation": "Attorney"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s16-jody-shannon",
+   "members": [
+    {
+     "name": "Jody",
+     "agePublished": 71,
+     "hometown": "Round Rock, Texas",
+     "occupation": "Personal trainer"
+    },
+    {
+     "name": "Shannon",
+     "agePublished": 22,
+     "hometown": "Georgetown, Texas",
+     "occupation": "Healthcare contract analyst"
+    }
+   ],
+   "note": "Shannon's title shortened from 'Healthcare Outreach Contract Analyst'."
+  },
+  {
+   "id": "s16-dana-adrian",
+   "members": [
+    {
+     "name": "Dana",
+     "agePublished": 39,
+     "hometown": "Arlington, Texas",
+     "occupation": "Medical sales"
+    },
+    {
+     "name": "Adrian",
+     "agePublished": 40,
+     "hometown": "Arlington, Texas",
+     "occupation": "Market manager"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

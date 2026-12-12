@@ -1,0 +1,144 @@
+{
+ "season": 2,
+ "start": {
+  "place": "Pahrump, Nevada",
+  "country": "United States",
+  "lat": 36.208,
+  "lon": -115.984,
+  "venue": "Pahrump Valley",
+  "wiki": "Pahrump, Nevada",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Rio de Janeiro",
+   "country": "Brazil",
+   "lat": -22.945,
+   "lon": -43.165,
+   "venue": "Urca Beach / Guanabara Bay - Tocorimé",
+   "wiki": "Rio de Janeiro",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Iguaçu National Park",
+   "country": "Brazil",
+   "lat": -25.68,
+   "lon": -54.44,
+   "venue": "Trilha das Bananeiras - Jungle Camp",
+   "wiki": "Iguaçu National Park",
+   "note": "Exact jungle camp location unknown; park-level coordinates."
+  },
+  {
+   "leg": 3,
+   "place": "Stellenbosch",
+   "country": "South Africa",
+   "lat": -33.95,
+   "lon": 18.88,
+   "venue": "Lanzerac Manor",
+   "wiki": "Stellenbosch",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Khomas Region",
+   "country": "Namibia",
+   "lat": -22.6,
+   "lon": 17.1,
+   "venue": "Amani Lodge",
+   "wiki": "Khomas Region",
+   "note": "Amani Lodge is somewhere in Khomas Region near Windhoek; coordinates approximate (near Windhoek)."
+  },
+  {
+   "leg": 5,
+   "place": "Amphawa",
+   "country": "Thailand",
+   "lat": 13.43,
+   "lon": 99.96,
+   "venue": "Ban Plai Pong Pang",
+   "wiki": "Amphawa",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Chiang Dao",
+   "country": "Thailand",
+   "lat": 19.37,
+   "lon": 98.97,
+   "venue": "Karen Village",
+   "wiki": "Chiang Dao District",
+   "note": "Exact village unknown; district-level coordinates."
+  },
+  {
+   "leg": 7,
+   "place": "Hong Kong",
+   "country": "China",
+   "lat": 22.29,
+   "lon": 114.17,
+   "venue": "Victoria Harbour - Duk Ling",
+   "wiki": "Victoria Harbour",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Sydney",
+   "country": "Australia",
+   "lat": -33.86,
+   "lon": 151.209,
+   "venue": "Museum of Contemporary Art",
+   "wiki": "Museum of Contemporary Art Australia",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Breakaways, Coober Pedy",
+   "country": "Australia",
+   "lat": -29.0,
+   "lon": 134.77,
+   "venue": "Aboriginal Camp, Breakaways National Park",
+   "wiki": "Kanku-Breakaways Conservation Park",
+   "note": "Coordinates approximate (Breakaways near Coober Pedy, South Australia)."
+  },
+  {
+   "leg": 10,
+   "place": "Mount Somers",
+   "country": "New Zealand",
+   "lat": -43.71,
+   "lon": 171.4,
+   "venue": "Inverary Sheep Station",
+   "wiki": "Mount Somers",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Auckland",
+   "country": "New Zealand",
+   "lat": -37.03,
+   "lon": 174.97,
+   "venue": "Ardmore Airport - Warbirds Hangar",
+   "wiki": "Ardmore Airport (New Zealand)",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Kaupo, Hawaii",
+   "country": "United States",
+   "lat": 20.63,
+   "lon": -156.12,
+   "venue": "Huialoha Church",
+   "wiki": "Kaupo, Hawaii",
+   "note": "Wikipedia names the place Mokulau (Kaupo, Maui); coordinates approximate for Huialoha Church."
+  },
+  {
+   "leg": 13,
+   "place": "Sausalito, California",
+   "country": "United States",
+   "lat": 37.833,
+   "lon": -122.48,
+   "venue": "East Fort Baker",
+   "wiki": "Fort Baker",
+   "note": ""
+  }
+ ]
+}

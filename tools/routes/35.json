@@ -1,0 +1,133 @@
+{
+ "season": 35,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.134,
+  "lon": -118.321,
+  "venue": "Griffith Park - Hollywood Sign",
+  "wiki": "Griffith Park"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Nonthaburi",
+   "country": "Thailand",
+   "lat": 13.86,
+   "lon": 100.49,
+   "venue": "Wat Chaloem Phra Kiat Worawihan",
+   "wiki": "Wat Chaloem Phra Kiat Worawihan",
+   "note": "Temple coordinates approximate."
+  },
+  {
+   "leg": 2,
+   "place": "Sam Phran",
+   "country": "Thailand",
+   "lat": 13.721,
+   "lon": 100.273,
+   "venue": "Suan Sampran",
+   "wiki": "Sam Phran District",
+   "note": "Venue coordinates from memory (Rose Garden, Nakhon Pathom province)."
+  },
+  {
+   "leg": 3,
+   "place": "Cần Thơ",
+   "country": "Vietnam",
+   "lat": 10.02,
+   "lon": 105.77,
+   "venue": "Trúc Lâm Phương Nam Zen Monastery",
+   "wiki": "Cần Thơ",
+   "note": "Pit Stop with no elimination; teams continued racing. Monastery coordinates approximate."
+  },
+  {
+   "leg": 4,
+   "place": "Cần Thơ",
+   "country": "Vietnam",
+   "lat": 10.03,
+   "lon": 105.78,
+   "venue": "Hùng King Temple",
+   "wiki": "Cần Thơ",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Jaipur",
+   "country": "India",
+   "lat": 26.977,
+   "lon": 75.846,
+   "venue": "Gatore Ki Chhatriyan",
+   "wiki": "Jaipur",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Jaipur",
+   "country": "India",
+   "lat": 26.924,
+   "lon": 75.827,
+   "venue": "Badi Chaupar",
+   "wiki": "Badi Chaupar",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Cologne",
+   "country": "Germany",
+   "lat": 50.93,
+   "lon": 6.964,
+   "venue": "Schokoladenmuseum",
+   "wiki": "Cologne",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Ljubljana",
+   "country": "Slovenia",
+   "lat": 46.051,
+   "lon": 14.512,
+   "venue": "Dragon Bridge",
+   "wiki": "Ljubljana",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Socerb",
+   "country": "Slovenia",
+   "lat": 45.597,
+   "lon": 13.879,
+   "venue": "Socerb Castle",
+   "wiki": "Socerb",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Stockholm",
+   "country": "Sweden",
+   "lat": 59.327,
+   "lon": 18.071,
+   "venue": "Strömparterren",
+   "wiki": "Stockholm",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Dublin",
+   "country": "Ireland",
+   "lat": 53.34,
+   "lon": -6.271,
+   "venue": "St Patrick's Cathedral",
+   "wiki": "Dublin",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Redmond, Washington",
+   "country": "United States",
+   "lat": 47.667,
+   "lon": -122.115,
+   "venue": "Clise Mansion",
+   "wiki": "Redmond, Washington",
+   "note": "Clise Mansion is in Marymoor Park; coordinates approximate."
+  }
+ ]
+}

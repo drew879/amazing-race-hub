@@ -1,0 +1,38 @@
+{
+  "season": 28,
+  "teams": [
+    {"id": "s28-dana-matt", "members": [
+      {"name": "Dana", "agePublished": 29, "hometown": "Brooklyn, New York", "occupation": "Professional dancer"},
+      {"name": "Matt", "agePublished": 30, "hometown": "Charlottesville, Virginia", "occupation": "Choreographer"}], "note": ""},
+    {"id": "s28-sheri-cole", "members": [
+      {"name": "Sheri", "agePublished": 45, "hometown": "Enterprise, Alabama", "occupation": "Stay-at-home mom"},
+      {"name": "Cole", "agePublished": 19, "hometown": "Troy, Alabama", "occupation": "College student"}], "note": ""},
+    {"id": "s28-tyler-korey", "members": [
+      {"name": "Tyler", "agePublished": 26, "hometown": "Jackson, Michigan", "occupation": "Online video personality"},
+      {"name": "Korey", "agePublished": 30, "hometown": "Jackson, Michigan", "occupation": "Content producer"}], "note": "Profile gives Jackson, Michigan as hometown for both; infobox lists Los Angeles (Tyler) and San Francisco (Korey) as residences."},
+    {"id": "s28-burnie-ashley", "members": [
+      {"name": "Burnie", "agePublished": 42, "hometown": "Austin, Texas", "occupation": "Filmmaker and gamer"},
+      {"name": "Ashley", "agePublished": 33, "hometown": "Austin, Texas", "occupation": "Executive producer"}], "note": ""},
+    {"id": "s28-brodie-kurt", "members": [
+      {"name": "Brodie", "agePublished": 28, "hometown": "Jacksonville, Florida", "occupation": "Social media creator"},
+      {"name": "Kurt", "agePublished": 30, "hometown": "Westport, Connecticut", "occupation": "National account sales manager"}], "note": "Profile lists Kurt first; ages assigned by name."},
+    {"id": "s28-zach-rachel", "members": [
+      {"name": "Zach", "agePublished": 25, "hometown": "Portland, Oregon", "occupation": "Filmmaker"},
+      {"name": "Rachel", "agePublished": 25, "hometown": "McHenry, Illinois", "occupation": "Self-employed"}], "note": ""},
+    {"id": "s28-scott-blair", "members": [
+      {"name": "Scott", "agePublished": 58, "hometown": "Kingsport, Tennessee", "occupation": "Medical group president and CEO"},
+      {"name": "Blair", "agePublished": 22, "hometown": "Kingsport, Tennessee", "occupation": "YouTuber beauty guru"}], "note": ""},
+    {"id": "s28-erin-joslyn", "members": [
+      {"name": "Erin", "agePublished": 31, "hometown": "St. Pauls, North Carolina", "occupation": "Producer and host"},
+      {"name": "Joslyn", "agePublished": 33, "hometown": "Downey, California", "occupation": "Executive producer and host"}], "note": ""},
+    {"id": "s28-brittany-jessica", "members": [
+      {"name": "Brittany", "agePublished": 26, "hometown": "Fort Lauderdale, Florida", "occupation": "Professional model"},
+      {"name": "Jessica", "agePublished": 28, "hometown": "Oskaloosa, Iowa", "occupation": "Professional model"}], "note": "Profile lists Jessica first; ages assigned by name."},
+    {"id": "s28-darius-cameron", "members": [
+      {"name": "Darius", "agePublished": 22, "hometown": "Memphis, Tennessee", "occupation": "Social media entrepreneur"},
+      {"name": "Cameron", "agePublished": 19, "hometown": "Memphis, Tennessee", "occupation": "Social media entrepreneur"}], "note": "Cameron's occupation given only as 'Social Media'; assumed same as Darius per infobox shared value."},
+    {"id": "s28-marty-hagan", "members": [
+      {"name": "Marty", "agePublished": 51, "hometown": "McKinney, Texas", "occupation": "Flight attendant"},
+      {"name": "Hagan", "agePublished": 22, "hometown": "Dallas, Texas", "occupation": "Sports entertainer and model"}], "note": "Marty: profile hometown is Lubbock, Texas, but she lives in McKinney; used current residence."}
+  ]
+}

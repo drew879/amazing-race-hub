@@ -1,0 +1,144 @@
+{
+ "season": 4,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.074,
+  "lon": -118.24,
+  "venue": "Dodger Stadium",
+  "wiki": "Dodger Stadium",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Cortina d'Ampezzo",
+   "country": "Italy",
+   "lat": 46.54,
+   "lon": 12.14,
+   "venue": "Hotel Lajadira",
+   "wiki": "Cortina d'Ampezzo",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Venice",
+   "country": "Italy",
+   "lat": 45.43,
+   "lon": 12.33,
+   "venue": "Venetian Lagoon - Citta di Padova",
+   "wiki": "Venice",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Gmunden",
+   "country": "Austria",
+   "lat": 47.91,
+   "lon": 13.79,
+   "venue": "Schloss Ort",
+   "wiki": "Gmunden",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Saint-Rémy-de-Provence",
+   "country": "France",
+   "lat": 43.79,
+   "lon": 4.83,
+   "venue": "Château des Alpilles",
+   "wiki": "Saint-Rémy-de-Provence",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Muiden",
+   "country": "Netherlands",
+   "lat": 52.33,
+   "lon": 5.07,
+   "venue": "Muiden Castle",
+   "wiki": "Muiden",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Mumbai",
+   "country": "India",
+   "lat": 18.922,
+   "lon": 72.835,
+   "venue": "Gateway of India",
+   "wiki": "Gateway of India",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Alleppey",
+   "country": "India",
+   "lat": 9.5,
+   "lon": 76.34,
+   "venue": "Punnamada Lake - The Finishing Point",
+   "wiki": "Alappuzha",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Manukan Island, Kota Kinabalu",
+   "country": "Malaysia",
+   "lat": 5.97,
+   "lon": 115.99,
+   "venue": "Manukan Island, Tunku Abdul Rahman National Park",
+   "wiki": "Manukan Island",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Sepilok",
+   "country": "Malaysia",
+   "lat": 5.87,
+   "lon": 117.94,
+   "venue": "Sepilok Nature Resort",
+   "wiki": "Sepilok",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Seoul",
+   "country": "South Korea",
+   "lat": 37.58,
+   "lon": 126.977,
+   "venue": "Gyeongbokgung Palace - Geunjeongjeon Hall",
+   "wiki": "Gyeongbokgung",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Mooloolaba",
+   "country": "Australia",
+   "lat": -26.68,
+   "lon": 153.12,
+   "venue": "Mooloolaba Yacht Club",
+   "wiki": "Mooloolaba",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Ellis Beach",
+   "country": "Australia",
+   "lat": -16.74,
+   "lon": 145.68,
+   "venue": "Ellis Beach",
+   "wiki": "Ellis Beach, Queensland",
+   "note": ""
+  },
+  {
+   "leg": 13,
+   "place": "Phoenix, Arizona",
+   "country": "United States",
+   "lat": 33.455,
+   "lon": -111.95,
+   "venue": "Papago Park",
+   "wiki": "Papago Park",
+   "note": ""
+  }
+ ]
+}

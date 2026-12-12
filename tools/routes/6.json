@@ -1,0 +1,134 @@
+{
+ "season": 6,
+ "start": {
+  "place": "Chicago, Illinois",
+  "country": "United States",
+  "lat": 41.876,
+  "lon": -87.619,
+  "venue": "Buckingham Fountain",
+  "wiki": "Buckingham Fountain",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Grindavík",
+   "country": "Iceland",
+   "lat": 63.88,
+   "lon": -22.45,
+   "venue": "Blue Lagoon",
+   "wiki": "Blue Lagoon (geothermal spa)",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Voss",
+   "country": "Norway",
+   "lat": 60.63,
+   "lon": 6.42,
+   "venue": "Nesheimstunet",
+   "wiki": "Voss Municipality",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Stockholm",
+   "country": "Sweden",
+   "lat": 59.325,
+   "lon": 18.08,
+   "venue": "Skeppsholmen - af Chapman",
+   "wiki": "Skeppsholmen",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Gorée Island",
+   "country": "Senegal",
+   "lat": 14.667,
+   "lon": -17.399,
+   "venue": "Rue des Batteries",
+   "wiki": "Gorée Island",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Berlin",
+   "country": "Germany",
+   "lat": 52.516,
+   "lon": 13.378,
+   "venue": "Brandenburg Gate",
+   "wiki": "Brandenburg Gate",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Budapest",
+   "country": "Hungary",
+   "lat": 47.502,
+   "lon": 19.035,
+   "venue": "Fisherman's Bastion",
+   "wiki": "Budapest",
+   "note": "Leg 6 was a double-length leg (Wikipedia aired it over two episodes); one stop used, mapped 1:1 to Wikipedia leg 6 (12 legs = 12 columns). The leaderboard parser flagged column 6 as split/combined, so the fan-wiki mapping may differ."
+  },
+  {
+   "leg": 7,
+   "place": "L'Île-Rousse",
+   "country": "France",
+   "lat": 42.635,
+   "lon": 8.94,
+   "venue": "La Pietra",
+   "wiki": "L'Île-Rousse",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Lalibela",
+   "country": "Ethiopia",
+   "lat": 12.03,
+   "lon": 39.04,
+   "venue": "Lookout",
+   "wiki": "Lalibela",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Sigiriya",
+   "country": "Sri Lanka",
+   "lat": 7.957,
+   "lon": 80.76,
+   "venue": "Hotel Sigiriya",
+   "wiki": "Sigiriya",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Shanghai",
+   "country": "China",
+   "lat": 31.24,
+   "lon": 121.49,
+   "venue": "Peace Hotel South Building",
+   "wiki": "Peace Hotel",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Xi'an",
+   "country": "China",
+   "lat": 34.26,
+   "lon": 108.94,
+   "venue": "Xi'an City Wall",
+   "wiki": "Xi'an",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Chicago, Illinois",
+   "country": "United States",
+   "lat": 41.853,
+   "lon": -87.634,
+   "venue": "Ping Tom Memorial Park",
+   "wiki": "Ping Tom Memorial Park",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "season": 8,
+ "start": {
+  "place": "New York City, New York",
+  "country": "United States",
+  "lat": 40.703,
+  "lon": -73.995,
+  "venue": "Empire-Fulton Ferry State Park",
+  "wiki": "Empire–Fulton Ferry State Park",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Lancaster, Pennsylvania",
+   "country": "United States",
+   "lat": 40.04,
+   "lon": -76.3,
+   "venue": "Rohrer Family Farm",
+   "wiki": "Lancaster, Pennsylvania",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Middleburg, Virginia",
+   "country": "United States",
+   "lat": 38.97,
+   "lon": -77.74,
+   "venue": "Welbourne Manor",
+   "wiki": "Middleburg, Virginia",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Huntsville, Alabama",
+   "country": "United States",
+   "lat": 34.711,
+   "lon": -86.654,
+   "venue": "U.S. Space & Rocket Center",
+   "wiki": "U.S. Space & Rocket Center",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "New Orleans, Louisiana",
+   "country": "United States",
+   "lat": 29.958,
+   "lon": -90.065,
+   "venue": "Preservation Hall",
+   "wiki": "New Orleans",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Panama City",
+   "country": "Panama",
+   "lat": 8.996,
+   "lon": -79.59,
+   "venue": "Miraflores Locks, Panama Canal",
+   "wiki": "Miraflores Locks",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Quepos",
+   "country": "Costa Rica",
+   "lat": 9.43,
+   "lon": -84.16,
+   "venue": "Malecon",
+   "wiki": "Quepos",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Fort McDowell, Arizona",
+   "country": "United States",
+   "lat": 33.64,
+   "lon": -111.69,
+   "venue": "Fort McDowell Adventures",
+   "wiki": "Fort McDowell, Arizona",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Lake Powell, Arizona",
+   "country": "United States",
+   "lat": 36.95,
+   "lon": -111.45,
+   "venue": "Houseboat, Antelope Point",
+   "wiki": "Lake Powell",
+   "note": "Wikipedia: boat from Antelope Point (Page) to a houseboat on Lake Powell; coordinates approximate (Antelope Point)."
+  },
+  {
+   "leg": 9,
+   "place": "Salt Lake City, Utah",
+   "country": "United States",
+   "lat": 40.729,
+   "lon": -111.874,
+   "venue": "Salt Lake City Public Library",
+   "wiki": "Salt Lake City",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Absarokee, Montana",
+   "country": "United States",
+   "lat": 45.52,
+   "lon": -109.44,
+   "venue": "Larry Arnold's Green Meadow Ranch",
+   "wiki": "Absarokee, Montana",
+   "note": "Double leg: began at Salt Lake City, midpoint Pit Stop-less stop at Moran, Wyoming (Pinto Ranch, 43.84,-110.52), ended in Absarokee. Mapped 1:1 to Wikipedia leg 10; leaderboard parser flagged columns 10 and 11 as split/combined, so the fan-wiki mapping may differ."
+  },
+  {
+   "leg": 11,
+   "place": "Lewiston, New York",
+   "country": "United States",
+   "lat": 43.17,
+   "lon": -79.04,
+   "venue": "Joseph Davis State Park",
+   "wiki": "Lewiston, New York",
+   "note": "Double leg through Montreal and Toronto (Canada) ending in Lewiston. Mapped 1:1 to Wikipedia leg 11; leaderboard parser flagged columns 10 and 11 as split/combined, so the fan-wiki mapping may differ."
+  }
+ ]
+}

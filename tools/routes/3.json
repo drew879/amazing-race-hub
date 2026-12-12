@@ -1,0 +1,144 @@
+{
+ "season": 3,
+ "start": {
+  "place": "Everglades National Park, Florida",
+  "country": "United States",
+  "lat": 25.29,
+  "lon": -80.9,
+  "venue": "Everglades National Park",
+  "wiki": "Everglades National Park",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Puente de Ixtla",
+   "country": "Mexico",
+   "lat": 18.58,
+   "lon": -99.37,
+   "venue": "Hacienda San Gabriel de las Palmas",
+   "wiki": "Amacuzac",
+   "note": "Hacienda is in Amacuzac municipality near Puente de Ixtla, Morelos."
+  },
+  {
+   "leg": 2,
+   "place": "Tulum",
+   "country": "Mexico",
+   "lat": 20.21,
+   "lon": -87.46,
+   "venue": "Diamante K Bungalows",
+   "wiki": "Tulum",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Stonehaven",
+   "country": "Scotland",
+   "lat": 56.946,
+   "lon": -2.197,
+   "venue": "Dunnottar Castle",
+   "wiki": "Dunnottar Castle",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Lisbon",
+   "country": "Portugal",
+   "lat": 38.692,
+   "lon": -9.216,
+   "venue": "Torre de Belém",
+   "wiki": "Torre de Belém",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Fez",
+   "country": "Morocco",
+   "lat": 34.07,
+   "lon": -4.98,
+   "venue": "Borj Nord",
+   "wiki": "Fez, Morocco",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Marrakesh",
+   "country": "Morocco",
+   "lat": 31.63,
+   "lon": -8.0,
+   "venue": "Riad Catalina",
+   "wiki": "Marrakesh",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Schwangau",
+   "country": "Germany",
+   "lat": 47.57,
+   "lon": 10.73,
+   "venue": "Schloss Bullachberg",
+   "wiki": "Schwangau",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Grindelwald",
+   "country": "Switzerland",
+   "lat": 46.62,
+   "lon": 8.04,
+   "venue": "Chalet Arnika",
+   "wiki": "Grindelwald",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Montreux",
+   "country": "Switzerland",
+   "lat": 46.43,
+   "lon": 6.91,
+   "venue": "Basset Marina (Lake Geneva, boat Savoie)",
+   "wiki": "Montreux",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Singapore",
+   "country": "Singapore",
+   "lat": 1.27,
+   "lon": 103.82,
+   "venue": "Mount Faber",
+   "wiki": "Mount Faber",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "lat": 10.79,
+   "lon": 106.72,
+   "venue": "Café Thu Thiem",
+   "wiki": "Ho Chi Minh City",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Da Nang",
+   "country": "Vietnam",
+   "lat": 16.04,
+   "lon": 108.25,
+   "venue": "China Beach",
+   "wiki": "Da Nang",
+   "note": ""
+  },
+  {
+   "leg": 13,
+   "place": "Seattle, Washington",
+   "country": "United States",
+   "lat": 47.646,
+   "lon": -122.334,
+   "venue": "Gas Works Park",
+   "wiki": "Gas Works Park",
+   "note": ""
+  }
+ ]
+}

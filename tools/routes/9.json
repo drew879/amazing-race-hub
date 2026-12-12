@@ -1,0 +1,134 @@
+{
+ "season": 9,
+ "start": {
+  "place": "Morrison, Colorado",
+  "country": "United States",
+  "lat": 39.665,
+  "lon": -105.205,
+  "venue": "Red Rocks Park – Red Rocks Amphitheatre",
+  "wiki": "Morrison, Colorado",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "São Paulo",
+   "country": "Brazil",
+   "lat": -23.547,
+   "lon": -46.665,
+   "venue": "Estádio Municipal Paulo Machado de Carvalho (Pacaembu Stadium)",
+   "wiki": "Pacaembu Stadium",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Brotas",
+   "country": "Brazil",
+   "lat": -22.283,
+   "lon": -48.127,
+   "venue": "Fazenda Primavera da Serra",
+   "wiki": "Brotas",
+   "note": "Venue is a farm near Brotas; coordinates are town centre."
+  },
+  {
+   "leg": 3,
+   "place": "Munich",
+   "country": "Germany",
+   "lat": 48.153,
+   "lon": 11.582,
+   "venue": "Siegestor",
+   "wiki": "Munich",
+   "note": "Leg 3 was a double-length leg (Moscow mid-leg Pit Stop at Saint Basil's Cathedral, 55.752,37.623, then continued to Munich); Wikipedia counts it as one leg, so stop is Munich."
+  },
+  {
+   "leg": 4,
+   "place": "Calatafimi-Segesta",
+   "country": "Italy",
+   "lat": 37.939,
+   "lon": 12.833,
+   "venue": "Tempio di Segesta",
+   "wiki": "Segesta",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Syracuse",
+   "country": "Italy",
+   "lat": 37.06,
+   "lon": 15.292,
+   "venue": "Fonte Aretusa (Fountain of Arethusa)",
+   "wiki": "Fountain of Arethusa",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Rio",
+   "country": "Greece",
+   "lat": 38.3,
+   "lon": 21.79,
+   "venue": "Fortress of Rio (Rio Castle)",
+   "wiki": "Rio Castle",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Jabrin",
+   "country": "Oman",
+   "lat": 22.917,
+   "lon": 57.283,
+   "venue": "Jabreen Castle",
+   "wiki": "Jabrin",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Fremantle",
+   "country": "Australia",
+   "lat": -32.056,
+   "lon": 115.745,
+   "venue": "Fremantle Sailing Club – South Breakwater",
+   "wiki": "Fremantle",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Lake Bennett",
+   "country": "Australia",
+   "lat": -13.0,
+   "lon": 131.1,
+   "venue": "Lake Bennett Wilderness Resort",
+   "wiki": "Lake Bennett (Northern Territory)",
+   "note": "Coordinates approximate (south-east of Darwin, Northern Territory); not verified online."
+  },
+  {
+   "leg": 10,
+   "place": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.767,
+   "lon": 100.514,
+   "venue": "Marble Temple (Wat Benchamabophit)",
+   "wiki": "Marble Temple",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Yamanakako",
+   "country": "Japan",
+   "lat": 35.415,
+   "lon": 138.865,
+   "venue": "Lake Yamanaka – The Big Swan",
+   "wiki": "Yamanakako",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Morrison, Colorado",
+   "country": "United States",
+   "lat": 39.665,
+   "lon": -105.205,
+   "venue": "Red Rocks Park – Red Rocks Amphitheatre",
+   "wiki": "Morrison, Colorado",
+   "note": ""
+  }
+ ]
+}

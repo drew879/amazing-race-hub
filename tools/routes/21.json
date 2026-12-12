@@ -1,0 +1,133 @@
+{
+ "season": 21,
+ "start": {
+  "place": "Pasadena, California",
+  "country": "United States",
+  "lat": 34.14,
+  "lon": -118.17,
+  "venue": "Colorado Street Bridge",
+  "wiki": "Colorado Street Bridge (Pasadena, California)"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Shanghai",
+   "country": "China",
+   "lat": 31.24,
+   "lon": 121.49,
+   "venue": "Bund Signal Tower",
+   "wiki": "Gutzlaff Signal Tower",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Surabaya",
+   "country": "Indonesia",
+   "lat": -7.23,
+   "lon": 112.74,
+   "venue": "Pabean Market",
+   "wiki": "Surabaya",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Bangil",
+   "country": "Indonesia",
+   "lat": -7.6,
+   "lon": 112.82,
+   "venue": "State Senior High School 1 of Bangil - Greenhouse",
+   "wiki": "Bangil, Pasuruan",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Dhaka",
+   "country": "Bangladesh",
+   "lat": 23.71,
+   "lon": 90.41,
+   "venue": "Old Dhaka - Shyambazar Chan Mia Ghat",
+   "wiki": "Old Dhaka",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Sonargaon",
+   "country": "Bangladesh",
+   "lat": 23.64,
+   "lon": 90.6,
+   "venue": "Lok Shilpa Jadughar",
+   "wiki": "Sonargaon",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Istanbul",
+   "country": "Turkey",
+   "lat": 41.05,
+   "lon": 29.04,
+   "venue": "Cemil Topuzlu Park, Kurucesme - MV Savarona",
+   "wiki": "Kuruçeşme",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Moscow",
+   "country": "Russia",
+   "lat": 55.76,
+   "lon": 37.62,
+   "venue": "Bolshoi Theatre",
+   "wiki": "Bolshoi Theatre",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Moscow",
+   "country": "Russia",
+   "lat": 55.8,
+   "lon": 37.68,
+   "venue": "Sokolniki Park - Tantsev Veranda",
+   "wiki": "Sokolniki Park",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Ransdorp, Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.41,
+   "lon": 5.02,
+   "venue": "House of Rembrandt's Mistress",
+   "wiki": "Ransdorp",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Palma",
+   "country": "Spain",
+   "lat": 39.56,
+   "lon": 2.62,
+   "venue": "Bellver Castle",
+   "wiki": "Bellver Castle",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Chenonceaux",
+   "country": "France",
+   "lat": 47.325,
+   "lon": 1.07,
+   "venue": "Chateau de Chenonceau",
+   "wiki": "Chenonceaux",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "New York City, New York",
+   "country": "United States",
+   "lat": 40.75,
+   "lon": -73.99,
+   "venue": "Gotham Hall",
+   "wiki": "Gotham Hall",
+   "note": ""
+  }
+ ]
+}

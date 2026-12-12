@@ -1,0 +1,203 @@
+{
+ "season": 2,
+ "teams": [
+  {
+   "id": "s2-chris-alex",
+   "members": [
+    {
+     "name": "Chris",
+     "agePublished": null,
+     "hometown": "Boston, Massachusetts",
+     "occupation": null
+    },
+    {
+     "name": "Alex",
+     "agePublished": 24,
+     "hometown": "Boston, Massachusetts",
+     "occupation": "Bartender"
+    }
+   ],
+   "note": "Alex's age from his Q&A answer ('at the age of 24'); Chris's occupation not stated."
+  },
+  {
+   "id": "s2-tara-wil",
+   "members": [
+    {
+     "name": "Tara",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Home furniture designer"
+    },
+    {
+     "name": "Wil",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Home furniture designer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-blake-paige",
+   "members": [
+    {
+     "name": "Blake",
+     "agePublished": null,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Advertising firm owner"
+    },
+    {
+     "name": "Paige",
+     "agePublished": null,
+     "hometown": "Arlington, Texas",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-oswald-danny",
+   "members": [
+    {
+     "name": "Oswald",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Ad agency consultant"
+    },
+    {
+     "name": "Danny",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Program manager"
+    }
+   ],
+   "note": "Infobox hometown for Danny reads 'Miami, Florida (Danny, formerly Oswald)'; took Miami for Danny."
+  },
+  {
+   "id": "s2-gary-dave",
+   "members": [
+    {
+     "name": "Gary",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Writer"
+    },
+    {
+     "name": "Dave",
+     "agePublished": null,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Writer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-mary-peach",
+   "members": [
+    {
+     "name": "Mary",
+     "agePublished": null,
+     "hometown": "Sunbury, Pennsylvania",
+     "occupation": "Adventure trip organizer"
+    },
+    {
+     "name": "Peach",
+     "agePublished": null,
+     "hometown": "Paxinos, Pennsylvania",
+     "occupation": "Hair stylist"
+    }
+   ],
+   "note": "Both also co-own a hair salon per infobox."
+  },
+  {
+   "id": "s2-cyndi-russell",
+   "members": [
+    {
+     "name": "Cyndi",
+     "agePublished": null,
+     "hometown": "Brainerd, Minnesota",
+     "occupation": "Pastor"
+    },
+    {
+     "name": "Russell",
+     "agePublished": null,
+     "hometown": "Brainerd, Minnesota",
+     "occupation": "Pastor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-shola-doyin",
+   "members": [
+    {
+     "name": "Shola",
+     "agePublished": null,
+     "hometown": "Albany, New York",
+     "occupation": "Independent contractor"
+    },
+    {
+     "name": "Doyin",
+     "agePublished": null,
+     "hometown": "Albany, New York",
+     "occupation": "Independent contractor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-peggy-claire",
+   "members": [
+    {
+     "name": "Peggy",
+     "agePublished": null,
+     "hometown": "Truckee, California",
+     "occupation": "Resort concierge"
+    },
+    {
+     "name": "Claire",
+     "agePublished": null,
+     "hometown": "Los Gatos, California",
+     "occupation": "Retired"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-hope-norm",
+   "members": [
+    {
+     "name": "Hope",
+     "agePublished": null,
+     "hometown": "Clinton, Tennessee",
+     "occupation": "Real estate agent"
+    },
+    {
+     "name": "Norm",
+     "agePublished": null,
+     "hometown": "Clinton, Tennessee",
+     "occupation": "Sales representative"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s2-deidre-hillary",
+   "members": [
+    {
+     "name": "Deidre",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Financial advisor"
+    },
+    {
+     "name": "Hillary",
+     "agePublished": null,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Art school model"
+    }
+   ],
+   "note": "Hillary's infobox occupation is 'Nude model for art school'; shortened."
+  }
+ ]
+}

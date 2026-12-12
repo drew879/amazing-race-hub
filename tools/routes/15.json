@@ -1,0 +1,134 @@
+{
+ "season": 15,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.08,
+  "lon": -118.25,
+  "venue": "Los Angeles River",
+  "wiki": "Los Angeles, California",
+  "note": "Exact start point along LA River unknown; coordinates approximate."
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Tokyo",
+   "country": "Japan",
+   "lat": 35.654,
+   "lon": 139.708,
+   "venue": "Konnō Hachimangū Shrine",
+   "wiki": "Konnō Hachimangū",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Cái Bè",
+   "country": "Vietnam",
+   "lat": 10.34,
+   "lon": 106.03,
+   "venue": "Mekong River – Bassac III Riverboat",
+   "wiki": "Cái Bè",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "lat": 10.777,
+   "lon": 106.696,
+   "venue": "Reunification Palace",
+   "wiki": "Reunification Palace",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Phnom Penh",
+   "country": "Cambodia",
+   "lat": 11.576,
+   "lon": 104.923,
+   "venue": "Wat Phnom",
+   "wiki": "Wat Phnom",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.133,
+   "lon": 55.185,
+   "venue": "Souk Madinat Jumeirah",
+   "wiki": "Madinat Jumeirah",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Palm Jumeirah",
+   "country": "United Arab Emirates",
+   "lat": 25.131,
+   "lon": 55.117,
+   "venue": "Atlantis, The Palm – Dolphin Bay Beach",
+   "wiki": "Palm Jumeirah",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Zoutkamp",
+   "country": "Netherlands",
+   "lat": 53.335,
+   "lon": 6.29,
+   "venue": "Harbor",
+   "wiki": "Zoutkamp",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Häggvik",
+   "country": "Sweden",
+   "lat": 59.447,
+   "lon": 17.93,
+   "venue": "Bögs Gård Farm",
+   "wiki": "Sollentuna Municipality",
+   "note": "Farm location approximate (Häggvik, Sollentuna, near Stockholm)."
+  },
+  {
+   "leg": 9,
+   "place": "Keava",
+   "country": "Estonia",
+   "lat": 58.95,
+   "lon": 24.8,
+   "venue": "Keava Raba Overlook Tower",
+   "wiki": "Keava",
+   "note": "Coordinates approximate (Keava, Rapla County); not verified."
+  },
+  {
+   "leg": 10,
+   "place": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.09,
+   "lon": 14.4,
+   "venue": "Prague Castle",
+   "wiki": "Prague Castle",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.081,
+   "lon": 14.412,
+   "venue": "Střelecký Island",
+   "wiki": "Střelecký Island",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Las Vegas, Nevada",
+   "country": "United States",
+   "lat": 36.1,
+   "lon": -115.14,
+   "venue": "Casa de Shenandoah",
+   "wiki": "Casa de Shenandoah",
+   "note": "Estate location approximate (Las Vegas area); not verified."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "season": 13,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.014,
+  "lon": -118.288,
+  "venue": "Los Angeles Memorial Coliseum",
+  "wiki": "Los Angeles Memorial Coliseum",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Salvador",
+   "country": "Brazil",
+   "lat": -12.973,
+   "lon": -38.518,
+   "venue": "Forte de São Marcelo",
+   "wiki": "Forte de São Marcelo",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Fortaleza",
+   "country": "Brazil",
+   "lat": -3.775,
+   "lon": -38.52,
+   "venue": "Cidade da Criança",
+   "wiki": "Fortaleza",
+   "note": "Coordinates approximate (Fortaleza city, venue not pinned)."
+  },
+  {
+   "leg": 3,
+   "place": "La Paz",
+   "country": "Bolivia",
+   "lat": -16.51,
+   "lon": -68.13,
+   "venue": "Sopocachi – Mirador el Monticulo",
+   "wiki": "Sopocachi",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Tauranga",
+   "country": "New Zealand",
+   "lat": -37.72,
+   "lon": 176.15,
+   "venue": "Summerhill Recreational Farm",
+   "wiki": "Tauranga",
+   "note": "Farm location near Tauranga not pinned; coordinates approximate."
+  },
+  {
+   "leg": 5,
+   "place": "Siem Reap",
+   "country": "Cambodia",
+   "lat": 13.441,
+   "lon": 103.859,
+   "venue": "Bayon Temple",
+   "wiki": "Bayon",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Delhi",
+   "country": "India",
+   "lat": 28.553,
+   "lon": 77.259,
+   "venue": "Baháʼí House",
+   "wiki": "Lotus Temple",
+   "note": "Wikipedia names only 'Baháʼí House'; assumed the Baháʼí House of Worship (Lotus Temple), Delhi."
+  },
+  {
+   "leg": 7,
+   "place": "Delhi",
+   "country": "India",
+   "lat": 28.593,
+   "lon": 77.251,
+   "venue": "Humayun's Tomb – Isa Khan's Tomb",
+   "wiki": "Humayun's Tomb",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Almaty",
+   "country": "Kazakhstan",
+   "lat": 43.25,
+   "lon": 76.945,
+   "venue": "Old Square",
+   "wiki": "Astana Square, Almaty",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Moscow",
+   "country": "Russia",
+   "lat": 55.705,
+   "lon": 37.595,
+   "venue": "Neskuchny Sad Park",
+   "wiki": "Neskuchny Garden",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Moscow",
+   "country": "Russia",
+   "lat": 55.826,
+   "lon": 37.638,
+   "venue": "VDNKh Park",
+   "wiki": "Exhibition of Achievements of National Economy",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Portland, Oregon",
+   "country": "United States",
+   "lat": 45.525,
+   "lon": -122.716,
+   "venue": "Pittock Mansion",
+   "wiki": "Pittock Mansion",
+   "note": ""
+  }
+ ]
+}

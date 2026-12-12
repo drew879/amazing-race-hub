@@ -1,4 +1,1153 @@
 {
+ "1": {
+  "start": {
+   "place": "New York City, New York",
+   "country": "United States",
+   "lat": 40.774,
+   "lon": -73.971
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Livingstone",
+     "country": "Zambia",
+     "lat": -17.9,
+     "lon": 25.82
+    },
+    "order": [
+     "s1-rob-brennan",
+     "s1-joe-bill",
+     "s1-frank-margarita",
+     "s1-lenny-karyn",
+     "s1-pat-brenda",
+     "s1-kim-leslie",
+     "s1-dave-margaretta",
+     "s1-paul-amie",
+     "s1-kevin-drew",
+     "s1-nancy-emily",
+     "s1-matt-ana"
+    ],
+    "out": [
+     "s1-matt-ana"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Paris",
+     "country": "France",
+     "lat": 48.874,
+     "lon": 2.295
+    },
+    "order": [
+     "s1-pat-brenda",
+     "s1-joe-bill",
+     "s1-rob-brennan",
+     "s1-frank-margarita",
+     "s1-kevin-drew",
+     "s1-dave-margaretta",
+     "s1-paul-amie",
+     "s1-nancy-emily",
+     "s1-lenny-karyn",
+     "s1-kim-leslie"
+    ],
+    "out": [
+     "s1-kim-leslie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Les Baux-de-Provence",
+     "country": "France",
+     "lat": 43.744,
+     "lon": 4.795
+    },
+    "order": [
+     "s1-kevin-drew",
+     "s1-frank-margarita",
+     "s1-rob-brennan",
+     "s1-joe-bill",
+     "s1-dave-margaretta",
+     "s1-paul-amie",
+     "s1-lenny-karyn",
+     "s1-nancy-emily",
+     "s1-pat-brenda"
+    ],
+    "out": [
+     "s1-pat-brenda"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "El Djem",
+     "country": "Tunisia",
+     "lat": 35.296,
+     "lon": 10.707
+    },
+    "order": [
+     "s1-joe-bill",
+     "s1-kevin-drew",
+     "s1-nancy-emily",
+     "s1-frank-margarita",
+     "s1-paul-amie",
+     "s1-rob-brennan",
+     "s1-lenny-karyn",
+     "s1-dave-margaretta"
+    ],
+    "out": [
+     "s1-dave-margaretta"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Ksar Ghilane",
+     "country": "Tunisia",
+     "lat": 32.99,
+     "lon": 9.63
+    },
+    "order": [
+     "s1-kevin-drew",
+     "s1-joe-bill",
+     "s1-nancy-emily",
+     "s1-rob-brennan",
+     "s1-frank-margarita",
+     "s1-lenny-karyn",
+     "s1-paul-amie"
+    ],
+    "out": [
+     "s1-paul-amie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Sant'Agata Bolognese",
+     "country": "Italy",
+     "lat": 44.65,
+     "lon": 11.12
+    },
+    "order": [
+     "s1-frank-margarita",
+     "s1-joe-bill",
+     "s1-rob-brennan",
+     "s1-kevin-drew",
+     "s1-nancy-emily",
+     "s1-lenny-karyn"
+    ],
+    "out": [],
+    "saved": [
+     "s1-lenny-karyn"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Agra",
+     "country": "India",
+     "lat": 27.17,
+     "lon": 78.04
+    },
+    "order": [
+     "s1-frank-margarita",
+     "s1-joe-bill",
+     "s1-rob-brennan",
+     "s1-kevin-drew",
+     "s1-nancy-emily",
+     "s1-lenny-karyn"
+    ],
+    "out": [
+     "s1-lenny-karyn"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Bikaner",
+     "country": "India",
+     "lat": 28.02,
+     "lon": 73.31
+    },
+    "order": [
+     "s1-kevin-drew",
+     "s1-frank-margarita",
+     "s1-rob-brennan",
+     "s1-joe-bill",
+     "s1-nancy-emily"
+    ],
+    "out": [],
+    "saved": [
+     "s1-nancy-emily"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Krabi",
+     "country": "Thailand",
+     "lat": 8.12,
+     "lon": 98.92
+    },
+    "order": [
+     "s1-rob-brennan",
+     "s1-frank-margarita",
+     "s1-kevin-drew",
+     "s1-joe-bill",
+     "s1-nancy-emily"
+    ],
+    "out": [
+     "s1-nancy-emily"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Ao Nang",
+     "country": "Thailand",
+     "lat": 8.04,
+     "lon": 98.83
+    },
+    "order": [
+     "s1-rob-brennan",
+     "s1-frank-margarita",
+     "s1-kevin-drew",
+     "s1-joe-bill"
+    ],
+    "out": [],
+    "saved": [
+     "s1-joe-bill"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Beijing",
+     "country": "China",
+     "lat": 39.882,
+     "lon": 116.407
+    },
+    "order": [
+     "s1-frank-margarita",
+     "s1-rob-brennan",
+     "s1-joe-bill",
+     "s1-kevin-drew"
+    ],
+    "out": [
+     "s1-kevin-drew"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Trapper Creek, Alaska",
+     "country": "United States",
+     "lat": 62.32,
+     "lon": -150.24
+    },
+    "order": [
+     "s1-rob-brennan",
+     "s1-frank-margarita",
+     "s1-joe-bill"
+    ],
+    "out": [],
+    "saved": [
+     "s1-joe-bill"
+    ]
+   },
+   {
+    "n": 13,
+    "to": {
+     "place": "New York City, New York",
+     "country": "United States",
+     "lat": 40.746,
+     "lon": -73.846
+    },
+    "order": [
+     "s1-rob-brennan",
+     "s1-frank-margarita",
+     "s1-joe-bill"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "2": {
+  "start": {
+   "place": "Pahrump, Nevada",
+   "country": "United States",
+   "lat": 36.208,
+   "lon": -115.984
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Rio de Janeiro",
+     "country": "Brazil",
+     "lat": -22.945,
+     "lon": -43.165
+    },
+    "order": [
+     "s2-tara-wil",
+     "s2-cyndi-russell",
+     "s2-shola-doyin",
+     "s2-blake-paige",
+     "s2-hope-norm",
+     "s2-chris-alex",
+     "s2-mary-peach",
+     "s2-oswald-danny",
+     "s2-gary-dave",
+     "s2-peggy-claire",
+     "s2-deidre-hillary"
+    ],
+    "out": [
+     "s2-deidre-hillary"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Iguaçu National Park",
+     "country": "Brazil",
+     "lat": -25.68,
+     "lon": -54.44
+    },
+    "order": [
+     "s2-shola-doyin",
+     "s2-chris-alex",
+     "s2-tara-wil",
+     "s2-mary-peach",
+     "s2-gary-dave",
+     "s2-cyndi-russell",
+     "s2-oswald-danny",
+     "s2-peggy-claire",
+     "s2-blake-paige",
+     "s2-hope-norm"
+    ],
+    "out": [
+     "s2-hope-norm"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Stellenbosch",
+     "country": "South Africa",
+     "lat": -33.95,
+     "lon": 18.88
+    },
+    "order": [
+     "s2-oswald-danny",
+     "s2-tara-wil",
+     "s2-gary-dave",
+     "s2-mary-peach",
+     "s2-blake-paige",
+     "s2-shola-doyin",
+     "s2-chris-alex",
+     "s2-cyndi-russell",
+     "s2-peggy-claire"
+    ],
+    "out": [
+     "s2-peggy-claire"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Khomas Region",
+     "country": "Namibia",
+     "lat": -22.6,
+     "lon": 17.1
+    },
+    "order": [
+     "s2-oswald-danny",
+     "s2-gary-dave",
+     "s2-tara-wil",
+     "s2-blake-paige",
+     "s2-mary-peach",
+     "s2-cyndi-russell",
+     "s2-chris-alex",
+     "s2-shola-doyin"
+    ],
+    "out": [
+     "s2-shola-doyin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Amphawa",
+     "country": "Thailand",
+     "lat": 13.43,
+     "lon": 99.96
+    },
+    "order": [
+     "s2-chris-alex",
+     "s2-mary-peach",
+     "s2-tara-wil",
+     "s2-blake-paige",
+     "s2-gary-dave",
+     "s2-oswald-danny",
+     "s2-cyndi-russell"
+    ],
+    "out": [
+     "s2-cyndi-russell"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Chiang Dao",
+     "country": "Thailand",
+     "lat": 19.37,
+     "lon": 98.97
+    },
+    "order": [
+     "s2-mary-peach",
+     "s2-gary-dave",
+     "s2-blake-paige",
+     "s2-oswald-danny",
+     "s2-tara-wil",
+     "s2-chris-alex"
+    ],
+    "out": [],
+    "saved": [
+     "s2-chris-alex"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Hong Kong",
+     "country": "China",
+     "lat": 22.29,
+     "lon": 114.17
+    },
+    "order": [
+     "s2-gary-dave",
+     "s2-chris-alex",
+     "s2-tara-wil",
+     "s2-oswald-danny",
+     "s2-blake-paige",
+     "s2-mary-peach"
+    ],
+    "out": [
+     "s2-mary-peach"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Sydney",
+     "country": "Australia",
+     "lat": -33.86,
+     "lon": 151.209
+    },
+    "order": [
+     "s2-oswald-danny",
+     "s2-chris-alex",
+     "s2-gary-dave",
+     "s2-tara-wil",
+     "s2-blake-paige"
+    ],
+    "out": [],
+    "saved": [
+     "s2-blake-paige"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Breakaways, Coober Pedy",
+     "country": "Australia",
+     "lat": -29.0,
+     "lon": 134.77
+    },
+    "order": [
+     "s2-chris-alex",
+     "s2-blake-paige",
+     "s2-tara-wil",
+     "s2-oswald-danny",
+     "s2-gary-dave"
+    ],
+    "out": [
+     "s2-gary-dave"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Mount Somers",
+     "country": "New Zealand",
+     "lat": -43.71,
+     "lon": 171.4
+    },
+    "order": [
+     "s2-blake-paige",
+     "s2-tara-wil",
+     "s2-chris-alex",
+     "s2-oswald-danny"
+    ],
+    "out": [],
+    "saved": [
+     "s2-oswald-danny"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Auckland",
+     "country": "New Zealand",
+     "lat": -37.03,
+     "lon": 174.97
+    },
+    "order": [
+     "s2-tara-wil",
+     "s2-blake-paige",
+     "s2-chris-alex",
+     "s2-oswald-danny"
+    ],
+    "out": [
+     "s2-oswald-danny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Kaupo, Hawaii",
+     "country": "United States",
+     "lat": 20.63,
+     "lon": -156.12
+    },
+    "order": [
+     "s2-tara-wil",
+     "s2-blake-paige",
+     "s2-chris-alex"
+    ],
+    "out": [],
+    "saved": [
+     "s2-chris-alex"
+    ]
+   },
+   {
+    "n": 13,
+    "to": {
+     "place": "Sausalito, California",
+     "country": "United States",
+     "lat": 37.833,
+     "lon": -122.48
+    },
+    "order": [
+     "s2-chris-alex",
+     "s2-tara-wil",
+     "s2-blake-paige"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "3": {
+  "start": {
+   "place": "Everglades National Park, Florida",
+   "country": "United States",
+   "lat": 25.29,
+   "lon": -80.9
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Puente de Ixtla",
+     "country": "Mexico",
+     "lat": 18.58,
+     "lon": -99.37
+    },
+    "order": [
+     "s3-ken-gerard",
+     "s3-flo-zach",
+     "s3-aaron-arianne",
+     "s3-michael-kathy",
+     "s3-john-vito-jill",
+     "s3-heather-eve",
+     "s3-andre-damon",
+     "s3-dennis-andrew",
+     "s3-teri-ian",
+     "s3-tramel-talicia",
+     "s3-derek-drew",
+     "s3-gina-sylvia"
+    ],
+    "out": [
+     "s3-gina-sylvia"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Tulum",
+     "country": "Mexico",
+     "lat": 20.21,
+     "lon": -87.46
+    },
+    "order": [
+     "s3-derek-drew",
+     "s3-aaron-arianne",
+     "s3-heather-eve",
+     "s3-michael-kathy",
+     "s3-flo-zach",
+     "s3-ken-gerard",
+     "s3-john-vito-jill",
+     "s3-andre-damon",
+     "s3-dennis-andrew",
+     "s3-teri-ian",
+     "s3-tramel-talicia"
+    ],
+    "out": [
+     "s3-tramel-talicia"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Stonehaven",
+     "country": "Scotland",
+     "lat": 56.946,
+     "lon": -2.197
+    },
+    "order": [
+     "s3-derek-drew",
+     "s3-ken-gerard",
+     "s3-flo-zach",
+     "s3-aaron-arianne",
+     "s3-heather-eve",
+     "s3-michael-kathy",
+     "s3-john-vito-jill",
+     "s3-andre-damon",
+     "s3-teri-ian",
+     "s3-dennis-andrew"
+    ],
+    "out": [
+     "s3-dennis-andrew"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Lisbon",
+     "country": "Portugal",
+     "lat": 38.692,
+     "lon": -9.216
+    },
+    "order": [
+     "s3-ken-gerard",
+     "s3-flo-zach",
+     "s3-derek-drew",
+     "s3-andre-damon",
+     "s3-teri-ian",
+     "s3-john-vito-jill",
+     "s3-michael-kathy",
+     "s3-aaron-arianne",
+     "s3-heather-eve"
+    ],
+    "out": [
+     "s3-heather-eve"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Fez",
+     "country": "Morocco",
+     "lat": 34.07,
+     "lon": -4.98
+    },
+    "order": [
+     "s3-ken-gerard",
+     "s3-andre-damon",
+     "s3-derek-drew",
+     "s3-flo-zach",
+     "s3-john-vito-jill",
+     "s3-teri-ian",
+     "s3-aaron-arianne",
+     "s3-michael-kathy"
+    ],
+    "out": [
+     "s3-michael-kathy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Marrakesh",
+     "country": "Morocco",
+     "lat": 31.63,
+     "lon": -8.0
+    },
+    "order": [
+     "s3-teri-ian",
+     "s3-flo-zach",
+     "s3-ken-gerard",
+     "s3-derek-drew",
+     "s3-john-vito-jill",
+     "s3-andre-damon",
+     "s3-aaron-arianne"
+    ],
+    "out": [
+     "s3-aaron-arianne"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Schwangau",
+     "country": "Germany",
+     "lat": 47.57,
+     "lon": 10.73
+    },
+    "order": [
+     "s3-flo-zach",
+     "s3-derek-drew",
+     "s3-john-vito-jill",
+     "s3-teri-ian",
+     "s3-ken-gerard",
+     "s3-andre-damon"
+    ],
+    "out": [
+     "s3-andre-damon"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Grindelwald",
+     "country": "Switzerland",
+     "lat": 46.62,
+     "lon": 8.04
+    },
+    "order": [
+     "s3-derek-drew",
+     "s3-flo-zach",
+     "s3-teri-ian",
+     "s3-ken-gerard",
+     "s3-john-vito-jill"
+    ],
+    "out": [],
+    "saved": [
+     "s3-john-vito-jill"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Montreux",
+     "country": "Switzerland",
+     "lat": 46.43,
+     "lon": 6.91
+    },
+    "order": [
+     "s3-john-vito-jill",
+     "s3-ken-gerard",
+     "s3-derek-drew",
+     "s3-teri-ian",
+     "s3-flo-zach"
+    ],
+    "out": [],
+    "saved": [
+     "s3-flo-zach"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Singapore",
+     "country": "Singapore",
+     "lat": 1.27,
+     "lon": 103.82
+    },
+    "order": [
+     "s3-derek-drew",
+     "s3-ken-gerard",
+     "s3-flo-zach",
+     "s3-teri-ian",
+     "s3-john-vito-jill"
+    ],
+    "out": [
+     "s3-john-vito-jill"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "lat": 10.79,
+     "lon": 106.72
+    },
+    "order": [
+     "s3-teri-ian",
+     "s3-flo-zach",
+     "s3-ken-gerard",
+     "s3-derek-drew"
+    ],
+    "out": [
+     "s3-derek-drew"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Da Nang",
+     "country": "Vietnam",
+     "lat": 16.04,
+     "lon": 108.25
+    },
+    "order": [
+     "s3-teri-ian",
+     "s3-ken-gerard",
+     "s3-flo-zach"
+    ],
+    "out": [],
+    "saved": [
+     "s3-flo-zach"
+    ]
+   },
+   {
+    "n": 13,
+    "to": {
+     "place": "Seattle, Washington",
+     "country": "United States",
+     "lat": 47.646,
+     "lon": -122.334
+    },
+    "order": [
+     "s3-flo-zach",
+     "s3-teri-ian",
+     "s3-ken-gerard"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "4": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.074,
+   "lon": -118.24
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Cortina d'Ampezzo",
+     "country": "Italy",
+     "lat": 46.54,
+     "lon": 12.14
+    },
+    "order": [
+     "s4-millie-chuck",
+     "s4-steve-josh",
+     "s4-amanda-chris",
+     "s4-monica-sheree",
+     "s4-steve-dave",
+     "s4-kelly-jon",
+     "s4-jon-al",
+     "s4-russell-cindy",
+     "s4-reichen-chip",
+     "s4-david-jeff",
+     "s4-tian-jaree",
+     "s4-debra-steve"
+    ],
+    "out": [
+     "s4-debra-steve"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Venice",
+     "country": "Italy",
+     "lat": 45.43,
+     "lon": 12.33
+    },
+    "order": [
+     "s4-steve-dave",
+     "s4-reichen-chip",
+     "s4-kelly-jon",
+     "s4-tian-jaree",
+     "s4-david-jeff",
+     "s4-jon-al",
+     "s4-russell-cindy",
+     "s4-millie-chuck",
+     "s4-steve-josh",
+     "s4-monica-sheree",
+     "s4-amanda-chris"
+    ],
+    "out": [
+     "s4-amanda-chris"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Gmunden",
+     "country": "Austria",
+     "lat": 47.91,
+     "lon": 13.79
+    },
+    "order": [
+     "s4-steve-josh",
+     "s4-monica-sheree",
+     "s4-reichen-chip",
+     "s4-tian-jaree",
+     "s4-millie-chuck",
+     "s4-jon-al",
+     "s4-david-jeff",
+     "s4-kelly-jon",
+     "s4-steve-dave",
+     "s4-russell-cindy"
+    ],
+    "out": [
+     "s4-russell-cindy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Saint-Rémy-de-Provence",
+     "country": "France",
+     "lat": 43.79,
+     "lon": 4.83
+    },
+    "order": [
+     "s4-tian-jaree",
+     "s4-jon-al",
+     "s4-millie-chuck",
+     "s4-monica-sheree",
+     "s4-reichen-chip",
+     "s4-david-jeff",
+     "s4-kelly-jon",
+     "s4-steve-dave",
+     "s4-steve-josh"
+    ],
+    "out": [
+     "s4-steve-josh"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Muiden",
+     "country": "Netherlands",
+     "lat": 52.33,
+     "lon": 5.07
+    },
+    "order": [
+     "s4-millie-chuck",
+     "s4-jon-al",
+     "s4-kelly-jon",
+     "s4-reichen-chip",
+     "s4-monica-sheree",
+     "s4-david-jeff",
+     "s4-tian-jaree",
+     "s4-steve-dave"
+    ],
+    "out": [
+     "s4-steve-dave"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Mumbai",
+     "country": "India",
+     "lat": 18.922,
+     "lon": 72.835
+    },
+    "order": [
+     "s4-david-jeff",
+     "s4-reichen-chip",
+     "s4-kelly-jon",
+     "s4-millie-chuck",
+     "s4-tian-jaree",
+     "s4-jon-al",
+     "s4-monica-sheree"
+    ],
+    "out": [
+     "s4-monica-sheree"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Alleppey",
+     "country": "India",
+     "lat": 9.5,
+     "lon": 76.34
+    },
+    "order": [
+     "s4-david-jeff",
+     "s4-jon-al",
+     "s4-kelly-jon",
+     "s4-millie-chuck",
+     "s4-reichen-chip",
+     "s4-tian-jaree"
+    ],
+    "out": [
+     "s4-tian-jaree"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Manukan Island, Kota Kinabalu",
+     "country": "Malaysia",
+     "lat": 5.97,
+     "lon": 115.99
+    },
+    "order": [
+     "s4-jon-al",
+     "s4-reichen-chip",
+     "s4-millie-chuck",
+     "s4-david-jeff",
+     "s4-kelly-jon"
+    ],
+    "out": [],
+    "saved": [
+     "s4-kelly-jon"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Sepilok",
+     "country": "Malaysia",
+     "lat": 5.87,
+     "lon": 117.94
+    },
+    "order": [
+     "s4-reichen-chip",
+     "s4-jon-al",
+     "s4-david-jeff",
+     "s4-kelly-jon",
+     "s4-millie-chuck"
+    ],
+    "out": [
+     "s4-millie-chuck"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Seoul",
+     "country": "South Korea",
+     "lat": 37.58,
+     "lon": 126.977
+    },
+    "order": [
+     "s4-kelly-jon",
+     "s4-reichen-chip",
+     "s4-jon-al",
+     "s4-david-jeff"
+    ],
+    "out": [],
+    "saved": [
+     "s4-david-jeff"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Mooloolaba",
+     "country": "Australia",
+     "lat": -26.68,
+     "lon": 153.12
+    },
+    "order": [
+     "s4-david-jeff",
+     "s4-kelly-jon",
+     "s4-reichen-chip",
+     "s4-jon-al"
+    ],
+    "out": [
+     "s4-jon-al"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Ellis Beach",
+     "country": "Australia",
+     "lat": -16.74,
+     "lon": 145.68
+    },
+    "order": [
+     "s4-david-jeff",
+     "s4-reichen-chip",
+     "s4-kelly-jon"
+    ],
+    "out": [],
+    "saved": [
+     "s4-kelly-jon"
+    ]
+   },
+   {
+    "n": 13,
+    "to": {
+     "place": "Phoenix, Arizona",
+     "country": "United States",
+     "lat": 33.455,
+     "lon": -111.95
+    },
+    "order": [
+     "s4-reichen-chip",
+     "s4-kelly-jon",
+     "s4-david-jeff"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
  "5": {
   "start": {
    "place": "Santa Monica, California",
@@ -286,6 +1435,2901 @@
    }
   ]
  },
+ "6": {
+  "start": {
+   "place": "Chicago, Illinois",
+   "country": "United States",
+   "lat": 41.876,
+   "lon": -87.619
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Grindavík",
+     "country": "Iceland",
+     "lat": 63.88,
+     "lon": -22.45
+    },
+    "order": [
+     "s6-hayden-aaron",
+     "s6-kris-jon",
+     "s6-lena-kristy",
+     "s6-freddy-kendra",
+     "s6-jonathan-victoria",
+     "s6-lori-bolo",
+     "s6-adam-rebecca",
+     "s6-meredith-maria",
+     "s6-don-mary-jean",
+     "s6-gus-hera",
+     "s6-avi-joe"
+    ],
+    "out": [
+     "s6-avi-joe"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Voss",
+     "country": "Norway",
+     "lat": 60.63,
+     "lon": 6.42
+    },
+    "order": [
+     "s6-kris-jon",
+     "s6-jonathan-victoria",
+     "s6-gus-hera",
+     "s6-hayden-aaron",
+     "s6-lori-bolo",
+     "s6-adam-rebecca",
+     "s6-don-mary-jean",
+     "s6-freddy-kendra",
+     "s6-lena-kristy",
+     "s6-meredith-maria"
+    ],
+    "out": [
+     "s6-meredith-maria"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Stockholm",
+     "country": "Sweden",
+     "lat": 59.325,
+     "lon": 18.08
+    },
+    "order": [
+     "s6-hayden-aaron",
+     "s6-kris-jon",
+     "s6-gus-hera",
+     "s6-jonathan-victoria",
+     "s6-adam-rebecca",
+     "s6-freddy-kendra",
+     "s6-lori-bolo",
+     "s6-don-mary-jean",
+     "s6-lena-kristy"
+    ],
+    "out": [
+     "s6-lena-kristy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Gorée Island",
+     "country": "Senegal",
+     "lat": 14.667,
+     "lon": -17.399
+    },
+    "order": [
+     "s6-kris-jon",
+     "s6-jonathan-victoria",
+     "s6-lori-bolo",
+     "s6-hayden-aaron",
+     "s6-freddy-kendra",
+     "s6-adam-rebecca",
+     "s6-gus-hera",
+     "s6-don-mary-jean"
+    ],
+    "out": [],
+    "saved": [
+     "s6-don-mary-jean"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Berlin",
+     "country": "Germany",
+     "lat": 52.516,
+     "lon": 13.378
+    },
+    "order": [
+     "s6-freddy-kendra",
+     "s6-jonathan-victoria",
+     "s6-hayden-aaron",
+     "s6-kris-jon",
+     "s6-gus-hera",
+     "s6-adam-rebecca",
+     "s6-lori-bolo",
+     "s6-don-mary-jean"
+    ],
+    "out": [
+     "s6-don-mary-jean"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Budapest",
+     "country": "Hungary",
+     "lat": 47.502,
+     "lon": 19.035
+    },
+    "order": [
+     "s6-lori-bolo",
+     "s6-kris-jon",
+     "s6-jonathan-victoria",
+     "s6-hayden-aaron",
+     "s6-adam-rebecca",
+     "s6-freddy-kendra",
+     "s6-gus-hera"
+    ],
+    "out": [
+     "s6-gus-hera"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "L'Île-Rousse",
+     "country": "France",
+     "lat": 42.635,
+     "lon": 8.94
+    },
+    "order": [
+     "s6-adam-rebecca",
+     "s6-freddy-kendra",
+     "s6-lori-bolo",
+     "s6-kris-jon",
+     "s6-jonathan-victoria",
+     "s6-hayden-aaron"
+    ],
+    "out": [],
+    "saved": [
+     "s6-hayden-aaron"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Lalibela",
+     "country": "Ethiopia",
+     "lat": 12.03,
+     "lon": 39.04
+    },
+    "order": [
+     "s6-hayden-aaron",
+     "s6-lori-bolo",
+     "s6-kris-jon",
+     "s6-freddy-kendra",
+     "s6-adam-rebecca",
+     "s6-jonathan-victoria"
+    ],
+    "out": [
+     "s6-jonathan-victoria"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Sigiriya",
+     "country": "Sri Lanka",
+     "lat": 7.957,
+     "lon": 80.76
+    },
+    "order": [
+     "s6-kris-jon",
+     "s6-hayden-aaron",
+     "s6-freddy-kendra",
+     "s6-adam-rebecca",
+     "s6-lori-bolo"
+    ],
+    "out": [
+     "s6-lori-bolo"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Shanghai",
+     "country": "China",
+     "lat": 31.24,
+     "lon": 121.49
+    },
+    "order": [
+     "s6-hayden-aaron",
+     "s6-freddy-kendra",
+     "s6-kris-jon",
+     "s6-adam-rebecca"
+    ],
+    "out": [],
+    "saved": [
+     "s6-adam-rebecca"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Xi'an",
+     "country": "China",
+     "lat": 34.26,
+     "lon": 108.94
+    },
+    "order": [
+     "s6-kris-jon",
+     "s6-freddy-kendra",
+     "s6-adam-rebecca",
+     "s6-hayden-aaron"
+    ],
+    "out": [
+     "s6-hayden-aaron"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Chicago, Illinois",
+     "country": "United States",
+     "lat": 41.853,
+     "lon": -87.634
+    },
+    "order": [
+     "s6-freddy-kendra",
+     "s6-kris-jon",
+     "s6-adam-rebecca"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "7": {
+  "start": {
+   "place": "Long Beach, California",
+   "country": "United States",
+   "lat": 33.76,
+   "lon": -118.19
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Cusco",
+     "country": "Peru",
+     "lat": -13.52,
+     "lon": -71.97
+    },
+    "order": [
+     "s7-debbie-bianca",
+     "s7-susan-patrick",
+     "s7-rob-amber",
+     "s7-brian-greg",
+     "s7-lynn-alex",
+     "s7-meredith-gretchen",
+     "s7-ray-deana",
+     "s7-uchenna-joyce",
+     "s7-megan-heidi",
+     "s7-ron-kelly",
+     "s7-ryan-chuck"
+    ],
+    "out": [
+     "s7-ryan-chuck"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Santiago",
+     "country": "Chile",
+     "lat": -33.44,
+     "lon": -70.644
+    },
+    "order": [
+     "s7-rob-amber",
+     "s7-ron-kelly",
+     "s7-ray-deana",
+     "s7-uchenna-joyce",
+     "s7-lynn-alex",
+     "s7-debbie-bianca",
+     "s7-meredith-gretchen",
+     "s7-susan-patrick",
+     "s7-brian-greg",
+     "s7-megan-heidi"
+    ],
+    "out": [
+     "s7-megan-heidi"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Las Heras, Mendoza",
+     "country": "Argentina",
+     "lat": -32.85,
+     "lon": -68.83
+    },
+    "order": [
+     "s7-lynn-alex",
+     "s7-uchenna-joyce",
+     "s7-brian-greg",
+     "s7-ron-kelly",
+     "s7-rob-amber",
+     "s7-ray-deana",
+     "s7-meredith-gretchen",
+     "s7-susan-patrick",
+     "s7-debbie-bianca"
+    ],
+    "out": [
+     "s7-debbie-bianca"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Vicente Casares",
+     "country": "Argentina",
+     "lat": -35.0,
+     "lon": -58.78
+    },
+    "order": [
+     "s7-rob-amber",
+     "s7-brian-greg",
+     "s7-uchenna-joyce",
+     "s7-ron-kelly",
+     "s7-lynn-alex",
+     "s7-ray-deana",
+     "s7-meredith-gretchen",
+     "s7-susan-patrick"
+    ],
+    "out": [
+     "s7-susan-patrick"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Soweto",
+     "country": "South Africa",
+     "lat": -26.27,
+     "lon": 27.86
+    },
+    "order": [
+     "s7-ray-deana",
+     "s7-ron-kelly",
+     "s7-brian-greg",
+     "s7-lynn-alex",
+     "s7-rob-amber",
+     "s7-uchenna-joyce",
+     "s7-meredith-gretchen"
+    ],
+    "out": [],
+    "saved": [
+     "s7-meredith-gretchen"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Makgadikgadi Pans",
+     "country": "Botswana",
+     "lat": -20.7,
+     "lon": 25.5
+    },
+    "order": [
+     "s7-ron-kelly",
+     "s7-rob-amber",
+     "s7-uchenna-joyce",
+     "s7-lynn-alex",
+     "s7-meredith-gretchen",
+     "s7-brian-greg",
+     "s7-ray-deana"
+    ],
+    "out": [
+     "s7-ray-deana"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Khwai",
+     "country": "Botswana",
+     "lat": -19.15,
+     "lon": 23.78
+    },
+    "order": [
+     "s7-rob-amber",
+     "s7-ron-kelly",
+     "s7-uchenna-joyce",
+     "s7-lynn-alex",
+     "s7-meredith-gretchen",
+     "s7-brian-greg"
+    ],
+    "out": [
+     "s7-brian-greg"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Jodhpur",
+     "country": "India",
+     "lat": 26.3,
+     "lon": 73.02
+    },
+    "order": [
+     "s7-uchenna-joyce",
+     "s7-ron-kelly",
+     "s7-rob-amber",
+     "s7-meredith-gretchen",
+     "s7-lynn-alex"
+    ],
+    "out": [
+     "s7-lynn-alex"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Istanbul",
+     "country": "Turkey",
+     "lat": 41.085,
+     "lon": 29.057
+    },
+    "order": [
+     "s7-uchenna-joyce",
+     "s7-meredith-gretchen",
+     "s7-rob-amber",
+     "s7-ron-kelly"
+    ],
+    "out": [],
+    "saved": [
+     "s7-ron-kelly"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "London",
+     "country": "England",
+     "lat": 51.504,
+     "lon": -0.078
+    },
+    "order": [
+     "s7-rob-amber",
+     "s7-ron-kelly",
+     "s7-uchenna-joyce",
+     "s7-meredith-gretchen"
+    ],
+    "out": [
+     "s7-meredith-gretchen"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Hopewell, Hanover",
+     "country": "Jamaica",
+     "lat": 18.45,
+     "lon": -77.95
+    },
+    "order": [
+     "s7-ron-kelly",
+     "s7-rob-amber",
+     "s7-uchenna-joyce"
+    ],
+    "out": [],
+    "saved": [
+     "s7-uchenna-joyce"
+    ]
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Fort Lauderdale, Florida",
+     "country": "United States",
+     "lat": 26.1,
+     "lon": -80.1
+    },
+    "order": [
+     "s7-uchenna-joyce",
+     "s7-rob-amber",
+     "s7-ron-kelly"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "8": {
+  "start": {
+   "place": "New York City, New York",
+   "country": "United States",
+   "lat": 40.703,
+   "lon": -73.995
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Lancaster, Pennsylvania",
+     "country": "United States",
+     "lat": 40.04,
+     "lon": -76.3
+    },
+    "order": [
+     "s8-godlewski-family",
+     "s8-gaghan-family",
+     "s8-weaver-family",
+     "s8-rogers-family",
+     "s8-schroeder-family",
+     "s8-paolo-family",
+     "s8-bransen-family",
+     "s8-aiello-family",
+     "s8-linz-family",
+     "s8-black-family"
+    ],
+    "out": [
+     "s8-black-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Middleburg, Virginia",
+     "country": "United States",
+     "lat": 38.97,
+     "lon": -77.74
+    },
+    "order": [
+     "s8-weaver-family",
+     "s8-linz-family",
+     "s8-godlewski-family",
+     "s8-schroeder-family",
+     "s8-aiello-family",
+     "s8-bransen-family",
+     "s8-gaghan-family",
+     "s8-paolo-family",
+     "s8-rogers-family"
+    ],
+    "out": [
+     "s8-rogers-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Huntsville, Alabama",
+     "country": "United States",
+     "lat": 34.711,
+     "lon": -86.654
+    },
+    "order": [
+     "s8-bransen-family",
+     "s8-linz-family",
+     "s8-schroeder-family",
+     "s8-godlewski-family",
+     "s8-weaver-family",
+     "s8-paolo-family",
+     "s8-gaghan-family",
+     "s8-aiello-family"
+    ],
+    "out": [
+     "s8-aiello-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "New Orleans, Louisiana",
+     "country": "United States",
+     "lat": 29.958,
+     "lon": -90.065
+    },
+    "order": [
+     "s8-bransen-family",
+     "s8-paolo-family",
+     "s8-linz-family",
+     "s8-godlewski-family",
+     "s8-weaver-family",
+     "s8-gaghan-family",
+     "s8-schroeder-family"
+    ],
+    "out": [
+     "s8-schroeder-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Panama City",
+     "country": "Panama",
+     "lat": 8.996,
+     "lon": -79.59
+    },
+    "order": [
+     "s8-paolo-family",
+     "s8-weaver-family",
+     "s8-bransen-family",
+     "s8-linz-family",
+     "s8-gaghan-family",
+     "s8-godlewski-family"
+    ],
+    "out": [],
+    "saved": [
+     "s8-godlewski-family"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Quepos",
+     "country": "Costa Rica",
+     "lat": 9.43,
+     "lon": -84.16
+    },
+    "order": [
+     "s8-paolo-family",
+     "s8-linz-family",
+     "s8-bransen-family",
+     "s8-godlewski-family",
+     "s8-weaver-family",
+     "s8-gaghan-family"
+    ],
+    "out": [
+     "s8-gaghan-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Fort McDowell, Arizona",
+     "country": "United States",
+     "lat": 33.64,
+     "lon": -111.69
+    },
+    "order": [
+     "s8-godlewski-family",
+     "s8-weaver-family",
+     "s8-linz-family",
+     "s8-paolo-family",
+     "s8-bransen-family"
+    ],
+    "out": [],
+    "saved": [
+     "s8-bransen-family"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Lake Powell, Arizona",
+     "country": "United States",
+     "lat": 36.95,
+     "lon": -111.45
+    },
+    "order": [
+     "s8-godlewski-family",
+     "s8-linz-family",
+     "s8-weaver-family",
+     "s8-bransen-family",
+     "s8-paolo-family"
+    ],
+    "out": [
+     "s8-paolo-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Salt Lake City, Utah",
+     "country": "United States",
+     "lat": 40.729,
+     "lon": -111.874
+    },
+    "order": [
+     "s8-linz-family",
+     "s8-bransen-family",
+     "s8-godlewski-family",
+     "s8-weaver-family"
+    ],
+    "out": [],
+    "saved": [
+     "s8-weaver-family"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Absarokee, Montana",
+     "country": "United States",
+     "lat": 45.52,
+     "lon": -109.44
+    },
+    "order": [
+     "s8-bransen-family",
+     "s8-linz-family",
+     "s8-weaver-family",
+     "s8-godlewski-family"
+    ],
+    "out": [
+     "s8-godlewski-family"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Lewiston, New York",
+     "country": "United States",
+     "lat": 43.17,
+     "lon": -79.04
+    },
+    "order": [
+     "s8-linz-family",
+     "s8-bransen-family",
+     "s8-weaver-family"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "9": {
+  "start": {
+   "place": "Morrison, Colorado",
+   "country": "United States",
+   "lat": 39.665,
+   "lon": -105.205
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "São Paulo",
+     "country": "Brazil",
+     "lat": -23.547,
+     "lon": -46.665
+    },
+    "order": [
+     "s9-eric-jeremy",
+     "s9-bj-tyler",
+     "s9-wanda-desiree",
+     "s9-dave-lori",
+     "s9-lake-michelle",
+     "s9-joseph-monica",
+     "s9-ray-yolanda",
+     "s9-fran-barry",
+     "s9-danielle-dani",
+     "s9-lisa-joni",
+     "s9-john-scott"
+    ],
+    "out": [
+     "s9-john-scott"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Brotas",
+     "country": "Brazil",
+     "lat": -22.283,
+     "lon": -48.127
+    },
+    "order": [
+     "s9-bj-tyler",
+     "s9-eric-jeremy",
+     "s9-joseph-monica",
+     "s9-dave-lori",
+     "s9-ray-yolanda",
+     "s9-wanda-desiree",
+     "s9-lake-michelle",
+     "s9-danielle-dani",
+     "s9-fran-barry",
+     "s9-lisa-joni"
+    ],
+    "out": [
+     "s9-lisa-joni"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Munich",
+     "country": "Germany",
+     "lat": 48.153,
+     "lon": 11.582
+    },
+    "order": [
+     "s9-eric-jeremy",
+     "s9-bj-tyler",
+     "s9-lake-michelle",
+     "s9-fran-barry",
+     "s9-dave-lori",
+     "s9-joseph-monica",
+     "s9-ray-yolanda",
+     "s9-danielle-dani",
+     "s9-wanda-desiree"
+    ],
+    "out": [
+     "s9-wanda-desiree"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Calatafimi-Segesta",
+     "country": "Italy",
+     "lat": 37.939,
+     "lon": 12.833
+    },
+    "order": [
+     "s9-bj-tyler",
+     "s9-eric-jeremy",
+     "s9-joseph-monica",
+     "s9-fran-barry",
+     "s9-lake-michelle",
+     "s9-dave-lori",
+     "s9-ray-yolanda",
+     "s9-danielle-dani"
+    ],
+    "out": [
+     "s9-danielle-dani"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Syracuse",
+     "country": "Italy",
+     "lat": 37.06,
+     "lon": 15.292
+    },
+    "order": [
+     "s9-eric-jeremy",
+     "s9-bj-tyler",
+     "s9-joseph-monica",
+     "s9-fran-barry",
+     "s9-lake-michelle",
+     "s9-ray-yolanda",
+     "s9-dave-lori"
+    ],
+    "out": [
+     "s9-dave-lori"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Rio",
+     "country": "Greece",
+     "lat": 38.3,
+     "lon": 21.79
+    },
+    "order": [
+     "s9-eric-jeremy",
+     "s9-joseph-monica",
+     "s9-ray-yolanda",
+     "s9-fran-barry",
+     "s9-bj-tyler",
+     "s9-lake-michelle"
+    ],
+    "out": [
+     "s9-lake-michelle"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Jabrin",
+     "country": "Oman",
+     "lat": 22.917,
+     "lon": 57.283
+    },
+    "order": [
+     "s9-fran-barry",
+     "s9-joseph-monica",
+     "s9-ray-yolanda",
+     "s9-eric-jeremy",
+     "s9-bj-tyler"
+    ],
+    "out": [],
+    "saved": [
+     "s9-bj-tyler"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Fremantle",
+     "country": "Australia",
+     "lat": -32.056,
+     "lon": 115.745
+    },
+    "order": [
+     "s9-eric-jeremy",
+     "s9-joseph-monica",
+     "s9-bj-tyler",
+     "s9-ray-yolanda",
+     "s9-fran-barry"
+    ],
+    "out": [
+     "s9-fran-barry"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Lake Bennett",
+     "country": "Australia",
+     "lat": -13.0,
+     "lon": 131.1
+    },
+    "order": [
+     "s9-ray-yolanda",
+     "s9-eric-jeremy",
+     "s9-joseph-monica",
+     "s9-bj-tyler"
+    ],
+    "out": [],
+    "saved": [
+     "s9-bj-tyler"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Bangkok",
+     "country": "Thailand",
+     "lat": 13.767,
+     "lon": 100.514
+    },
+    "order": [
+     "s9-bj-tyler",
+     "s9-eric-jeremy",
+     "s9-ray-yolanda",
+     "s9-joseph-monica"
+    ],
+    "out": [
+     "s9-joseph-monica"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Yamanakako",
+     "country": "Japan",
+     "lat": 35.415,
+     "lon": 138.865
+    },
+    "order": [
+     "s9-bj-tyler",
+     "s9-eric-jeremy",
+     "s9-ray-yolanda"
+    ],
+    "out": [],
+    "saved": [
+     "s9-ray-yolanda"
+    ]
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Morrison, Colorado",
+     "country": "United States",
+     "lat": 39.665,
+     "lon": -105.205
+    },
+    "order": [
+     "s9-bj-tyler",
+     "s9-eric-jeremy",
+     "s9-ray-yolanda"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "10": {
+  "start": {
+   "place": "Seattle, Washington",
+   "country": "United States",
+   "lat": 47.646,
+   "lon": -122.334
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Juyongguan, Beijing",
+     "country": "China",
+     "lat": 40.285,
+     "lon": 116.07
+    },
+    "order": [
+     "s10-tyler-james",
+     "s10-duke-lauren",
+     "s10-peter-sarah",
+     "s10-dustin-kandice",
+     "s10-rob-kimberly",
+     "s10-kellie-jamie",
+     "s10-erwin-godwin",
+     "s10-tom-terry",
+     "s10-lyn-karlyn",
+     "s10-david-mary",
+     "s10-vipul-arti",
+     "s10-bilal-sa-eed"
+    ],
+    "out": [
+     "s10-vipul-arti",
+     "s10-bilal-sa-eed"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Ulaanbaatar",
+     "country": "Mongolia",
+     "lat": 47.918,
+     "lon": 106.917
+    },
+    "order": [
+     "s10-peter-sarah",
+     "s10-tyler-james",
+     "s10-duke-lauren",
+     "s10-tom-terry",
+     "s10-dustin-kandice",
+     "s10-rob-kimberly",
+     "s10-david-mary",
+     "s10-erwin-godwin",
+     "s10-lyn-karlyn",
+     "s10-kellie-jamie"
+    ],
+    "out": [
+     "s10-kellie-jamie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Phố Vác",
+     "country": "Vietnam",
+     "lat": 20.74,
+     "lon": 105.9
+    },
+    "order": [
+     "s10-erwin-godwin",
+     "s10-tyler-james",
+     "s10-rob-kimberly",
+     "s10-dustin-kandice",
+     "s10-peter-sarah",
+     "s10-lyn-karlyn",
+     "s10-david-mary",
+     "s10-tom-terry",
+     "s10-duke-lauren"
+    ],
+    "out": [
+     "s10-duke-lauren"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Hạ Long Bay",
+     "country": "Vietnam",
+     "lat": 20.84,
+     "lon": 107.07
+    },
+    "order": [
+     "s10-rob-kimberly",
+     "s10-peter-sarah",
+     "s10-tyler-james",
+     "s10-erwin-godwin",
+     "s10-david-mary",
+     "s10-lyn-karlyn",
+     "s10-dustin-kandice",
+     "s10-tom-terry"
+    ],
+    "out": [
+     "s10-tom-terry"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Chennai",
+     "country": "India",
+     "lat": 13.083,
+     "lon": 80.27
+    },
+    "order": [
+     "s10-peter-sarah",
+     "s10-dustin-kandice",
+     "s10-rob-kimberly",
+     "s10-erwin-godwin",
+     "s10-lyn-karlyn",
+     "s10-tyler-james",
+     "s10-david-mary"
+    ],
+    "out": [],
+    "saved": [
+     "s10-david-mary"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Kuwait City",
+     "country": "Kuwait",
+     "lat": 29.372,
+     "lon": 47.994
+    },
+    "order": [
+     "s10-david-mary",
+     "s10-dustin-kandice",
+     "s10-rob-kimberly",
+     "s10-lyn-karlyn",
+     "s10-erwin-godwin",
+     "s10-tyler-james",
+     "s10-peter-sarah"
+    ],
+    "out": [
+     "s10-peter-sarah"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Bel Ombre",
+     "country": "Mauritius",
+     "lat": -20.5,
+     "lon": 57.42
+    },
+    "order": [
+     "s10-dustin-kandice",
+     "s10-tyler-james",
+     "s10-rob-kimberly",
+     "s10-erwin-godwin",
+     "s10-lyn-karlyn",
+     "s10-david-mary"
+    ],
+    "out": [],
+    "saved": [
+     "s10-david-mary"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Antananarivo",
+     "country": "Madagascar",
+     "lat": -18.91,
+     "lon": 47.525
+    },
+    "order": [
+     "s10-dustin-kandice",
+     "s10-tyler-james",
+     "s10-rob-kimberly",
+     "s10-erwin-godwin",
+     "s10-lyn-karlyn",
+     "s10-david-mary"
+    ],
+    "out": [
+     "s10-david-mary"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Kyiv",
+     "country": "Ukraine",
+     "lat": 50.427,
+     "lon": 30.563
+    },
+    "order": [
+     "s10-tyler-james",
+     "s10-dustin-kandice",
+     "s10-rob-kimberly",
+     "s10-lyn-karlyn",
+     "s10-erwin-godwin"
+    ],
+    "out": [
+     "s10-erwin-godwin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Atlas Mountains",
+     "country": "Morocco",
+     "lat": 31.3,
+     "lon": -7.2
+    },
+    "order": [
+     "s10-tyler-james",
+     "s10-lyn-karlyn",
+     "s10-rob-kimberly",
+     "s10-dustin-kandice"
+    ],
+    "out": [],
+    "saved": [
+     "s10-dustin-kandice"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Barcelona",
+     "country": "Spain",
+     "lat": 41.368,
+     "lon": 2.153
+    },
+    "order": [
+     "s10-rob-kimberly",
+     "s10-lyn-karlyn",
+     "s10-tyler-james",
+     "s10-dustin-kandice"
+    ],
+    "out": [
+     "s10-dustin-kandice"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Garrison, New York",
+     "country": "United States",
+     "lat": 41.382,
+     "lon": -73.947
+    },
+    "order": [
+     "s10-tyler-james",
+     "s10-rob-kimberly",
+     "s10-lyn-karlyn"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "11": {
+  "start": {
+   "place": "Palmetto Bay, Florida",
+   "country": "United States",
+   "lat": 25.614,
+   "lon": -80.307
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Cotopaxi National Park",
+     "country": "Ecuador",
+     "lat": -0.683,
+     "lon": -78.437
+    },
+    "order": [
+     "s11-rob-amber",
+     "s11-oswald-danny",
+     "s11-teri-ian",
+     "s11-eric-danielle",
+     "s11-joe-bill",
+     "s11-dustin-kandice",
+     "s11-uchenna-joyce",
+     "s11-charla-mirna",
+     "s11-david-mary",
+     "s11-kevin-drew",
+     "s11-john-vito-jill"
+    ],
+    "out": [
+     "s11-john-vito-jill"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "San Pedro de Atacama",
+     "country": "Chile",
+     "lat": -22.92,
+     "lon": -68.2
+    },
+    "order": [
+     "s11-rob-amber",
+     "s11-oswald-danny",
+     "s11-joe-bill",
+     "s11-eric-danielle",
+     "s11-uchenna-joyce",
+     "s11-dustin-kandice",
+     "s11-teri-ian",
+     "s11-charla-mirna",
+     "s11-david-mary",
+     "s11-kevin-drew"
+    ],
+    "out": [
+     "s11-kevin-drew"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Petrohué",
+     "country": "Chile",
+     "lat": -41.125,
+     "lon": -72.43
+    },
+    "order": [
+     "s11-rob-amber",
+     "s11-uchenna-joyce",
+     "s11-eric-danielle",
+     "s11-dustin-kandice",
+     "s11-oswald-danny",
+     "s11-teri-ian",
+     "s11-joe-bill",
+     "s11-charla-mirna",
+     "s11-david-mary"
+    ],
+    "out": [
+     "s11-david-mary"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Isla Redonda, Ushuaia",
+     "country": "Argentina",
+     "lat": -54.84,
+     "lon": -68.57
+    },
+    "order": [
+     "s11-oswald-danny",
+     "s11-eric-danielle",
+     "s11-teri-ian",
+     "s11-joe-bill",
+     "s11-dustin-kandice",
+     "s11-uchenna-joyce",
+     "s11-charla-mirna",
+     "s11-rob-amber"
+    ],
+    "out": [
+     "s11-rob-amber"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Maputo",
+     "country": "Mozambique",
+     "lat": -25.969,
+     "lon": 32.568
+    },
+    "order": [
+     "s11-charla-mirna",
+     "s11-dustin-kandice",
+     "s11-teri-ian",
+     "s11-oswald-danny",
+     "s11-joe-bill",
+     "s11-eric-danielle",
+     "s11-uchenna-joyce"
+    ],
+    "out": [],
+    "saved": [
+     "s11-uchenna-joyce"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Zanzibar City",
+     "country": "Tanzania",
+     "lat": -6.162,
+     "lon": 39.189
+    },
+    "order": [
+     "s11-charla-mirna",
+     "s11-oswald-danny",
+     "s11-uchenna-joyce",
+     "s11-dustin-kandice",
+     "s11-eric-danielle",
+     "s11-joe-bill",
+     "s11-teri-ian"
+    ],
+    "out": [
+     "s11-teri-ian"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Warsaw",
+     "country": "Poland",
+     "lat": 52.215,
+     "lon": 21.035
+    },
+    "order": [
+     "s11-dustin-kandice",
+     "s11-oswald-danny",
+     "s11-uchenna-joyce",
+     "s11-charla-mirna",
+     "s11-eric-danielle",
+     "s11-joe-bill"
+    ],
+    "out": [],
+    "saved": [
+     "s11-joe-bill"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Sułoszowa",
+     "country": "Poland",
+     "lat": 50.246,
+     "lon": 19.783
+    },
+    "order": [
+     "s11-oswald-danny",
+     "s11-uchenna-joyce",
+     "s11-dustin-kandice",
+     "s11-charla-mirna",
+     "s11-eric-danielle",
+     "s11-joe-bill"
+    ],
+    "out": [
+     "s11-joe-bill"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Kuala Lumpur",
+     "country": "Malaysia",
+     "lat": 3.145,
+     "lon": 101.69
+    },
+    "order": [
+     "s11-dustin-kandice",
+     "s11-charla-mirna",
+     "s11-eric-danielle",
+     "s11-oswald-danny",
+     "s11-uchenna-joyce"
+    ],
+    "out": [
+     "s11-uchenna-joyce"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Hong Kong",
+     "country": "China",
+     "lat": 22.27,
+     "lon": 114.183
+    },
+    "order": [
+     "s11-oswald-danny",
+     "s11-dustin-kandice",
+     "s11-charla-mirna",
+     "s11-eric-danielle"
+    ],
+    "out": [],
+    "saved": [
+     "s11-eric-danielle"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Taipa, Macau",
+     "country": "China",
+     "lat": 22.155,
+     "lon": 113.555
+    },
+    "order": [
+     "s11-dustin-kandice",
+     "s11-charla-mirna",
+     "s11-eric-danielle",
+     "s11-oswald-danny"
+    ],
+    "out": [],
+    "saved": [
+     "s11-oswald-danny"
+    ]
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Humåtak",
+     "country": "Guam",
+     "lat": 13.29,
+     "lon": 144.74
+    },
+    "order": [
+     "s11-dustin-kandice",
+     "s11-eric-danielle",
+     "s11-charla-mirna",
+     "s11-oswald-danny"
+    ],
+    "out": [
+     "s11-oswald-danny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 13,
+    "to": {
+     "place": "San Francisco, California",
+     "country": "United States",
+     "lat": 37.768,
+     "lon": -122.47
+    },
+    "order": [
+     "s11-eric-danielle",
+     "s11-dustin-kandice",
+     "s11-charla-mirna"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "12": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.084,
+   "lon": -118.435
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Clifden",
+     "country": "Ireland",
+     "lat": 53.489,
+     "lon": -10.018
+    },
+    "order": [
+     "s12-azaria-hendekea",
+     "s12-kynt-vyxsin",
+     "s12-tk-rachel",
+     "s12-lorena-jason",
+     "s12-nicolas-donald",
+     "s12-shana-jennifer",
+     "s12-ron-christina",
+     "s12-kate-pat",
+     "s12-marianna-julia",
+     "s12-nathan-jennifer",
+     "s12-ari-staella"
+    ],
+    "out": [
+     "s12-ari-staella"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Durgerdam",
+     "country": "Netherlands",
+     "lat": 52.389,
+     "lon": 5.0
+    },
+    "order": [
+     "s12-lorena-jason",
+     "s12-nathan-jennifer",
+     "s12-shana-jennifer",
+     "s12-kynt-vyxsin",
+     "s12-azaria-hendekea",
+     "s12-tk-rachel",
+     "s12-marianna-julia",
+     "s12-nicolas-donald",
+     "s12-ron-christina",
+     "s12-kate-pat"
+    ],
+    "out": [
+     "s12-kate-pat"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Bingo",
+     "country": "Burkina Faso",
+     "lat": 12.3,
+     "lon": -1.82
+    },
+    "order": [
+     "s12-azaria-hendekea",
+     "s12-tk-rachel",
+     "s12-nathan-jennifer",
+     "s12-kynt-vyxsin",
+     "s12-ron-christina",
+     "s12-nicolas-donald",
+     "s12-shana-jennifer",
+     "s12-lorena-jason",
+     "s12-marianna-julia"
+    ],
+    "out": [
+     "s12-marianna-julia"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Ouagadougou",
+     "country": "Burkina Faso",
+     "lat": 12.371,
+     "lon": -1.519
+    },
+    "order": [
+     "s12-azaria-hendekea",
+     "s12-nathan-jennifer",
+     "s12-ron-christina",
+     "s12-nicolas-donald",
+     "s12-kynt-vyxsin",
+     "s12-shana-jennifer",
+     "s12-tk-rachel",
+     "s12-lorena-jason"
+    ],
+    "out": [
+     "s12-lorena-jason"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Rumšiškės",
+     "country": "Lithuania",
+     "lat": 54.867,
+     "lon": 24.2
+    },
+    "order": [
+     "s12-tk-rachel",
+     "s12-kynt-vyxsin",
+     "s12-ron-christina",
+     "s12-azaria-hendekea",
+     "s12-nathan-jennifer",
+     "s12-nicolas-donald",
+     "s12-shana-jennifer"
+    ],
+    "out": [
+     "s12-shana-jennifer"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Dubrovnik",
+     "country": "Croatia",
+     "lat": 42.65,
+     "lon": 18.11
+    },
+    "order": [
+     "s12-ron-christina",
+     "s12-kynt-vyxsin",
+     "s12-nathan-jennifer",
+     "s12-tk-rachel",
+     "s12-nicolas-donald",
+     "s12-azaria-hendekea"
+    ],
+    "out": [
+     "s12-azaria-hendekea"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Florence",
+     "country": "Italy",
+     "lat": 43.762,
+     "lon": 11.248
+    },
+    "order": [
+     "s12-nicolas-donald",
+     "s12-nathan-jennifer",
+     "s12-ron-christina",
+     "s12-tk-rachel",
+     "s12-kynt-vyxsin"
+    ],
+    "out": [],
+    "saved": [
+     "s12-kynt-vyxsin"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Mumbai",
+     "country": "India",
+     "lat": 19.042,
+     "lon": 72.819
+    },
+    "order": [
+     "s12-tk-rachel",
+     "s12-nicolas-donald",
+     "s12-ron-christina",
+     "s12-nathan-jennifer",
+     "s12-kynt-vyxsin"
+    ],
+    "out": [
+     "s12-kynt-vyxsin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Osaka",
+     "country": "Japan",
+     "lat": 34.654,
+     "lon": 135.43
+    },
+    "order": [
+     "s12-ron-christina",
+     "s12-nathan-jennifer",
+     "s12-nicolas-donald",
+     "s12-tk-rachel"
+    ],
+    "out": [],
+    "saved": [
+     "s12-tk-rachel"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Taipei",
+     "country": "Taiwan",
+     "lat": 25.036,
+     "lon": 121.52
+    },
+    "order": [
+     "s12-ron-christina",
+     "s12-tk-rachel",
+     "s12-nicolas-donald",
+     "s12-nathan-jennifer"
+    ],
+    "out": [
+     "s12-nathan-jennifer"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Girdwood, Alaska",
+     "country": "United States",
+     "lat": 60.966,
+     "lon": -149.125
+    },
+    "order": [
+     "s12-tk-rachel",
+     "s12-ron-christina",
+     "s12-nicolas-donald"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "13": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.014,
+   "lon": -118.288
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Salvador",
+     "country": "Brazil",
+     "lat": -12.973,
+     "lon": -38.518
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-ken-tina",
+     "s13-terence-sarah",
+     "s13-mark-bill",
+     "s13-kelly-christy",
+     "s13-toni-dallas",
+     "s13-andrew-dan",
+     "s13-aja-ty",
+     "s13-anthony-stephanie",
+     "s13-marisa-brooke",
+     "s13-anita-arthur"
+    ],
+    "out": [
+     "s13-anita-arthur"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Fortaleza",
+     "country": "Brazil",
+     "lat": -3.775,
+     "lon": -38.52
+    },
+    "order": [
+     "s13-ken-tina",
+     "s13-mark-bill",
+     "s13-terence-sarah",
+     "s13-aja-ty",
+     "s13-toni-dallas",
+     "s13-nick-starr",
+     "s13-kelly-christy",
+     "s13-andrew-dan",
+     "s13-marisa-brooke",
+     "s13-anthony-stephanie"
+    ],
+    "out": [
+     "s13-anthony-stephanie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "La Paz",
+     "country": "Bolivia",
+     "lat": -16.51,
+     "lon": -68.13
+    },
+    "order": [
+     "s13-ken-tina",
+     "s13-toni-dallas",
+     "s13-terence-sarah",
+     "s13-marisa-brooke",
+     "s13-aja-ty",
+     "s13-nick-starr",
+     "s13-andrew-dan",
+     "s13-kelly-christy",
+     "s13-mark-bill"
+    ],
+    "out": [
+     "s13-mark-bill"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Tauranga",
+     "country": "New Zealand",
+     "lat": -37.72,
+     "lon": 176.15
+    },
+    "order": [
+     "s13-ken-tina",
+     "s13-terence-sarah",
+     "s13-kelly-christy",
+     "s13-toni-dallas",
+     "s13-nick-starr",
+     "s13-andrew-dan",
+     "s13-aja-ty",
+     "s13-marisa-brooke"
+    ],
+    "out": [
+     "s13-marisa-brooke"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Siem Reap",
+     "country": "Cambodia",
+     "lat": 13.441,
+     "lon": 103.859
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-toni-dallas",
+     "s13-terence-sarah",
+     "s13-ken-tina",
+     "s13-kelly-christy",
+     "s13-andrew-dan",
+     "s13-aja-ty"
+    ],
+    "out": [
+     "s13-aja-ty"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Delhi",
+     "country": "India",
+     "lat": 28.553,
+     "lon": 77.259
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-kelly-christy",
+     "s13-toni-dallas",
+     "s13-terence-sarah",
+     "s13-andrew-dan",
+     "s13-ken-tina"
+    ],
+    "out": [],
+    "saved": [
+     "s13-ken-tina"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Delhi",
+     "country": "India",
+     "lat": 28.593,
+     "lon": 77.251
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-toni-dallas",
+     "s13-terence-sarah",
+     "s13-ken-tina",
+     "s13-andrew-dan",
+     "s13-kelly-christy"
+    ],
+    "out": [
+     "s13-kelly-christy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Almaty",
+     "country": "Kazakhstan",
+     "lat": 43.25,
+     "lon": 76.945
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-toni-dallas",
+     "s13-ken-tina",
+     "s13-andrew-dan",
+     "s13-terence-sarah"
+    ],
+    "out": [
+     "s13-terence-sarah"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Moscow",
+     "country": "Russia",
+     "lat": 55.705,
+     "lon": 37.595
+    },
+    "order": [
+     "s13-toni-dallas",
+     "s13-ken-tina",
+     "s13-nick-starr",
+     "s13-andrew-dan"
+    ],
+    "out": [],
+    "saved": [
+     "s13-andrew-dan"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Moscow",
+     "country": "Russia",
+     "lat": 55.826,
+     "lon": 37.638
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-andrew-dan",
+     "s13-ken-tina",
+     "s13-toni-dallas"
+    ],
+    "out": [
+     "s13-toni-dallas"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Portland, Oregon",
+     "country": "United States",
+     "lat": 45.525,
+     "lon": -122.716
+    },
+    "order": [
+     "s13-nick-starr",
+     "s13-ken-tina",
+     "s13-andrew-dan"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "14": {
+  "start": {
+   "place": "Los Alamitos, California",
+   "country": "United States",
+   "lat": 33.79,
+   "lon": -118.05
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Stechelberg",
+     "country": "Switzerland",
+     "lat": 46.55,
+     "lon": 7.9
+    },
+    "order": [
+     "s14-margie-luke",
+     "s14-tammy-victor",
+     "s14-mark-michael",
+     "s14-mel-mike",
+     "s14-amanda-kris",
+     "s14-brad-victoria",
+     "s14-jaime-cara",
+     "s14-kisha-jen",
+     "s14-steve-linda",
+     "s14-christie-jodi",
+     "s14-preston-jennifer"
+    ],
+    "out": [
+     "s14-preston-jennifer"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Salzburg",
+     "country": "Austria",
+     "lat": 47.762,
+     "lon": 13.06
+    },
+    "order": [
+     "s14-tammy-victor",
+     "s14-mel-mike",
+     "s14-amanda-kris",
+     "s14-margie-luke",
+     "s14-brad-victoria",
+     "s14-jaime-cara",
+     "s14-kisha-jen",
+     "s14-mark-michael",
+     "s14-christie-jodi",
+     "s14-steve-linda"
+    ],
+    "out": [
+     "s14-steve-linda"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Bran",
+     "country": "Romania",
+     "lat": 45.515,
+     "lon": 25.367
+    },
+    "order": [
+     "s14-mel-mike",
+     "s14-amanda-kris",
+     "s14-kisha-jen",
+     "s14-margie-luke",
+     "s14-mark-michael",
+     "s14-christie-jodi",
+     "s14-jaime-cara",
+     "s14-tammy-victor",
+     "s14-brad-victoria"
+    ],
+    "out": [
+     "s14-brad-victoria"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Krasnoyarsk",
+     "country": "Russia",
+     "lat": 56.01,
+     "lon": 92.853
+    },
+    "order": [
+     "s14-christie-jodi",
+     "s14-kisha-jen",
+     "s14-tammy-victor",
+     "s14-margie-luke",
+     "s14-jaime-cara",
+     "s14-mel-mike",
+     "s14-mark-michael",
+     "s14-amanda-kris"
+    ],
+    "out": [
+     "s14-amanda-kris"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Novosibirsk",
+     "country": "Russia",
+     "lat": 55.03,
+     "lon": 82.92
+    },
+    "order": [
+     "s14-margie-luke",
+     "s14-tammy-victor",
+     "s14-jaime-cara",
+     "s14-mel-mike",
+     "s14-mark-michael",
+     "s14-kisha-jen",
+     "s14-christie-jodi"
+    ],
+    "out": [],
+    "saved": [
+     "s14-christie-jodi"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Amber",
+     "country": "India",
+     "lat": 26.986,
+     "lon": 75.845
+    },
+    "order": [
+     "s14-tammy-victor",
+     "s14-mel-mike",
+     "s14-kisha-jen",
+     "s14-margie-luke",
+     "s14-jaime-cara",
+     "s14-mark-michael",
+     "s14-christie-jodi"
+    ],
+    "out": [
+     "s14-christie-jodi"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Phuket",
+     "country": "Thailand",
+     "lat": 7.88,
+     "lon": 98.39
+    },
+    "order": [
+     "s14-tammy-victor",
+     "s14-jaime-cara",
+     "s14-mark-michael",
+     "s14-margie-luke",
+     "s14-kisha-jen",
+     "s14-mel-mike"
+    ],
+    "out": [
+     "s14-mel-mike"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Bangkok",
+     "country": "Thailand",
+     "lat": 13.765,
+     "lon": 100.531
+    },
+    "order": [
+     "s14-margie-luke",
+     "s14-jaime-cara",
+     "s14-tammy-victor",
+     "s14-kisha-jen",
+     "s14-mark-michael"
+    ],
+    "out": [],
+    "saved": [
+     "s14-mark-michael"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Guilin",
+     "country": "China",
+     "lat": 25.272,
+     "lon": 110.292
+    },
+    "order": [
+     "s14-kisha-jen",
+     "s14-tammy-victor",
+     "s14-margie-luke",
+     "s14-jaime-cara",
+     "s14-mark-michael"
+    ],
+    "out": [
+     "s14-mark-michael"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Beijing",
+     "country": "China",
+     "lat": 39.94,
+     "lon": 116.397
+    },
+    "order": [
+     "s14-jaime-cara",
+     "s14-margie-luke",
+     "s14-tammy-victor",
+     "s14-kisha-jen"
+    ],
+    "out": [],
+    "saved": [
+     "s14-kisha-jen"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Beijing",
+     "country": "China",
+     "lat": 39.993,
+     "lon": 116.396
+    },
+    "order": [
+     "s14-tammy-victor",
+     "s14-margie-luke",
+     "s14-jaime-cara",
+     "s14-kisha-jen"
+    ],
+    "out": [
+     "s14-kisha-jen"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Waikapu",
+     "country": "United States",
+     "lat": 20.85,
+     "lon": -156.51
+    },
+    "order": [
+     "s14-tammy-victor",
+     "s14-jaime-cara",
+     "s14-margie-luke"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "15": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.08,
+   "lon": -118.25
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Tokyo",
+     "country": "Japan",
+     "lat": 35.654,
+     "lon": 139.708
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-zev-justin",
+     "s15-lance-keri",
+     "s15-marcy-ron",
+     "s15-flight-time-big-easy",
+     "s15-brian-ericka",
+     "s15-gary-matt",
+     "s15-garrett-jessica",
+     "s15-sam-dan",
+     "s15-mika-canaan",
+     "s15-maria-tiffany",
+     "s15-eric-lisa"
+    ],
+    "out": [
+     "s15-eric-lisa"
+    ],
+    "saved": [
+     "s15-maria-tiffany"
+    ]
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Cái Bè",
+     "country": "Vietnam",
+     "lat": 10.34,
+     "lon": 106.03
+    },
+    "order": [
+     "s15-gary-matt",
+     "s15-sam-dan",
+     "s15-flight-time-big-easy",
+     "s15-lance-keri",
+     "s15-zev-justin",
+     "s15-meghan-cheyne",
+     "s15-maria-tiffany",
+     "s15-mika-canaan",
+     "s15-marcy-ron",
+     "s15-brian-ericka",
+     "s15-garrett-jessica"
+    ],
+    "out": [
+     "s15-garrett-jessica"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "lat": 10.777,
+     "lon": 106.696
+    },
+    "order": [
+     "s15-flight-time-big-easy",
+     "s15-meghan-cheyne",
+     "s15-gary-matt",
+     "s15-brian-ericka",
+     "s15-sam-dan",
+     "s15-maria-tiffany",
+     "s15-mika-canaan",
+     "s15-zev-justin",
+     "s15-lance-keri",
+     "s15-marcy-ron"
+    ],
+    "out": [
+     "s15-marcy-ron"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Phnom Penh",
+     "country": "Cambodia",
+     "lat": 11.576,
+     "lon": 104.923
+    },
+    "order": [
+     "s15-sam-dan",
+     "s15-flight-time-big-easy",
+     "s15-brian-ericka",
+     "s15-gary-matt",
+     "s15-meghan-cheyne",
+     "s15-lance-keri",
+     "s15-mika-canaan",
+     "s15-maria-tiffany",
+     "s15-zev-justin"
+    ],
+    "out": [
+     "s15-zev-justin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Dubai",
+     "country": "United Arab Emirates",
+     "lat": 25.133,
+     "lon": 55.185
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-brian-ericka",
+     "s15-flight-time-big-easy",
+     "s15-gary-matt",
+     "s15-sam-dan",
+     "s15-maria-tiffany",
+     "s15-mika-canaan",
+     "s15-lance-keri"
+    ],
+    "out": [
+     "s15-lance-keri"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Palm Jumeirah",
+     "country": "United Arab Emirates",
+     "lat": 25.131,
+     "lon": 55.117
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-maria-tiffany",
+     "s15-sam-dan",
+     "s15-brian-ericka",
+     "s15-gary-matt",
+     "s15-flight-time-big-easy",
+     "s15-mika-canaan"
+    ],
+    "out": [
+     "s15-mika-canaan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Zoutkamp",
+     "country": "Netherlands",
+     "lat": 53.335,
+     "lon": 6.29
+    },
+    "order": [
+     "s15-sam-dan",
+     "s15-meghan-cheyne",
+     "s15-flight-time-big-easy",
+     "s15-gary-matt",
+     "s15-brian-ericka",
+     "s15-maria-tiffany"
+    ],
+    "out": [
+     "s15-maria-tiffany"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Häggvik",
+     "country": "Sweden",
+     "lat": 59.447,
+     "lon": 17.93
+    },
+    "order": [
+     "s15-flight-time-big-easy",
+     "s15-meghan-cheyne",
+     "s15-brian-ericka",
+     "s15-sam-dan",
+     "s15-gary-matt"
+    ],
+    "out": [],
+    "saved": [
+     "s15-gary-matt"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Keava",
+     "country": "Estonia",
+     "lat": 58.95,
+     "lon": 24.8
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-sam-dan",
+     "s15-flight-time-big-easy",
+     "s15-brian-ericka",
+     "s15-gary-matt"
+    ],
+    "out": [
+     "s15-gary-matt"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Prague",
+     "country": "Czech Republic",
+     "lat": 50.09,
+     "lon": 14.4
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-sam-dan",
+     "s15-flight-time-big-easy",
+     "s15-brian-ericka"
+    ],
+    "out": [],
+    "saved": [
+     "s15-brian-ericka"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Prague",
+     "country": "Czech Republic",
+     "lat": 50.081,
+     "lon": 14.412
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-sam-dan",
+     "s15-brian-ericka",
+     "s15-flight-time-big-easy"
+    ],
+    "out": [
+     "s15-flight-time-big-easy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Las Vegas, Nevada",
+     "country": "United States",
+     "lat": 36.1,
+     "lon": -115.14
+    },
+    "order": [
+     "s15-meghan-cheyne",
+     "s15-sam-dan",
+     "s15-brian-ericka"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "16": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.058,
+   "lon": -118.26
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Valparaíso",
+     "country": "Chile",
+     "lat": -33.041,
+     "lon": -71.62
+    },
+    "order": [
+     "s16-jordan-jeff",
+     "s16-monique-shawne",
+     "s16-jet-cord",
+     "s16-steve-allie",
+     "s16-joe-heidi",
+     "s16-carol-brandy",
+     "s16-brent-caite",
+     "s16-dan-jordan",
+     "s16-louie-michael",
+     "s16-jody-shannon",
+     "s16-dana-adrian"
+    ],
+    "out": [
+     "s16-dana-adrian"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Puerto Varas",
+     "country": "Chile",
+     "lat": -41.32,
+     "lon": -72.985
+    },
+    "order": [
+     "s16-jet-cord",
+     "s16-joe-heidi",
+     "s16-carol-brandy",
+     "s16-brent-caite",
+     "s16-monique-shawne",
+     "s16-jordan-jeff",
+     "s16-steve-allie",
+     "s16-dan-jordan",
+     "s16-louie-michael",
+     "s16-jody-shannon"
+    ],
+    "out": [
+     "s16-jody-shannon"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Fortín Chacabuco, Neuquén",
+     "country": "Argentina",
+     "lat": -41.0,
+     "lon": -71.15
+    },
+    "order": [
+     "s16-jet-cord",
+     "s16-steve-allie",
+     "s16-carol-brandy",
+     "s16-joe-heidi",
+     "s16-jordan-jeff",
+     "s16-dan-jordan",
+     "s16-brent-caite",
+     "s16-louie-michael",
+     "s16-monique-shawne"
+    ],
+    "out": [
+     "s16-monique-shawne"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Hamburg",
+     "country": "Germany",
+     "lat": 53.551,
+     "lon": 9.96
+    },
+    "order": [
+     "s16-louie-michael",
+     "s16-steve-allie",
+     "s16-joe-heidi",
+     "s16-jet-cord",
+     "s16-carol-brandy",
+     "s16-dan-jordan",
+     "s16-brent-caite",
+     "s16-jordan-jeff"
+    ],
+    "out": [],
+    "saved": [
+     "s16-jordan-jeff"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Wargemoulin-Hurlus",
+     "country": "France",
+     "lat": 49.13,
+     "lon": 4.8
+    },
+    "order": [
+     "s16-louie-michael",
+     "s16-steve-allie",
+     "s16-jet-cord",
+     "s16-dan-jordan",
+     "s16-carol-brandy",
+     "s16-brent-caite",
+     "s16-jordan-jeff",
+     "s16-joe-heidi"
+    ],
+    "out": [
+     "s16-joe-heidi"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Épernay",
+     "country": "France",
+     "lat": 49.04,
+     "lon": 3.96
+    },
+    "order": [
+     "s16-louie-michael",
+     "s16-carol-brandy",
+     "s16-steve-allie",
+     "s16-jet-cord",
+     "s16-dan-jordan",
+     "s16-brent-caite",
+     "s16-jordan-jeff"
+    ],
+    "out": [
+     "s16-jordan-jeff"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Anse Volbert",
+     "country": "Seychelles",
+     "lat": -4.315,
+     "lon": 55.69
+    },
+    "order": [
+     "s16-steve-allie",
+     "s16-dan-jordan",
+     "s16-brent-caite",
+     "s16-louie-michael",
+     "s16-carol-brandy",
+     "s16-jet-cord"
+    ],
+    "out": [],
+    "saved": [
+     "s16-jet-cord"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "George Town, Penang",
+     "country": "Malaysia",
+     "lat": 5.417,
+     "lon": 100.337
+    },
+    "order": [
+     "s16-jet-cord",
+     "s16-carol-brandy",
+     "s16-louie-michael",
+     "s16-brent-caite",
+     "s16-dan-jordan",
+     "s16-steve-allie"
+    ],
+    "out": [
+     "s16-steve-allie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Singapore",
+     "country": "Singapore",
+     "lat": 1.28,
+     "lon": 103.87
+    },
+    "order": [
+     "s16-dan-jordan",
+     "s16-brent-caite",
+     "s16-jet-cord",
+     "s16-louie-michael",
+     "s16-carol-brandy"
+    ],
+    "out": [
+     "s16-carol-brandy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Shanghai",
+     "country": "China",
+     "lat": 31.22,
+     "lon": 121.54
+    },
+    "order": [
+     "s16-jet-cord",
+     "s16-brent-caite",
+     "s16-dan-jordan",
+     "s16-louie-michael"
+    ],
+    "out": [],
+    "saved": [
+     "s16-louie-michael"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Shanghai",
+     "country": "China",
+     "lat": 31.24,
+     "lon": 121.5
+    },
+    "order": [
+     "s16-brent-caite",
+     "s16-jet-cord",
+     "s16-dan-jordan",
+     "s16-louie-michael"
+    ],
+    "out": [
+     "s16-louie-michael"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "San Francisco, California",
+     "country": "United States",
+     "lat": 37.714,
+     "lon": -122.386
+    },
+    "order": [
+     "s16-dan-jordan",
+     "s16-jet-cord",
+     "s16-brent-caite"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
  "17": {
   "start": {
    "place": "Gloucester, Massachusetts",
@@ -551,6 +4595,5385 @@
      "s17-nat-kat",
      "s17-brook-claire",
      "s17-jill-thomas"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "18": {
+  "start": {
+   "place": "Palm Springs, California",
+   "country": "United States",
+   "lat": 33.92,
+   "lon": -116.6
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Manly, Sydney",
+     "country": "Australia",
+     "lat": -33.801,
+     "lon": 151.298
+    },
+    "order": [
+     "s18-gary-mallory",
+     "s18-amanda-kris",
+     "s18-kisha-jen",
+     "s18-zev-justin",
+     "s18-flight-time-big-easy",
+     "s18-jaime-cara",
+     "s18-margie-luke",
+     "s18-ron-christina",
+     "s18-mel-mike",
+     "s18-kent-vyxsin",
+     "s18-jet-cord"
+    ],
+    "out": [],
+    "saved": [
+     "s18-jet-cord"
+    ]
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Broken Hill",
+     "country": "Australia",
+     "lat": -31.953,
+     "lon": 141.453
+    },
+    "order": [
+     "s18-zev-justin",
+     "s18-flight-time-big-easy",
+     "s18-jet-cord",
+     "s18-kisha-jen",
+     "s18-margie-luke",
+     "s18-mel-mike",
+     "s18-kent-vyxsin",
+     "s18-jaime-cara",
+     "s18-gary-mallory",
+     "s18-ron-christina",
+     "s18-amanda-kris"
+    ],
+    "out": [
+     "s18-amanda-kris"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Yokosuka",
+     "country": "Japan",
+     "lat": 35.215,
+     "lon": 139.72
+    },
+    "order": [
+     "s18-zev-justin",
+     "s18-gary-mallory",
+     "s18-ron-christina",
+     "s18-kisha-jen",
+     "s18-flight-time-big-easy",
+     "s18-jet-cord",
+     "s18-kent-vyxsin",
+     "s18-margie-luke",
+     "s18-jaime-cara",
+     "s18-mel-mike"
+    ],
+    "out": [
+     "s18-mel-mike"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Lijiang",
+     "country": "China",
+     "lat": 26.87,
+     "lon": 100.23
+    },
+    "order": [
+     "s18-margie-luke",
+     "s18-jet-cord",
+     "s18-gary-mallory",
+     "s18-ron-christina",
+     "s18-kisha-jen",
+     "s18-flight-time-big-easy",
+     "s18-jaime-cara",
+     "s18-zev-justin",
+     "s18-kent-vyxsin"
+    ],
+    "out": [],
+    "saved": [
+     "s18-kent-vyxsin"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Kunming",
+     "country": "China",
+     "lat": 25.04,
+     "lon": 102.69
+    },
+    "order": [
+     "s18-jet-cord",
+     "s18-gary-mallory",
+     "s18-margie-luke",
+     "s18-kisha-jen",
+     "s18-kent-vyxsin",
+     "s18-flight-time-big-easy",
+     "s18-ron-christina",
+     "s18-zev-justin",
+     "s18-jaime-cara"
+    ],
+    "out": [
+     "s18-jaime-cara"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Kolkata",
+     "country": "India",
+     "lat": 22.55,
+     "lon": 88.35
+    },
+    "order": [
+     "s18-gary-mallory",
+     "s18-jet-cord",
+     "s18-ron-christina",
+     "s18-zev-justin",
+     "s18-kent-vyxsin",
+     "s18-kisha-jen",
+     "s18-flight-time-big-easy",
+     "s18-margie-luke"
+    ],
+    "out": [
+     "s18-margie-luke"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Ramnagar, Varanasi",
+     "country": "India",
+     "lat": 25.26,
+     "lon": 83.03
+    },
+    "order": [
+     "s18-flight-time-big-easy",
+     "s18-zev-justin",
+     "s18-kisha-jen",
+     "s18-gary-mallory",
+     "s18-jet-cord",
+     "s18-kent-vyxsin",
+     "s18-ron-christina"
+    ],
+    "out": [
+     "s18-ron-christina"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Salzburg",
+     "country": "Austria",
+     "lat": 47.8,
+     "lon": 13.07
+    },
+    "order": [
+     "s18-zev-justin",
+     "s18-flight-time-big-easy",
+     "s18-kent-vyxsin",
+     "s18-kisha-jen",
+     "s18-jet-cord",
+     "s18-gary-mallory"
+    ],
+    "out": [],
+    "saved": [
+     "s18-gary-mallory"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Zermatt",
+     "country": "Switzerland",
+     "lat": 46.02,
+     "lon": 7.75
+    },
+    "order": [
+     "s18-zev-justin",
+     "s18-kisha-jen",
+     "s18-kent-vyxsin",
+     "s18-gary-mallory",
+     "s18-flight-time-big-easy",
+     "s18-jet-cord"
+    ],
+    "out": [
+     "s18-jet-cord"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Zermatt",
+     "country": "Switzerland",
+     "lat": 46.02,
+     "lon": 7.75
+    },
+    "order": [
+     "s18-flight-time-big-easy",
+     "s18-kisha-jen",
+     "s18-gary-mallory",
+     "s18-zev-justin",
+     "s18-kent-vyxsin"
+    ],
+    "out": [
+     "s18-kent-vyxsin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Niterói",
+     "country": "Brazil",
+     "lat": -22.91,
+     "lon": -43.1
+    },
+    "order": [
+     "s18-gary-mallory",
+     "s18-kisha-jen",
+     "s18-flight-time-big-easy",
+     "s18-zev-justin"
+    ],
+    "out": [
+     "s18-zev-justin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Pigeon Key",
+     "country": "United States",
+     "lat": 24.7,
+     "lon": -81.15
+    },
+    "order": [
+     "s18-kisha-jen",
+     "s18-flight-time-big-easy",
+     "s18-gary-mallory"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "19": {
+  "start": {
+   "place": "Hacienda Heights, California",
+   "country": "United States",
+   "lat": 33.99,
+   "lon": -117.95
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Taipei",
+     "country": "Taiwan",
+     "lat": 25.07,
+     "lon": 121.52
+    },
+    "order": [
+     "s19-ernie-cindy",
+     "s19-jeremy-sandy",
+     "s19-justin-jennifer",
+     "s19-ethan-jenna",
+     "s19-amani-marcus",
+     "s19-laurence-zac",
+     "s19-andy-tommy",
+     "s19-ron-bill",
+     "s19-kaylani-lisa",
+     "s19-liz-marie",
+     "s19-bill-cathi"
+    ],
+    "out": [],
+    "saved": [
+     "s19-bill-cathi"
+    ]
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Yogyakarta",
+     "country": "Indonesia",
+     "lat": -7.805,
+     "lon": 110.364
+    },
+    "order": [
+     "s19-andy-tommy",
+     "s19-laurence-zac",
+     "s19-kaylani-lisa",
+     "s19-ernie-cindy",
+     "s19-liz-marie",
+     "s19-jeremy-sandy",
+     "s19-bill-cathi",
+     "s19-justin-jennifer",
+     "s19-amani-marcus",
+     "s19-ethan-jenna",
+     "s19-ron-bill"
+    ],
+    "out": [
+     "s19-ethan-jenna",
+     "s19-ron-bill"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Borobudur, Magelang",
+     "country": "Indonesia",
+     "lat": -7.608,
+     "lon": 110.204
+    },
+    "order": [
+     "s19-andy-tommy",
+     "s19-laurence-zac",
+     "s19-jeremy-sandy",
+     "s19-justin-jennifer",
+     "s19-ernie-cindy",
+     "s19-amani-marcus",
+     "s19-bill-cathi",
+     "s19-liz-marie",
+     "s19-kaylani-lisa"
+    ],
+    "out": [
+     "s19-kaylani-lisa"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Koh Panyi",
+     "country": "Thailand",
+     "lat": 8.33,
+     "lon": 98.5
+    },
+    "order": [
+     "s19-andy-tommy",
+     "s19-justin-jennifer",
+     "s19-jeremy-sandy",
+     "s19-laurence-zac",
+     "s19-ernie-cindy",
+     "s19-amani-marcus",
+     "s19-bill-cathi",
+     "s19-liz-marie"
+    ],
+    "out": [],
+    "saved": [
+     "s19-liz-marie"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Bangkok",
+     "country": "Thailand",
+     "lat": 13.77,
+     "lon": 100.49
+    },
+    "order": [
+     "s19-amani-marcus",
+     "s19-bill-cathi",
+     "s19-ernie-cindy",
+     "s19-justin-jennifer",
+     "s19-andy-tommy",
+     "s19-laurence-zac",
+     "s19-jeremy-sandy",
+     "s19-liz-marie"
+    ],
+    "out": [
+     "s19-liz-marie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Lilongwe",
+     "country": "Malawi",
+     "lat": -13.98,
+     "lon": 33.78
+    },
+    "order": [
+     "s19-andy-tommy",
+     "s19-justin-jennifer",
+     "s19-jeremy-sandy",
+     "s19-laurence-zac",
+     "s19-ernie-cindy",
+     "s19-bill-cathi",
+     "s19-amani-marcus"
+    ],
+    "out": [],
+    "saved": [
+     "s19-amani-marcus"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Senga Bay",
+     "country": "Malawi",
+     "lat": -13.72,
+     "lon": 34.63
+    },
+    "order": [
+     "s19-andy-tommy",
+     "s19-ernie-cindy",
+     "s19-bill-cathi",
+     "s19-amani-marcus",
+     "s19-laurence-zac",
+     "s19-jeremy-sandy",
+     "s19-justin-jennifer"
+    ],
+    "out": [
+     "s19-justin-jennifer"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Copenhagen",
+     "country": "Denmark",
+     "lat": 55.69,
+     "lon": 12.59
+    },
+    "order": [
+     "s19-ernie-cindy",
+     "s19-bill-cathi",
+     "s19-andy-tommy",
+     "s19-amani-marcus",
+     "s19-jeremy-sandy",
+     "s19-laurence-zac"
+    ],
+    "out": [
+     "s19-laurence-zac"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Brussels",
+     "country": "Belgium",
+     "lat": 50.85,
+     "lon": 4.35
+    },
+    "order": [
+     "s19-amani-marcus",
+     "s19-ernie-cindy",
+     "s19-jeremy-sandy",
+     "s19-andy-tommy",
+     "s19-bill-cathi"
+    ],
+    "out": [],
+    "saved": [
+     "s19-bill-cathi"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Brussels",
+     "country": "Belgium",
+     "lat": 50.894,
+     "lon": 4.341
+    },
+    "order": [
+     "s19-andy-tommy",
+     "s19-jeremy-sandy",
+     "s19-ernie-cindy",
+     "s19-amani-marcus",
+     "s19-bill-cathi"
+    ],
+    "out": [
+     "s19-bill-cathi"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Panama City",
+     "country": "Panama",
+     "lat": 8.99,
+     "lon": -79.49
+    },
+    "order": [
+     "s19-jeremy-sandy",
+     "s19-ernie-cindy",
+     "s19-amani-marcus",
+     "s19-andy-tommy"
+    ],
+    "out": [
+     "s19-andy-tommy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Atlanta, Georgia",
+     "country": "United States",
+     "lat": 33.82,
+     "lon": -84.38
+    },
+    "order": [
+     "s19-ernie-cindy",
+     "s19-jeremy-sandy",
+     "s19-amani-marcus"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "20": {
+  "start": {
+   "place": "Santa Ynez, California",
+   "country": "United States",
+   "lat": 34.614,
+   "lon": -120.08
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Cafayate",
+     "country": "Argentina",
+     "lat": -26.07,
+     "lon": -65.98
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-brendon-rachel",
+     "s20-art-jj",
+     "s20-nary-jamie",
+     "s20-vanessa-ralph",
+     "s20-elliot-andrew",
+     "s20-kerri-stacy",
+     "s20-dave-cherie",
+     "s20-bopper-mark",
+     "s20-joey-danny",
+     "s20-misa-maiya"
+    ],
+    "out": [
+     "s20-misa-maiya"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Buenos Aires",
+     "country": "Argentina",
+     "lat": -34.588,
+     "lon": -58.39
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-art-jj",
+     "s20-bopper-mark",
+     "s20-brendon-rachel",
+     "s20-kerri-stacy",
+     "s20-nary-jamie",
+     "s20-vanessa-ralph",
+     "s20-joey-danny",
+     "s20-elliot-andrew",
+     "s20-dave-cherie"
+    ],
+    "out": [
+     "s20-dave-cherie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Asunción",
+     "country": "Paraguay",
+     "lat": -25.28,
+     "lon": -57.64
+    },
+    "order": [
+     "s20-art-jj",
+     "s20-brendon-rachel",
+     "s20-joey-danny",
+     "s20-bopper-mark",
+     "s20-nary-jamie",
+     "s20-rachel-dave",
+     "s20-kerri-stacy",
+     "s20-vanessa-ralph",
+     "s20-elliot-andrew"
+    ],
+    "out": [
+     "s20-elliot-andrew"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Turin",
+     "country": "Italy",
+     "lat": 45.07,
+     "lon": 7.686
+    },
+    "order": [
+     "s20-art-jj",
+     "s20-rachel-dave",
+     "s20-joey-danny",
+     "s20-vanessa-ralph",
+     "s20-nary-jamie",
+     "s20-brendon-rachel",
+     "s20-kerri-stacy",
+     "s20-bopper-mark"
+    ],
+    "out": [],
+    "saved": [
+     "s20-bopper-mark"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Schwangau",
+     "country": "Germany",
+     "lat": 47.57,
+     "lon": 10.74
+    },
+    "order": [
+     "s20-art-jj",
+     "s20-joey-danny",
+     "s20-vanessa-ralph",
+     "s20-rachel-dave",
+     "s20-brendon-rachel",
+     "s20-bopper-mark",
+     "s20-nary-jamie",
+     "s20-kerri-stacy"
+    ],
+    "out": [
+     "s20-kerri-stacy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Baku",
+     "country": "Azerbaijan",
+     "lat": 40.37,
+     "lon": 49.84
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-art-jj",
+     "s20-bopper-mark",
+     "s20-brendon-rachel",
+     "s20-nary-jamie",
+     "s20-vanessa-ralph",
+     "s20-joey-danny"
+    ],
+    "out": [
+     "s20-joey-danny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Ngorongoro Crater",
+     "country": "Tanzania",
+     "lat": -3.17,
+     "lon": 35.58
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-bopper-mark",
+     "s20-art-jj",
+     "s20-brendon-rachel",
+     "s20-vanessa-ralph",
+     "s20-nary-jamie"
+    ],
+    "out": [],
+    "saved": [
+     "s20-nary-jamie"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Lake Manyara",
+     "country": "Tanzania",
+     "lat": -3.6,
+     "lon": 35.8
+    },
+    "order": [
+     "s20-bopper-mark",
+     "s20-rachel-dave",
+     "s20-art-jj",
+     "s20-brendon-rachel",
+     "s20-vanessa-ralph",
+     "s20-nary-jamie"
+    ],
+    "out": [
+     "s20-nary-jamie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Kochi",
+     "country": "India",
+     "lat": 9.98,
+     "lon": 76.27
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-brendon-rachel",
+     "s20-art-jj",
+     "s20-vanessa-ralph",
+     "s20-bopper-mark"
+    ],
+    "out": [],
+    "saved": [
+     "s20-bopper-mark"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Vypin",
+     "country": "India",
+     "lat": 9.99,
+     "lon": 76.23
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-brendon-rachel",
+     "s20-vanessa-ralph",
+     "s20-art-jj",
+     "s20-bopper-mark"
+    ],
+    "out": [
+     "s20-bopper-mark"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Osaka",
+     "country": "Japan",
+     "lat": 34.687,
+     "lon": 135.526
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-art-jj",
+     "s20-brendon-rachel",
+     "s20-vanessa-ralph"
+    ],
+    "out": [
+     "s20-vanessa-ralph"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Kualoa Ranch, Oahu",
+     "country": "United States",
+     "lat": 21.52,
+     "lon": -157.84
+    },
+    "order": [
+     "s20-rachel-dave",
+     "s20-art-jj",
+     "s20-brendon-rachel"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "21": {
+  "start": {
+   "place": "Pasadena, California",
+   "country": "United States",
+   "lat": 34.14,
+   "lon": -118.17
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Shanghai",
+     "country": "China",
+     "lat": 31.24,
+     "lon": 121.49
+    },
+    "order": [
+     "s21-abbie-ryan",
+     "s21-amy-daniel",
+     "s21-caitlin-brittany",
+     "s21-natalie-nadiya",
+     "s21-rob-kelley",
+     "s21-james-abba",
+     "s21-josh-brent",
+     "s21-gary-will",
+     "s21-trey-lexi",
+     "s21-jaymes-james",
+     "s21-rob-sheila"
+    ],
+    "out": [
+     "s21-rob-sheila"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Surabaya",
+     "country": "Indonesia",
+     "lat": -7.23,
+     "lon": 112.74
+    },
+    "order": [
+     "s21-natalie-nadiya",
+     "s21-trey-lexi",
+     "s21-jaymes-james",
+     "s21-abbie-ryan",
+     "s21-josh-brent",
+     "s21-james-abba",
+     "s21-caitlin-brittany",
+     "s21-rob-kelley",
+     "s21-gary-will",
+     "s21-amy-daniel"
+    ],
+    "out": [
+     "s21-amy-daniel"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Bangil",
+     "country": "Indonesia",
+     "lat": -7.6,
+     "lon": 112.82
+    },
+    "order": [
+     "s21-abbie-ryan",
+     "s21-trey-lexi",
+     "s21-jaymes-james",
+     "s21-james-abba",
+     "s21-josh-brent",
+     "s21-natalie-nadiya",
+     "s21-rob-kelley",
+     "s21-gary-will",
+     "s21-caitlin-brittany"
+    ],
+    "out": [
+     "s21-caitlin-brittany"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Dhaka",
+     "country": "Bangladesh",
+     "lat": 23.71,
+     "lon": 90.41
+    },
+    "order": [
+     "s21-james-abba",
+     "s21-abbie-ryan",
+     "s21-natalie-nadiya",
+     "s21-josh-brent",
+     "s21-rob-kelley",
+     "s21-jaymes-james",
+     "s21-trey-lexi",
+     "s21-gary-will"
+    ],
+    "out": [
+     "s21-gary-will"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Sonargaon",
+     "country": "Bangladesh",
+     "lat": 23.64,
+     "lon": 90.6
+    },
+    "order": [
+     "s21-james-abba",
+     "s21-abbie-ryan",
+     "s21-natalie-nadiya",
+     "s21-rob-kelley",
+     "s21-trey-lexi",
+     "s21-jaymes-james",
+     "s21-josh-brent"
+    ],
+    "out": [],
+    "saved": [
+     "s21-josh-brent"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Istanbul",
+     "country": "Turkey",
+     "lat": 41.05,
+     "lon": 29.04
+    },
+    "order": [
+     "s21-trey-lexi",
+     "s21-abbie-ryan",
+     "s21-james-abba",
+     "s21-natalie-nadiya",
+     "s21-jaymes-james",
+     "s21-josh-brent",
+     "s21-rob-kelley"
+    ],
+    "out": [
+     "s21-rob-kelley"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Moscow",
+     "country": "Russia",
+     "lat": 55.76,
+     "lon": 37.62
+    },
+    "order": [
+     "s21-trey-lexi",
+     "s21-jaymes-james",
+     "s21-natalie-nadiya",
+     "s21-abbie-ryan",
+     "s21-josh-brent",
+     "s21-james-abba"
+    ],
+    "out": [],
+    "saved": [
+     "s21-james-abba"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Moscow",
+     "country": "Russia",
+     "lat": 55.8,
+     "lon": 37.68
+    },
+    "order": [
+     "s21-jaymes-james",
+     "s21-trey-lexi",
+     "s21-natalie-nadiya",
+     "s21-abbie-ryan",
+     "s21-josh-brent",
+     "s21-james-abba"
+    ],
+    "out": [
+     "s21-james-abba"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Ransdorp, Amsterdam",
+     "country": "Netherlands",
+     "lat": 52.41,
+     "lon": 5.02
+    },
+    "order": [
+     "s21-natalie-nadiya",
+     "s21-jaymes-james",
+     "s21-trey-lexi",
+     "s21-josh-brent",
+     "s21-abbie-ryan"
+    ],
+    "out": [
+     "s21-abbie-ryan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Palma",
+     "country": "Spain",
+     "lat": 39.56,
+     "lon": 2.62
+    },
+    "order": [
+     "s21-trey-lexi",
+     "s21-jaymes-james",
+     "s21-josh-brent",
+     "s21-natalie-nadiya"
+    ],
+    "out": [],
+    "saved": [
+     "s21-natalie-nadiya"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Chenonceaux",
+     "country": "France",
+     "lat": 47.325,
+     "lon": 1.07
+    },
+    "order": [
+     "s21-jaymes-james",
+     "s21-trey-lexi",
+     "s21-josh-brent",
+     "s21-natalie-nadiya"
+    ],
+    "out": [
+     "s21-natalie-nadiya"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "New York City, New York",
+     "country": "United States",
+     "lat": 40.75,
+     "lon": -73.99
+    },
+    "order": [
+     "s21-josh-brent",
+     "s21-jaymes-james",
+     "s21-trey-lexi"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "22": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.119,
+   "lon": -118.3
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Motu Piti A'au, Bora Bora",
+     "country": "French Polynesia",
+     "lat": -16.51,
+     "lon": -151.71
+    },
+    "order": [
+     "s22-jessica-john",
+     "s22-bates-anthony",
+     "s22-dave-connor",
+     "s22-pam-winnie",
+     "s22-mona-beth",
+     "s22-joey-meghan",
+     "s22-chuck-wynona",
+     "s22-idries-jamil",
+     "s22-max-katie",
+     "s22-caroline-jennifer",
+     "s22-matt-daniel"
+    ],
+    "out": [
+     "s22-matt-daniel"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Motu Tapu, Bora Bora",
+     "country": "French Polynesia",
+     "lat": -16.46,
+     "lon": -151.76
+    },
+    "order": [
+     "s22-bates-anthony",
+     "s22-dave-connor",
+     "s22-jessica-john",
+     "s22-joey-meghan",
+     "s22-chuck-wynona",
+     "s22-mona-beth",
+     "s22-caroline-jennifer",
+     "s22-max-katie",
+     "s22-pam-winnie",
+     "s22-idries-jamil"
+    ],
+    "out": [
+     "s22-idries-jamil"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Windwhistle",
+     "country": "New Zealand",
+     "lat": -43.45,
+     "lon": 171.78
+    },
+    "order": [
+     "s22-dave-connor",
+     "s22-jessica-john",
+     "s22-bates-anthony",
+     "s22-pam-winnie",
+     "s22-joey-meghan",
+     "s22-caroline-jennifer",
+     "s22-mona-beth",
+     "s22-max-katie",
+     "s22-chuck-wynona"
+    ],
+    "out": [],
+    "saved": [
+     "s22-chuck-wynona"
+    ]
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Uluwatu, Bali",
+     "country": "Indonesia",
+     "lat": -8.83,
+     "lon": 115.085
+    },
+    "order": [
+     "s22-dave-connor",
+     "s22-pam-winnie",
+     "s22-max-katie",
+     "s22-caroline-jennifer",
+     "s22-joey-meghan",
+     "s22-mona-beth",
+     "s22-bates-anthony",
+     "s22-chuck-wynona",
+     "s22-jessica-john"
+    ],
+    "out": [
+     "s22-jessica-john"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Hanoi",
+     "country": "Vietnam",
+     "lat": 21.0,
+     "lon": 105.84
+    },
+    "order": [
+     "s22-pam-winnie",
+     "s22-max-katie",
+     "s22-mona-beth",
+     "s22-bates-anthony",
+     "s22-caroline-jennifer",
+     "s22-joey-meghan",
+     "s22-chuck-wynona",
+     "s22-dave-connor"
+    ],
+    "out": [
+     "s22-dave-connor"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Makgadikgadi Pans",
+     "country": "Botswana",
+     "lat": -20.4,
+     "lon": 24.6
+    },
+    "order": [
+     "s22-bates-anthony",
+     "s22-pam-winnie",
+     "s22-chuck-wynona",
+     "s22-joey-meghan",
+     "s22-caroline-jennifer",
+     "s22-mona-beth",
+     "s22-max-katie"
+    ],
+    "out": [],
+    "saved": [
+     "s22-max-katie"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Maun",
+     "country": "Botswana",
+     "lat": -19.98,
+     "lon": 23.42
+    },
+    "order": [
+     "s22-bates-anthony",
+     "s22-mona-beth",
+     "s22-caroline-jennifer",
+     "s22-chuck-wynona",
+     "s22-joey-meghan",
+     "s22-max-katie",
+     "s22-pam-winnie"
+    ],
+    "out": [
+     "s22-pam-winnie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Grindelwald",
+     "country": "Switzerland",
+     "lat": 46.624,
+     "lon": 8.04
+    },
+    "order": [
+     "s22-bates-anthony",
+     "s22-mona-beth",
+     "s22-max-katie",
+     "s22-caroline-jennifer",
+     "s22-joey-meghan",
+     "s22-chuck-wynona"
+    ],
+    "out": [
+     "s22-chuck-wynona"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Berlin",
+     "country": "Germany",
+     "lat": 52.503,
+     "lon": 13.33
+    },
+    "order": [
+     "s22-max-katie",
+     "s22-joey-meghan",
+     "s22-caroline-jennifer",
+     "s22-bates-anthony",
+     "s22-mona-beth"
+    ],
+    "out": [],
+    "saved": [
+     "s22-mona-beth"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Edinburgh",
+     "country": "Scotland",
+     "lat": 55.949,
+     "lon": -3.19
+    },
+    "order": [
+     "s22-max-katie",
+     "s22-bates-anthony",
+     "s22-caroline-jennifer",
+     "s22-mona-beth",
+     "s22-joey-meghan"
+    ],
+    "out": [
+     "s22-joey-meghan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Belfast",
+     "country": "Northern Ireland",
+     "lat": 54.595,
+     "lon": -5.93
+    },
+    "order": [
+     "s22-max-katie",
+     "s22-bates-anthony",
+     "s22-mona-beth",
+     "s22-caroline-jennifer"
+    ],
+    "out": [
+     "s22-caroline-jennifer"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Mount Vernon, Virginia",
+     "country": "United States",
+     "lat": 38.708,
+     "lon": -77.086
+    },
+    "order": [
+     "s22-bates-anthony",
+     "s22-max-katie",
+     "s22-mona-beth"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "23": {
+  "start": {
+   "place": "Santa Clarita, California",
+   "country": "United States",
+   "lat": 34.38,
+   "lon": -118.53
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Iquique",
+     "country": "Chile",
+     "lat": -20.214,
+     "lon": -70.152
+    },
+    "order": [
+     "s23-tim-marie",
+     "s23-nicole-travis",
+     "s23-rowan-shane",
+     "s23-chester-ephraim",
+     "s23-nicky-kim",
+     "s23-ally-ashley",
+     "s23-leo-jamal",
+     "s23-jason-amy",
+     "s23-tim-danny",
+     "s23-brandon-adam",
+     "s23-hoskote-naina"
+    ],
+    "out": [
+     "s23-hoskote-naina"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "San José de Maipo",
+     "country": "Chile",
+     "lat": -33.64,
+     "lon": -70.35
+    },
+    "order": [
+     "s23-chester-ephraim",
+     "s23-leo-jamal",
+     "s23-brandon-adam",
+     "s23-nicole-travis",
+     "s23-jason-amy",
+     "s23-tim-danny",
+     "s23-ally-ashley",
+     "s23-tim-marie",
+     "s23-nicky-kim",
+     "s23-rowan-shane"
+    ],
+    "out": [
+     "s23-rowan-shane"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Sintra",
+     "country": "Portugal",
+     "lat": 38.79,
+     "lon": -9.39
+    },
+    "order": [
+     "s23-nicole-travis",
+     "s23-jason-amy",
+     "s23-nicky-kim",
+     "s23-tim-danny",
+     "s23-brandon-adam",
+     "s23-leo-jamal",
+     "s23-ally-ashley",
+     "s23-tim-marie",
+     "s23-chester-ephraim"
+    ],
+    "out": [
+     "s23-chester-ephraim"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Vestvågøy",
+     "country": "Norway",
+     "lat": 68.26,
+     "lon": 13.83
+    },
+    "order": [
+     "s23-brandon-adam",
+     "s23-jason-amy",
+     "s23-nicole-travis",
+     "s23-leo-jamal",
+     "s23-tim-marie",
+     "s23-tim-danny",
+     "s23-ally-ashley",
+     "s23-nicky-kim"
+    ],
+    "out": [],
+    "saved": [
+     "s23-nicky-kim"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Sopot",
+     "country": "Poland",
+     "lat": 54.446,
+     "lon": 18.57
+    },
+    "order": [
+     "s23-tim-marie",
+     "s23-jason-amy",
+     "s23-nicole-travis",
+     "s23-nicky-kim",
+     "s23-tim-danny",
+     "s23-leo-jamal",
+     "s23-ally-ashley",
+     "s23-brandon-adam"
+    ],
+    "out": [
+     "s23-brandon-adam"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Vienna",
+     "country": "Austria",
+     "lat": 48.18,
+     "lon": 16.31
+    },
+    "order": [
+     "s23-nicole-travis",
+     "s23-nicky-kim",
+     "s23-leo-jamal",
+     "s23-tim-marie",
+     "s23-jason-amy",
+     "s23-ally-ashley",
+     "s23-tim-danny"
+    ],
+    "out": [
+     "s23-tim-danny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Yas Island, Abu Dhabi",
+     "country": "United Arab Emirates",
+     "lat": 24.47,
+     "lon": 54.6
+    },
+    "order": [
+     "s23-leo-jamal",
+     "s23-jason-amy",
+     "s23-nicole-travis",
+     "s23-tim-marie",
+     "s23-ally-ashley",
+     "s23-nicky-kim"
+    ],
+    "out": [],
+    "saved": [
+     "s23-nicky-kim"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Al Ain",
+     "country": "United Arab Emirates",
+     "lat": 24.06,
+     "lon": 55.78
+    },
+    "order": [
+     "s23-nicole-travis",
+     "s23-jason-amy",
+     "s23-tim-marie",
+     "s23-leo-jamal",
+     "s23-ally-ashley",
+     "s23-nicky-kim"
+    ],
+    "out": [
+     "s23-nicky-kim"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Lembang",
+     "country": "Indonesia",
+     "lat": -6.825,
+     "lon": 107.616
+    },
+    "order": [
+     "s23-leo-jamal",
+     "s23-tim-marie",
+     "s23-jason-amy",
+     "s23-nicole-travis",
+     "s23-ally-ashley"
+    ],
+    "out": [
+     "s23-ally-ashley"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Cisarua",
+     "country": "Indonesia",
+     "lat": -6.8,
+     "lon": 107.55
+    },
+    "order": [
+     "s23-jason-amy",
+     "s23-tim-marie",
+     "s23-nicole-travis",
+     "s23-leo-jamal"
+    ],
+    "out": [],
+    "saved": [
+     "s23-leo-jamal"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Tokyo",
+     "country": "Japan",
+     "lat": 35.66,
+     "lon": 139.7
+    },
+    "order": [
+     "s23-tim-marie",
+     "s23-jason-amy",
+     "s23-nicole-travis",
+     "s23-leo-jamal"
+    ],
+    "out": [
+     "s23-leo-jamal"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Juneau, Alaska",
+     "country": "United States",
+     "lat": 58.35,
+     "lon": -134.66
+    },
+    "order": [
+     "s23-jason-amy",
+     "s23-tim-marie",
+     "s23-nicole-travis"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "24": {
+  "start": {
+   "place": "Santa Clarita, California",
+   "country": "United States",
+   "lat": 34.41,
+   "lon": -118.57
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Guangzhou",
+     "country": "China",
+     "lat": 23.12,
+     "lon": 113.26
+    },
+    "order": [
+     "s24-jet-cord",
+     "s24-brendon-rachel",
+     "s24-dave-connor",
+     "s24-margie-luke",
+     "s24-leo-jamal",
+     "s24-mark-mallory",
+     "s24-flight-time-big-easy",
+     "s24-jessica-john",
+     "s24-caroline-jennifer",
+     "s24-joey-meghan",
+     "s24-natalie-nadiya"
+    ],
+    "out": [
+     "s24-natalie-nadiya"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Guangzhou",
+     "country": "China",
+     "lat": 23.108,
+     "lon": 113.24
+    },
+    "order": [
+     "s24-brendon-rachel",
+     "s24-margie-luke",
+     "s24-caroline-jennifer",
+     "s24-dave-connor",
+     "s24-flight-time-big-easy",
+     "s24-jet-cord",
+     "s24-leo-jamal",
+     "s24-jessica-john",
+     "s24-joey-meghan",
+     "s24-mark-mallory"
+    ],
+    "out": [
+     "s24-mark-mallory"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Kota Kinabalu",
+     "country": "Malaysia",
+     "lat": 5.95,
+     "lon": 116.05
+    },
+    "order": [
+     "s24-dave-connor",
+     "s24-jet-cord",
+     "s24-leo-jamal",
+     "s24-margie-luke",
+     "s24-flight-time-big-easy",
+     "s24-caroline-jennifer",
+     "s24-jessica-john",
+     "s24-brendon-rachel",
+     "s24-joey-meghan"
+    ],
+    "out": [
+     "s24-joey-meghan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Batu Caves, Gombak",
+     "country": "Malaysia",
+     "lat": 3.237,
+     "lon": 101.684
+    },
+    "order": [
+     "s24-jet-cord",
+     "s24-dave-connor",
+     "s24-leo-jamal",
+     "s24-caroline-jennifer",
+     "s24-jessica-john",
+     "s24-flight-time-big-easy",
+     "s24-margie-luke",
+     "s24-brendon-rachel"
+    ],
+    "out": [],
+    "saved": [
+     "s24-brendon-rachel"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Colombo",
+     "country": "Sri Lanka",
+     "lat": 6.93,
+     "lon": 79.85
+    },
+    "order": [
+     "s24-dave-connor",
+     "s24-caroline-jennifer",
+     "s24-jet-cord",
+     "s24-leo-jamal",
+     "s24-jessica-john",
+     "s24-flight-time-big-easy",
+     "s24-brendon-rachel",
+     "s24-margie-luke"
+    ],
+    "out": [
+     "s24-margie-luke"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Mount Lavinia",
+     "country": "Sri Lanka",
+     "lat": 6.83,
+     "lon": 79.863
+    },
+    "order": [
+     "s24-leo-jamal",
+     "s24-jet-cord",
+     "s24-jessica-john",
+     "s24-dave-connor",
+     "s24-brendon-rachel",
+     "s24-flight-time-big-easy",
+     "s24-caroline-jennifer"
+    ],
+    "out": [],
+    "saved": [
+     "s24-caroline-jennifer"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Rome",
+     "country": "Italy",
+     "lat": 41.91,
+     "lon": 12.476
+    },
+    "order": [
+     "s24-brendon-rachel",
+     "s24-caroline-jennifer",
+     "s24-dave-connor",
+     "s24-jet-cord",
+     "s24-leo-jamal",
+     "s24-flight-time-big-easy",
+     "s24-jessica-john"
+    ],
+    "out": [
+     "s24-jessica-john"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Orvieto",
+     "country": "Italy",
+     "lat": 42.717,
+     "lon": 12.11
+    },
+    "order": [
+     "s24-brendon-rachel",
+     "s24-jet-cord",
+     "s24-leo-jamal",
+     "s24-dave-connor",
+     "s24-caroline-jennifer",
+     "s24-flight-time-big-easy"
+    ],
+    "out": [
+     "s24-flight-time-big-easy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Mount Titlis, Engelberg",
+     "country": "Switzerland",
+     "lat": 46.77,
+     "lon": 8.43
+    },
+    "order": [
+     "s24-dave-connor",
+     "s24-jet-cord",
+     "s24-leo-jamal",
+     "s24-brendon-rachel",
+     "s24-caroline-jennifer"
+    ],
+    "out": [],
+    "saved": [
+     "s24-caroline-jennifer"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Seville",
+     "country": "Spain",
+     "lat": 37.377,
+     "lon": -5.987
+    },
+    "order": [
+     "s24-dave-connor",
+     "s24-brendon-rachel",
+     "s24-leo-jamal",
+     "s24-caroline-jennifer",
+     "s24-jet-cord"
+    ],
+    "out": [
+     "s24-jet-cord"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Peckforton Castle",
+     "country": "England",
+     "lat": 53.12,
+     "lon": -2.68
+    },
+    "order": [
+     "s24-dave-connor",
+     "s24-caroline-jennifer",
+     "s24-brendon-rachel",
+     "s24-leo-jamal"
+    ],
+    "out": [
+     "s24-leo-jamal"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Las Vegas, Nevada",
+     "country": "United States",
+     "lat": 36.272,
+     "lon": -115.01
+    },
+    "order": [
+     "s24-dave-connor",
+     "s24-caroline-jennifer",
+     "s24-brendon-rachel"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "25": {
+  "start": {
+   "place": "New York City, New York",
+   "country": "United States",
+   "lat": 40.758,
+   "lon": -73.986
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Charlotte Amalie",
+     "country": "U.S. Virgin Islands",
+     "lat": 18.342,
+     "lon": -64.931
+    },
+    "order": [
+     "s25-misti-jim",
+     "s25-tim-te-jay",
+     "s25-kym-alli",
+     "s25-brooke-robbie",
+     "s25-adam-bethany",
+     "s25-amy-maya",
+     "s25-dennis-isabelle",
+     "s25-shelley-nici",
+     "s25-keith-whitney",
+     "s25-michael-scott",
+     "s25-lisa-michelle"
+    ],
+    "out": [
+     "s25-lisa-michelle"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Woodstock, Oxfordshire",
+     "country": "England",
+     "lat": 51.841,
+     "lon": -1.361
+    },
+    "order": [
+     "s25-adam-bethany",
+     "s25-misti-jim",
+     "s25-kym-alli",
+     "s25-keith-whitney",
+     "s25-tim-te-jay",
+     "s25-michael-scott",
+     "s25-brooke-robbie",
+     "s25-amy-maya",
+     "s25-shelley-nici",
+     "s25-dennis-isabelle"
+    ],
+    "out": [
+     "s25-dennis-isabelle"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "St Ninian's Isle",
+     "country": "Scotland",
+     "lat": 59.971,
+     "lon": -1.34
+    },
+    "order": [
+     "s25-misti-jim",
+     "s25-adam-bethany",
+     "s25-keith-whitney",
+     "s25-shelley-nici",
+     "s25-amy-maya",
+     "s25-brooke-robbie",
+     "s25-kym-alli",
+     "s25-tim-te-jay",
+     "s25-michael-scott"
+    ],
+    "out": [
+     "s25-michael-scott"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Copenhagen",
+     "country": "Denmark",
+     "lat": 55.627,
+     "lon": 12.556
+    },
+    "order": [
+     "s25-kym-alli",
+     "s25-brooke-robbie",
+     "s25-keith-whitney",
+     "s25-amy-maya",
+     "s25-tim-te-jay",
+     "s25-shelley-nici",
+     "s25-adam-bethany",
+     "s25-misti-jim"
+    ],
+    "out": [],
+    "saved": [
+     "s25-misti-jim"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Marrakesh",
+     "country": "Morocco",
+     "lat": 31.63,
+     "lon": -7.99
+    },
+    "order": [
+     "s25-kym-alli",
+     "s25-adam-bethany",
+     "s25-tim-te-jay",
+     "s25-shelley-nici",
+     "s25-brooke-robbie",
+     "s25-misti-jim",
+     "s25-amy-maya",
+     "s25-keith-whitney"
+    ],
+    "out": [
+     "s25-keith-whitney"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Hajar",
+     "country": "Morocco",
+     "lat": 31.36,
+     "lon": -7.96
+    },
+    "order": [
+     "s25-misti-jim",
+     "s25-adam-bethany",
+     "s25-kym-alli",
+     "s25-tim-te-jay",
+     "s25-brooke-robbie",
+     "s25-amy-maya",
+     "s25-shelley-nici"
+    ],
+    "out": [
+     "s25-shelley-nici"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Palermo",
+     "country": "Italy",
+     "lat": 38.13,
+     "lon": 13.347
+    },
+    "order": [
+     "s25-misti-jim",
+     "s25-kym-alli",
+     "s25-amy-maya",
+     "s25-brooke-robbie",
+     "s25-adam-bethany",
+     "s25-tim-te-jay"
+    ],
+    "out": [],
+    "saved": [
+     "s25-tim-te-jay"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Gżira",
+     "country": "Malta",
+     "lat": 35.904,
+     "lon": 14.495
+    },
+    "order": [
+     "s25-adam-bethany",
+     "s25-misti-jim",
+     "s25-kym-alli",
+     "s25-amy-maya",
+     "s25-brooke-robbie",
+     "s25-tim-te-jay"
+    ],
+    "out": [
+     "s25-tim-te-jay"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Singapore",
+     "country": "Singapore",
+     "lat": 1.287,
+     "lon": 103.853
+    },
+    "order": [
+     "s25-adam-bethany",
+     "s25-brooke-robbie",
+     "s25-misti-jim",
+     "s25-amy-maya",
+     "s25-kym-alli"
+    ],
+    "out": [
+     "s25-kym-alli"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Naic",
+     "country": "Philippines",
+     "lat": 14.318,
+     "lon": 120.767
+    },
+    "order": [
+     "s25-misti-jim",
+     "s25-amy-maya",
+     "s25-adam-bethany",
+     "s25-brooke-robbie"
+    ],
+    "out": [],
+    "saved": [
+     "s25-brooke-robbie"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Manila",
+     "country": "Philippines",
+     "lat": 14.589,
+     "lon": 120.97
+    },
+    "order": [
+     "s25-brooke-robbie",
+     "s25-adam-bethany",
+     "s25-misti-jim",
+     "s25-amy-maya"
+    ],
+    "out": [],
+    "saved": [
+     "s25-amy-maya"
+    ]
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Rancho Palos Verdes, California",
+     "country": "United States",
+     "lat": 33.742,
+     "lon": -118.41
+    },
+    "order": [
+     "s25-amy-maya",
+     "s25-misti-jim",
+     "s25-adam-bethany",
+     "s25-brooke-robbie"
+    ],
+    "out": [
+     "s25-brooke-robbie"
+    ],
+    "saved": []
+   }
+  ]
+ },
+ "26": {
+  "start": {
+   "place": "Castaic, California",
+   "country": "United States",
+   "lat": 34.52,
+   "lon": -118.61
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Tokyo",
+     "country": "Japan",
+     "lat": 35.7,
+     "lon": 139.773
+    },
+    "order": [
+     "s26-jelani-jenny",
+     "s26-jeff-jackie",
+     "s26-laura-tyler",
+     "s26-aly-steve",
+     "s26-harley-jonathan",
+     "s26-bergen-kurt",
+     "s26-mike-rochelle",
+     "s26-hayley-blair",
+     "s26-matt-ashley",
+     "s26-libby-cj",
+     "s26-jeff-lyda"
+    ],
+    "out": [
+     "s26-jeff-lyda"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Nagano",
+     "country": "Japan",
+     "lat": 36.652,
+     "lon": 138.188
+    },
+    "order": [
+     "s26-jelani-jenny",
+     "s26-laura-tyler",
+     "s26-aly-steve",
+     "s26-harley-jonathan",
+     "s26-bergen-kurt",
+     "s26-jeff-jackie",
+     "s26-matt-ashley",
+     "s26-mike-rochelle",
+     "s26-hayley-blair",
+     "s26-libby-cj"
+    ],
+    "out": [
+     "s26-libby-cj"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Phuket",
+     "country": "Thailand",
+     "lat": 7.806,
+     "lon": 98.414
+    },
+    "order": [
+     "s26-mike-rochelle",
+     "s26-hayley-blair",
+     "s26-jelani-jenny",
+     "s26-laura-tyler",
+     "s26-aly-steve",
+     "s26-matt-ashley",
+     "s26-bergen-kurt",
+     "s26-jeff-jackie",
+     "s26-harley-jonathan"
+    ],
+    "out": [],
+    "saved": [
+     "s26-harley-jonathan"
+    ]
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Bangkok",
+     "country": "Thailand",
+     "lat": 13.752,
+     "lon": 100.504
+    },
+    "order": [
+     "s26-bergen-kurt",
+     "s26-hayley-blair",
+     "s26-aly-steve",
+     "s26-laura-tyler",
+     "s26-jeff-jackie",
+     "s26-mike-rochelle",
+     "s26-jelani-jenny",
+     "s26-matt-ashley",
+     "s26-harley-jonathan"
+    ],
+    "out": [
+     "s26-harley-jonathan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Schliersee",
+     "country": "Germany",
+     "lat": 47.675,
+     "lon": 11.88
+    },
+    "order": [
+     "s26-aly-steve",
+     "s26-matt-ashley",
+     "s26-jeff-jackie",
+     "s26-jelani-jenny",
+     "s26-hayley-blair",
+     "s26-laura-tyler",
+     "s26-mike-rochelle",
+     "s26-bergen-kurt"
+    ],
+    "out": [
+     "s26-bergen-kurt"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Saint-Jean-Cap-Ferrat",
+     "country": "France",
+     "lat": 43.69,
+     "lon": 7.33
+    },
+    "order": [
+     "s26-hayley-blair",
+     "s26-aly-steve",
+     "s26-mike-rochelle",
+     "s26-matt-ashley",
+     "s26-jelani-jenny",
+     "s26-laura-tyler",
+     "s26-jeff-jackie"
+    ],
+    "out": [
+     "s26-jeff-jackie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Spitzkoppe",
+     "country": "Namibia",
+     "lat": -21.826,
+     "lon": 15.195
+    },
+    "order": [
+     "s26-matt-ashley",
+     "s26-laura-tyler",
+     "s26-hayley-blair",
+     "s26-jelani-jenny",
+     "s26-mike-rochelle",
+     "s26-aly-steve"
+    ],
+    "out": [],
+    "saved": [
+     "s26-aly-steve"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Goanikontes",
+     "country": "Namibia",
+     "lat": -22.62,
+     "lon": 14.97
+    },
+    "order": [
+     "s26-laura-tyler",
+     "s26-matt-ashley",
+     "s26-hayley-blair",
+     "s26-jelani-jenny",
+     "s26-mike-rochelle",
+     "s26-aly-steve"
+    ],
+    "out": [
+     "s26-aly-steve"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Amsterdam",
+     "country": "Netherlands",
+     "lat": 52.357,
+     "lon": 4.881
+    },
+    "order": [
+     "s26-laura-tyler",
+     "s26-hayley-blair",
+     "s26-jelani-jenny",
+     "s26-mike-rochelle",
+     "s26-matt-ashley"
+    ],
+    "out": [],
+    "saved": [
+     "s26-matt-ashley"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Otuzco",
+     "country": "Peru",
+     "lat": -7.9,
+     "lon": -78.57
+    },
+    "order": [
+     "s26-hayley-blair",
+     "s26-jelani-jenny",
+     "s26-mike-rochelle",
+     "s26-laura-tyler",
+     "s26-matt-ashley"
+    ],
+    "out": [
+     "s26-matt-ashley"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Huanchaco",
+     "country": "Peru",
+     "lat": -8.08,
+     "lon": -79.12
+    },
+    "order": [
+     "s26-hayley-blair",
+     "s26-jelani-jenny",
+     "s26-laura-tyler",
+     "s26-mike-rochelle"
+    ],
+    "out": [],
+    "saved": [
+     "s26-mike-rochelle"
+    ]
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Dallas, Texas",
+     "country": "United States",
+     "lat": 32.779,
+     "lon": -96.813
+    },
+    "order": [
+     "s26-laura-tyler",
+     "s26-jelani-jenny",
+     "s26-hayley-blair",
+     "s26-mike-rochelle"
+    ],
+    "out": [
+     "s26-mike-rochelle"
+    ],
+    "saved": []
+   }
+  ]
+ },
+ "27": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 33.985,
+   "lon": -118.472
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Rio de Janeiro",
+     "country": "Brazil",
+     "lat": -22.989,
+     "lon": -43.19
+    },
+    "order": [
+     "s27-tanner-josh",
+     "s27-jazmine-danielle",
+     "s27-cindy-rick",
+     "s27-denise-james-earl",
+     "s27-logan-chris",
+     "s27-alex-adam",
+     "s27-ernest-jin",
+     "s27-kelsey-joey",
+     "s27-justin-diana",
+     "s27-tiffany-krista",
+     "s27-kelly-shevonne"
+    ],
+    "out": [
+     "s27-kelly-shevonne"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Buenos Aires",
+     "country": "Argentina",
+     "lat": -34.571,
+     "lon": -58.43
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-tanner-josh",
+     "s27-denise-james-earl",
+     "s27-logan-chris",
+     "s27-cindy-rick",
+     "s27-tiffany-krista",
+     "s27-kelsey-joey",
+     "s27-jazmine-danielle",
+     "s27-ernest-jin",
+     "s27-alex-adam"
+    ],
+    "out": [
+     "s27-alex-adam"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "San Antonio de Areco",
+     "country": "Argentina",
+     "lat": -34.25,
+     "lon": -59.47
+    },
+    "order": [
+     "s27-tanner-josh",
+     "s27-justin-diana",
+     "s27-kelsey-joey",
+     "s27-jazmine-danielle",
+     "s27-logan-chris",
+     "s27-denise-james-earl",
+     "s27-cindy-rick",
+     "s27-tiffany-krista",
+     "s27-ernest-jin"
+    ],
+    "out": [
+     "s27-ernest-jin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Victoria Falls",
+     "country": "Zimbabwe",
+     "lat": -17.93,
+     "lon": 25.83
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-tanner-josh",
+     "s27-denise-james-earl",
+     "s27-kelsey-joey",
+     "s27-cindy-rick",
+     "s27-logan-chris",
+     "s27-jazmine-danielle",
+     "s27-tiffany-krista"
+    ],
+    "out": [],
+    "saved": [
+     "s27-tiffany-krista"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Victoria Falls",
+     "country": "Zimbabwe",
+     "lat": -17.99,
+     "lon": 25.73
+    },
+    "order": [
+     "s27-denise-james-earl",
+     "s27-justin-diana",
+     "s27-tanner-josh",
+     "s27-kelsey-joey",
+     "s27-tiffany-krista",
+     "s27-logan-chris",
+     "s27-cindy-rick",
+     "s27-jazmine-danielle"
+    ],
+    "out": [
+     "s27-jazmine-danielle"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Paris",
+     "country": "France",
+     "lat": 48.874,
+     "lon": 2.295
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-tiffany-krista",
+     "s27-kelsey-joey",
+     "s27-tanner-josh",
+     "s27-cindy-rick",
+     "s27-logan-chris",
+     "s27-denise-james-earl"
+    ],
+    "out": [],
+    "saved": [
+     "s27-denise-james-earl"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "The Hague",
+     "country": "Netherlands",
+     "lat": 52.087,
+     "lon": 4.296
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-kelsey-joey",
+     "s27-tiffany-krista",
+     "s27-tanner-josh",
+     "s27-logan-chris",
+     "s27-denise-james-earl",
+     "s27-cindy-rick"
+    ],
+    "out": [
+     "s27-cindy-rick"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Kraków",
+     "country": "Poland",
+     "lat": 50.051,
+     "lon": 19.947
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-kelsey-joey",
+     "s27-denise-james-earl",
+     "s27-logan-chris",
+     "s27-tiffany-krista",
+     "s27-tanner-josh"
+    ],
+    "out": [],
+    "saved": [
+     "s27-tanner-josh"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Agra",
+     "country": "India",
+     "lat": 27.183,
+     "lon": 78.045
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-kelsey-joey",
+     "s27-logan-chris",
+     "s27-tiffany-krista",
+     "s27-denise-james-earl",
+     "s27-tanner-josh"
+    ],
+    "out": [
+     "s27-tanner-josh"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Agra",
+     "country": "India",
+     "lat": 27.18,
+     "lon": 78.01
+    },
+    "order": [
+     "s27-justin-diana",
+     "s27-kelsey-joey",
+     "s27-tiffany-krista",
+     "s27-logan-chris",
+     "s27-denise-james-earl"
+    ],
+    "out": [
+     "s27-denise-james-earl"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Macau",
+     "country": "China",
+     "lat": 22.19,
+     "lon": 113.54
+    },
+    "order": [
+     "s27-logan-chris",
+     "s27-kelsey-joey",
+     "s27-justin-diana",
+     "s27-tiffany-krista"
+    ],
+    "out": [
+     "s27-tiffany-krista"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Southampton, New York",
+     "country": "United States",
+     "lat": 40.88,
+     "lon": -72.39
+    },
+    "order": [
+     "s27-kelsey-joey",
+     "s27-justin-diana",
+     "s27-logan-chris"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "28": {
+  "start": {
+   "place": "Teams' home cities",
+   "country": "United States",
+   "lat": 39.8,
+   "lon": -98.6
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Mexico City",
+     "country": "Mexico",
+     "lat": 19.44,
+     "lon": -99.204
+    },
+    "order": [
+     "s28-dana-matt",
+     "s28-tyler-korey",
+     "s28-zach-rachel",
+     "s28-darius-cameron",
+     "s28-brodie-kurt",
+     "s28-burnie-ashley",
+     "s28-brittany-jessica",
+     "s28-marty-hagan",
+     "s28-sheri-cole",
+     "s28-erin-joslyn",
+     "s28-scott-blair"
+    ],
+    "out": [],
+    "saved": [
+     "s28-scott-blair"
+    ]
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Cartagena",
+     "country": "Colombia",
+     "lat": 10.424,
+     "lon": -75.551
+    },
+    "order": [
+     "s28-tyler-korey",
+     "s28-brodie-kurt",
+     "s28-burnie-ashley",
+     "s28-dana-matt",
+     "s28-erin-joslyn",
+     "s28-zach-rachel",
+     "s28-brittany-jessica",
+     "s28-sheri-cole",
+     "s28-scott-blair",
+     "s28-darius-cameron",
+     "s28-marty-hagan"
+    ],
+    "out": [
+     "s28-marty-hagan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Cartagena",
+     "country": "Colombia",
+     "lat": 10.424,
+     "lon": -75.549
+    },
+    "order": [
+     "s28-brodie-kurt",
+     "s28-tyler-korey",
+     "s28-burnie-ashley",
+     "s28-dana-matt",
+     "s28-brittany-jessica",
+     "s28-sheri-cole",
+     "s28-erin-joslyn",
+     "s28-scott-blair",
+     "s28-zach-rachel",
+     "s28-darius-cameron"
+    ],
+    "out": [
+     "s28-darius-cameron"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Chamonix",
+     "country": "France",
+     "lat": 45.924,
+     "lon": 6.87
+    },
+    "order": [
+     "s28-brodie-kurt",
+     "s28-tyler-korey",
+     "s28-dana-matt",
+     "s28-burnie-ashley",
+     "s28-zach-rachel",
+     "s28-erin-joslyn",
+     "s28-sheri-cole",
+     "s28-scott-blair",
+     "s28-brittany-jessica"
+    ],
+    "out": [
+     "s28-brittany-jessica"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Chamonix",
+     "country": "France",
+     "lat": 45.923,
+     "lon": 6.87
+    },
+    "order": [
+     "s28-tyler-korey",
+     "s28-brodie-kurt",
+     "s28-dana-matt",
+     "s28-scott-blair",
+     "s28-zach-rachel",
+     "s28-burnie-ashley",
+     "s28-sheri-cole",
+     "s28-erin-joslyn"
+    ],
+    "out": [
+     "s28-erin-joslyn"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Garni",
+     "country": "Armenia",
+     "lat": 40.112,
+     "lon": 44.73
+    },
+    "order": [
+     "s28-brodie-kurt",
+     "s28-burnie-ashley",
+     "s28-zach-rachel",
+     "s28-dana-matt",
+     "s28-scott-blair",
+     "s28-tyler-korey",
+     "s28-sheri-cole"
+    ],
+    "out": [],
+    "saved": [
+     "s28-sheri-cole"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Tbilisi",
+     "country": "Georgia",
+     "lat": 41.692,
+     "lon": 44.809
+    },
+    "order": [
+     "s28-zach-rachel",
+     "s28-burnie-ashley",
+     "s28-brodie-kurt",
+     "s28-dana-matt",
+     "s28-sheri-cole",
+     "s28-tyler-korey",
+     "s28-scott-blair"
+    ],
+    "out": [
+     "s28-scott-blair"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Dubai",
+     "country": "United Arab Emirates",
+     "lat": 25.268,
+     "lon": 55.299
+    },
+    "order": [
+     "s28-brodie-kurt",
+     "s28-burnie-ashley",
+     "s28-tyler-korey",
+     "s28-zach-rachel",
+     "s28-dana-matt",
+     "s28-sheri-cole"
+    ],
+    "out": [],
+    "saved": [
+     "s28-sheri-cole"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Denpasar",
+     "country": "Indonesia",
+     "lat": -8.68,
+     "lon": 115.262
+    },
+    "order": [
+     "s28-tyler-korey",
+     "s28-burnie-ashley",
+     "s28-sheri-cole",
+     "s28-dana-matt",
+     "s28-brodie-kurt",
+     "s28-zach-rachel"
+    ],
+    "out": [
+     "s28-zach-rachel"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Denpasar",
+     "country": "Indonesia",
+     "lat": -8.675,
+     "lon": 115.236
+    },
+    "order": [
+     "s28-tyler-korey",
+     "s28-burnie-ashley",
+     "s28-dana-matt",
+     "s28-sheri-cole",
+     "s28-brodie-kurt"
+    ],
+    "out": [
+     "s28-brodie-kurt"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Shenzhen",
+     "country": "China",
+     "lat": 22.541,
+     "lon": 114.057
+    },
+    "order": [
+     "s28-tyler-korey",
+     "s28-dana-matt",
+     "s28-sheri-cole",
+     "s28-burnie-ashley"
+    ],
+    "out": [
+     "s28-burnie-ashley"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Santa Ynez, California",
+     "country": "United States",
+     "lat": 34.614,
+     "lon": -120.08
+    },
+    "order": [
+     "s28-dana-matt",
+     "s28-sheri-cole",
+     "s28-tyler-korey"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "29": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.044,
+   "lon": -118.261
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Panama City",
+     "country": "Panama",
+     "lat": 8.968,
+     "lon": -79.525
+    },
+    "order": [
+     "s29-seth-olive",
+     "s29-becca-floyd",
+     "s29-matt-redmond",
+     "s29-brooke-scott",
+     "s29-shamir-sara",
+     "s29-tara-joey",
+     "s29-vanck-ashton",
+     "s29-london-logan",
+     "s29-jessie-francesca",
+     "s29-liz-michael",
+     "s29-kevin-jenn"
+    ],
+    "out": [
+     "s29-kevin-jenn"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "São Paulo",
+     "country": "Brazil",
+     "lat": -23.565,
+     "lon": -46.65
+    },
+    "order": [
+     "s29-liz-michael",
+     "s29-vanck-ashton",
+     "s29-matt-redmond",
+     "s29-seth-olive",
+     "s29-becca-floyd",
+     "s29-brooke-scott",
+     "s29-tara-joey",
+     "s29-london-logan",
+     "s29-shamir-sara",
+     "s29-jessie-francesca"
+    ],
+    "out": [
+     "s29-jessie-francesca"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Zanzibar City",
+     "country": "Tanzania",
+     "lat": -6.163,
+     "lon": 39.188
+    },
+    "order": [
+     "s29-liz-michael",
+     "s29-tara-joey",
+     "s29-vanck-ashton",
+     "s29-matt-redmond",
+     "s29-london-logan",
+     "s29-brooke-scott",
+     "s29-shamir-sara",
+     "s29-becca-floyd",
+     "s29-seth-olive"
+    ],
+    "out": [
+     "s29-seth-olive"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Dar es Salaam",
+     "country": "Tanzania",
+     "lat": -6.753,
+     "lon": 39.277
+    },
+    "order": [
+     "s29-tara-joey",
+     "s29-becca-floyd",
+     "s29-liz-michael",
+     "s29-matt-redmond",
+     "s29-london-logan",
+     "s29-vanck-ashton",
+     "s29-brooke-scott",
+     "s29-shamir-sara"
+    ],
+    "out": [
+     "s29-shamir-sara"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Ålesund",
+     "country": "Norway",
+     "lat": 62.473,
+     "lon": 6.164
+    },
+    "order": [
+     "s29-tara-joey",
+     "s29-matt-redmond",
+     "s29-becca-floyd",
+     "s29-vanck-ashton",
+     "s29-london-logan",
+     "s29-brooke-scott",
+     "s29-liz-michael"
+    ],
+    "out": [],
+    "saved": [
+     "s29-liz-michael"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Tremezzo",
+     "country": "Italy",
+     "lat": 45.985,
+     "lon": 9.225
+    },
+    "order": [
+     "s29-becca-floyd",
+     "s29-matt-redmond",
+     "s29-tara-joey",
+     "s29-liz-michael",
+     "s29-brooke-scott",
+     "s29-london-logan",
+     "s29-vanck-ashton"
+    ],
+    "out": [
+     "s29-vanck-ashton"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Venice",
+     "country": "Italy",
+     "lat": 45.431,
+     "lon": 12.328
+    },
+    "order": [
+     "s29-matt-redmond",
+     "s29-becca-floyd",
+     "s29-tara-joey",
+     "s29-brooke-scott",
+     "s29-london-logan",
+     "s29-liz-michael"
+    ],
+    "out": [],
+    "saved": [
+     "s29-liz-michael"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Athens",
+     "country": "Greece",
+     "lat": 37.972,
+     "lon": 23.723
+    },
+    "order": [
+     "s29-tara-joey",
+     "s29-matt-redmond",
+     "s29-brooke-scott",
+     "s29-london-logan",
+     "s29-becca-floyd",
+     "s29-liz-michael"
+    ],
+    "out": [
+     "s29-liz-michael"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Hanoi",
+     "country": "Vietnam",
+     "lat": 21.019,
+     "lon": 105.843
+    },
+    "order": [
+     "s29-becca-floyd",
+     "s29-matt-redmond",
+     "s29-london-logan",
+     "s29-brooke-scott",
+     "s29-tara-joey"
+    ],
+    "out": [],
+    "saved": [
+     "s29-tara-joey"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Hoa Lư",
+     "country": "Vietnam",
+     "lat": 20.215,
+     "lon": 105.936
+    },
+    "order": [
+     "s29-matt-redmond",
+     "s29-brooke-scott",
+     "s29-tara-joey",
+     "s29-london-logan",
+     "s29-becca-floyd"
+    ],
+    "out": [
+     "s29-becca-floyd"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Seoul",
+     "country": "South Korea",
+     "lat": 37.511,
+     "lon": 126.996
+    },
+    "order": [
+     "s29-brooke-scott",
+     "s29-london-logan",
+     "s29-tara-joey",
+     "s29-matt-redmond"
+    ],
+    "out": [
+     "s29-matt-redmond"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Chicago, Illinois",
+     "country": "United States",
+     "lat": 41.892,
+     "lon": -87.612
+    },
+    "order": [
+     "s29-brooke-scott",
+     "s29-tara-joey",
+     "s29-london-logan"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "30": {
+  "start": {
+   "place": "New York City, New York",
+   "country": "United States",
+   "lat": 40.731,
+   "lon": -73.997
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Reykjavík",
+     "country": "Iceland",
+     "lat": 64.144,
+     "lon": -21.94
+    },
+    "order": [
+     "s30-kristi-jen",
+     "s30-cody-jessica",
+     "s30-henry-evan",
+     "s30-trevor-chris",
+     "s30-alex-conor",
+     "s30-joey-tim",
+     "s30-lucas-brittany",
+     "s30-eric-daniel",
+     "s30-cedric-shawn",
+     "s30-april-sarah",
+     "s30-dessie-kayla"
+    ],
+    "out": [
+     "s30-dessie-kayla"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Antwerp",
+     "country": "Belgium",
+     "lat": 51.221,
+     "lon": 4.4
+    },
+    "order": [
+     "s30-cody-jessica",
+     "s30-cedric-shawn",
+     "s30-kristi-jen",
+     "s30-trevor-chris",
+     "s30-alex-conor",
+     "s30-lucas-brittany",
+     "s30-joey-tim",
+     "s30-henry-evan",
+     "s30-eric-daniel",
+     "s30-april-sarah"
+    ],
+    "out": [
+     "s30-april-sarah"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Tangier",
+     "country": "Morocco",
+     "lat": 35.784,
+     "lon": -5.812
+    },
+    "order": [
+     "s30-henry-evan",
+     "s30-alex-conor",
+     "s30-kristi-jen",
+     "s30-trevor-chris",
+     "s30-cody-jessica",
+     "s30-joey-tim",
+     "s30-eric-daniel",
+     "s30-lucas-brittany",
+     "s30-cedric-shawn"
+    ],
+    "out": [],
+    "saved": [
+     "s30-cedric-shawn"
+    ]
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Saint-Tropez",
+     "country": "France",
+     "lat": 43.271,
+     "lon": 6.639
+    },
+    "order": [
+     "s30-alex-conor",
+     "s30-cody-jessica",
+     "s30-kristi-jen",
+     "s30-joey-tim",
+     "s30-trevor-chris",
+     "s30-henry-evan",
+     "s30-eric-daniel",
+     "s30-lucas-brittany",
+     "s30-cedric-shawn"
+    ],
+    "out": [
+     "s30-cedric-shawn"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Les Baux-de-Provence",
+     "country": "France",
+     "lat": 43.744,
+     "lon": 4.795
+    },
+    "order": [
+     "s30-lucas-brittany",
+     "s30-kristi-jen",
+     "s30-eric-daniel",
+     "s30-henry-evan",
+     "s30-alex-conor",
+     "s30-cody-jessica",
+     "s30-trevor-chris",
+     "s30-joey-tim"
+    ],
+    "out": [
+     "s30-joey-tim"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Prague",
+     "country": "Czech Republic",
+     "lat": 50.098,
+     "lon": 14.425
+    },
+    "order": [
+     "s30-kristi-jen",
+     "s30-eric-daniel",
+     "s30-henry-evan",
+     "s30-alex-conor",
+     "s30-lucas-brittany",
+     "s30-cody-jessica",
+     "s30-trevor-chris"
+    ],
+    "out": [
+     "s30-trevor-chris"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Imire Rhino & Wildlife Conservancy",
+     "country": "Zimbabwe",
+     "lat": -18.55,
+     "lon": 31.6
+    },
+    "order": [
+     "s30-alex-conor",
+     "s30-lucas-brittany",
+     "s30-henry-evan",
+     "s30-eric-daniel",
+     "s30-cody-jessica",
+     "s30-kristi-jen"
+    ],
+    "out": [],
+    "saved": [
+     "s30-cody-jessica",
+     "s30-kristi-jen"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Harare",
+     "country": "Zimbabwe",
+     "lat": -17.829,
+     "lon": 31.053
+    },
+    "order": [
+     "s30-lucas-brittany",
+     "s30-kristi-jen",
+     "s30-alex-conor",
+     "s30-henry-evan",
+     "s30-cody-jessica",
+     "s30-eric-daniel"
+    ],
+    "out": [
+     "s30-eric-daniel"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Sakhir",
+     "country": "Bahrain",
+     "lat": 26.044,
+     "lon": 50.468
+    },
+    "order": [
+     "s30-alex-conor",
+     "s30-kristi-jen",
+     "s30-henry-evan",
+     "s30-cody-jessica",
+     "s30-lucas-brittany"
+    ],
+    "out": [
+     "s30-lucas-brittany"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Chiang Mai",
+     "country": "Thailand",
+     "lat": 18.787,
+     "lon": 98.987
+    },
+    "order": [
+     "s30-alex-conor",
+     "s30-cody-jessica",
+     "s30-kristi-jen",
+     "s30-henry-evan"
+    ],
+    "out": [],
+    "saved": [
+     "s30-henry-evan"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Hong Kong",
+     "country": "China",
+     "lat": 22.277,
+     "lon": 114.172
+    },
+    "order": [
+     "s30-henry-evan",
+     "s30-cody-jessica",
+     "s30-kristi-jen",
+     "s30-alex-conor"
+    ],
+    "out": [
+     "s30-alex-conor"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Alameda, California",
+     "country": "United States",
+     "lat": 37.772,
+     "lon": -122.3
+    },
+    "order": [
+     "s30-cody-jessica",
+     "s30-henry-evan",
+     "s30-kristi-jen"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "31": {
+  "start": {
+   "place": "Hermosa Beach, California",
+   "country": "United States",
+   "lat": 33.862,
+   "lon": -118.4
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Tokyo",
+     "country": "Japan",
+     "lat": 35.667,
+     "lon": 139.75
+    },
+    "order": [
+     "s31-leo-jamal",
+     "s31-colin-christie",
+     "s31-tyler-korey",
+     "s31-rachel-elissa",
+     "s31-becca-floyd",
+     "s31-nicole-victor",
+     "s31-chris-bret",
+     "s31-janelle-britney",
+     "s31-corinne-eliza",
+     "s31-rupert-laura",
+     "s31-art-jj"
+    ],
+    "out": [
+     "s31-art-jj"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Luang Prabang",
+     "country": "Laos",
+     "lat": 19.869,
+     "lon": 102.106
+    },
+    "order": [
+     "s31-leo-jamal",
+     "s31-nicole-victor",
+     "s31-rachel-elissa",
+     "s31-colin-christie",
+     "s31-janelle-britney",
+     "s31-corinne-eliza",
+     "s31-tyler-korey",
+     "s31-chris-bret",
+     "s31-becca-floyd",
+     "s31-rupert-laura"
+    ],
+    "out": [
+     "s31-rupert-laura"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "lat": 10.768,
+     "lon": 106.674
+    },
+    "order": [
+     "s31-becca-floyd",
+     "s31-nicole-victor",
+     "s31-colin-christie",
+     "s31-tyler-korey",
+     "s31-corinne-eliza",
+     "s31-janelle-britney",
+     "s31-rachel-elissa",
+     "s31-leo-jamal",
+     "s31-chris-bret"
+    ],
+    "out": [],
+    "saved": [
+     "s31-chris-bret"
+    ]
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "lat": 10.8,
+     "lon": 106.73
+    },
+    "order": [
+     "s31-colin-christie",
+     "s31-nicole-victor",
+     "s31-chris-bret",
+     "s31-becca-floyd",
+     "s31-tyler-korey",
+     "s31-leo-jamal",
+     "s31-janelle-britney",
+     "s31-rachel-elissa",
+     "s31-corinne-eliza"
+    ],
+    "out": [
+     "s31-corinne-eliza"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Dubai",
+     "country": "United Arab Emirates",
+     "lat": 25.08,
+     "lon": 55.14
+    },
+    "order": [
+     "s31-becca-floyd",
+     "s31-chris-bret",
+     "s31-colin-christie",
+     "s31-tyler-korey",
+     "s31-nicole-victor",
+     "s31-janelle-britney",
+     "s31-leo-jamal",
+     "s31-rachel-elissa"
+    ],
+    "out": [],
+    "saved": [
+     "s31-rachel-elissa"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Kampala",
+     "country": "Uganda",
+     "lat": 0.25,
+     "lon": 32.62
+    },
+    "order": [
+     "s31-tyler-korey",
+     "s31-colin-christie",
+     "s31-nicole-victor",
+     "s31-chris-bret",
+     "s31-becca-floyd",
+     "s31-leo-jamal",
+     "s31-rachel-elissa",
+     "s31-janelle-britney"
+    ],
+    "out": [
+     "s31-janelle-britney"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Meiringen",
+     "country": "Switzerland",
+     "lat": 46.727,
+     "lon": 8.188
+    },
+    "order": [
+     "s31-tyler-korey",
+     "s31-colin-christie",
+     "s31-becca-floyd",
+     "s31-leo-jamal",
+     "s31-rachel-elissa",
+     "s31-chris-bret",
+     "s31-nicole-victor"
+    ],
+    "out": [],
+    "saved": [
+     "s31-nicole-victor"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Brienz",
+     "country": "Switzerland",
+     "lat": 46.726,
+     "lon": 8.017
+    },
+    "order": [
+     "s31-tyler-korey",
+     "s31-chris-bret",
+     "s31-colin-christie",
+     "s31-becca-floyd",
+     "s31-nicole-victor",
+     "s31-leo-jamal",
+     "s31-rachel-elissa"
+    ],
+    "out": [
+     "s31-rachel-elissa"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Split",
+     "country": "Croatia",
+     "lat": 43.503,
+     "lon": 16.444
+    },
+    "order": [
+     "s31-tyler-korey",
+     "s31-nicole-victor",
+     "s31-becca-floyd",
+     "s31-colin-christie",
+     "s31-leo-jamal",
+     "s31-chris-bret"
+    ],
+    "out": [
+     "s31-chris-bret"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Giethoorn",
+     "country": "Netherlands",
+     "lat": 52.735,
+     "lon": 6.075
+    },
+    "order": [
+     "s31-colin-christie",
+     "s31-tyler-korey",
+     "s31-leo-jamal",
+     "s31-nicole-victor",
+     "s31-becca-floyd"
+    ],
+    "out": [
+     "s31-becca-floyd"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "London",
+     "country": "England",
+     "lat": 51.541,
+     "lon": -0.147
+    },
+    "order": [
+     "s31-leo-jamal",
+     "s31-tyler-korey",
+     "s31-colin-christie",
+     "s31-nicole-victor"
+    ],
+    "out": [
+     "s31-nicole-victor"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Detroit, Michigan",
+     "country": "United States",
+     "lat": 42.299,
+     "lon": -83.089
+    },
+    "order": [
+     "s31-colin-christie",
+     "s31-tyler-korey",
+     "s31-leo-jamal"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "32": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.112,
+   "lon": -118.339
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Buccoo",
+     "country": "Trinidad and Tobago",
+     "lat": 11.185,
+     "lon": -60.804
+    },
+    "order": [
+     "s32-hung-chee",
+     "s32-michelle-victoria",
+     "s32-riley-maddison",
+     "s32-will-james",
+     "s32-jerry-frank",
+     "s32-leo-alana",
+     "s32-eswar-aparna",
+     "s32-kaylynn-haley",
+     "s32-kellie-lavonne",
+     "s32-deangelo-gary",
+     "s32-nathan-cody"
+    ],
+    "out": [
+     "s32-nathan-cody"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Bogotá",
+     "country": "Colombia",
+     "lat": 4.653,
+     "lon": -74.067
+    },
+    "order": [
+     "s32-hung-chee",
+     "s32-deangelo-gary",
+     "s32-riley-maddison",
+     "s32-eswar-aparna",
+     "s32-michelle-victoria",
+     "s32-will-james",
+     "s32-leo-alana",
+     "s32-kaylynn-haley",
+     "s32-jerry-frank",
+     "s32-kellie-lavonne"
+    ],
+    "out": [
+     "s32-kellie-lavonne"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Manaus",
+     "country": "Brazil",
+     "lat": -3.119,
+     "lon": -60.022
+    },
+    "order": [
+     "s32-will-james",
+     "s32-hung-chee",
+     "s32-kaylynn-haley",
+     "s32-riley-maddison",
+     "s32-deangelo-gary",
+     "s32-eswar-aparna",
+     "s32-michelle-victoria",
+     "s32-leo-alana",
+     "s32-jerry-frank"
+    ],
+    "out": [
+     "s32-jerry-frank"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Asunción",
+     "country": "Paraguay",
+     "lat": -25.284,
+     "lon": -57.636
+    },
+    "order": [
+     "s32-will-james",
+     "s32-michelle-victoria",
+     "s32-leo-alana",
+     "s32-riley-maddison",
+     "s32-eswar-aparna",
+     "s32-hung-chee",
+     "s32-deangelo-gary",
+     "s32-kaylynn-haley"
+    ],
+    "out": [],
+    "saved": [
+     "s32-kaylynn-haley"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Paris",
+     "country": "France",
+     "lat": 48.858,
+     "lon": 2.337
+    },
+    "order": [
+     "s32-riley-maddison",
+     "s32-hung-chee",
+     "s32-leo-alana",
+     "s32-will-james",
+     "s32-deangelo-gary",
+     "s32-eswar-aparna",
+     "s32-kaylynn-haley",
+     "s32-michelle-victoria"
+    ],
+    "out": [
+     "s32-michelle-victoria"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Berlin",
+     "country": "Germany",
+     "lat": 52.481,
+     "lon": 13.435
+    },
+    "order": [
+     "s32-deangelo-gary",
+     "s32-riley-maddison",
+     "s32-hung-chee",
+     "s32-will-james",
+     "s32-eswar-aparna",
+     "s32-leo-alana",
+     "s32-kaylynn-haley"
+    ],
+    "out": [],
+    "saved": [
+     "s32-kaylynn-haley"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Almaty",
+     "country": "Kazakhstan",
+     "lat": 43.19,
+     "lon": 76.9
+    },
+    "order": [
+     "s32-will-james",
+     "s32-riley-maddison",
+     "s32-hung-chee",
+     "s32-deangelo-gary",
+     "s32-kaylynn-haley",
+     "s32-eswar-aparna",
+     "s32-leo-alana"
+    ],
+    "out": [
+     "s32-leo-alana"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Hyderabad",
+     "country": "India",
+     "lat": 17.331,
+     "lon": 78.467
+    },
+    "order": [
+     "s32-riley-maddison",
+     "s32-will-james",
+     "s32-deangelo-gary",
+     "s32-hung-chee",
+     "s32-eswar-aparna",
+     "s32-kaylynn-haley"
+    ],
+    "out": [
+     "s32-kaylynn-haley"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Siem Reap",
+     "country": "Cambodia",
+     "lat": 13.444,
+     "lon": 103.868
+    },
+    "order": [
+     "s32-riley-maddison",
+     "s32-will-james",
+     "s32-hung-chee",
+     "s32-deangelo-gary",
+     "s32-eswar-aparna"
+    ],
+    "out": [
+     "s32-eswar-aparna"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Manila",
+     "country": "Philippines",
+     "lat": 14.582,
+     "lon": 120.979
+    },
+    "order": [
+     "s32-riley-maddison",
+     "s32-will-james",
+     "s32-hung-chee",
+     "s32-deangelo-gary"
+    ],
+    "out": [
+     "s32-deangelo-gary"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "New Orleans, Louisiana",
+     "country": "United States",
+     "lat": 29.951,
+     "lon": -90.081
+    },
+    "order": [
+     "s32-will-james",
+     "s32-hung-chee",
+     "s32-riley-maddison"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "33": {
+  "start": {
+   "place": "Teams' home cities",
+   "country": "United States",
+   "lat": 39.8,
+   "lon": -98.6
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "London",
+     "country": "England",
+     "lat": 51.496,
+     "lon": -0.176
+    },
+    "order": [
+     "s33-anthony-spencer",
+     "s33-ryan-dusty",
+     "s33-raquel-cayla",
+     "s33-kim-penn",
+     "s33-caro-ray",
+     "s33-akbar-sheri",
+     "s33-connie-sam",
+     "s33-taylor-isaiah",
+     "s33-arun-natalia",
+     "s33-lulu-lala",
+     "s33-michael-moe"
+    ],
+    "out": [
+     "s33-michael-moe"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "London",
+     "country": "England",
+     "lat": 51.523,
+     "lon": -0.124
+    },
+    "order": [
+     "s33-ryan-dusty",
+     "s33-connie-sam",
+     "s33-arun-natalia",
+     "s33-raquel-cayla",
+     "s33-kim-penn",
+     "s33-caro-ray",
+     "s33-anthony-spencer",
+     "s33-akbar-sheri",
+     "s33-taylor-isaiah",
+     "s33-lulu-lala"
+    ],
+    "out": [],
+    "saved": [
+     "s33-lulu-lala"
+    ]
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Glasgow",
+     "country": "Scotland",
+     "lat": 55.872,
+     "lon": -4.288
+    },
+    "order": [
+     "s33-kim-penn",
+     "s33-ryan-dusty",
+     "s33-anthony-spencer",
+     "s33-connie-sam",
+     "s33-caro-ray",
+     "s33-raquel-cayla",
+     "s33-lulu-lala",
+     "s33-taylor-isaiah",
+     "s33-akbar-sheri",
+     "s33-arun-natalia"
+    ],
+    "out": [
+     "s33-arun-natalia"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Altstätten",
+     "country": "Switzerland",
+     "lat": 47.378,
+     "lon": 9.548
+    },
+    "order": [
+     "s33-ryan-dusty",
+     "s33-kim-penn",
+     "s33-raquel-cayla",
+     "s33-lulu-lala",
+     "s33-akbar-sheri",
+     "s33-arun-natalia",
+     "s33-michael-moe"
+    ],
+    "out": [
+     "s33-michael-moe"
+    ],
+    "saved": [],
+    "left": [
+     "s33-anthony-spencer",
+     "s33-connie-sam",
+     "s33-caro-ray",
+     "s33-taylor-isaiah"
+    ],
+    "back": [
+     "s33-arun-natalia",
+     "s33-michael-moe"
+    ]
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Lugano",
+     "country": "Switzerland",
+     "lat": 46.004,
+     "lon": 8.957
+    },
+    "order": [
+     "s33-ryan-dusty",
+     "s33-lulu-lala",
+     "s33-kim-penn",
+     "s33-raquel-cayla",
+     "s33-akbar-sheri",
+     "s33-arun-natalia"
+    ],
+    "out": [],
+    "saved": [
+     "s33-arun-natalia"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Giuncaggio, Corsica",
+     "country": "France",
+     "lat": 42.17,
+     "lon": 9.3
+    },
+    "order": [
+     "s33-kim-penn",
+     "s33-raquel-cayla",
+     "s33-ryan-dusty",
+     "s33-arun-natalia",
+     "s33-lulu-lala",
+     "s33-akbar-sheri"
+    ],
+    "out": [
+     "s33-akbar-sheri"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Bonifacio, Corsica",
+     "country": "France",
+     "lat": 41.386,
+     "lon": 9.158
+    },
+    "order": [
+     "s33-kim-penn",
+     "s33-raquel-cayla",
+     "s33-ryan-dusty",
+     "s33-lulu-lala",
+     "s33-arun-natalia"
+    ],
+    "out": [],
+    "saved": [
+     "s33-arun-natalia"
+    ]
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Nea Kallikrateia",
+     "country": "Greece",
+     "lat": 40.311,
+     "lon": 23.06
+    },
+    "order": [
+     "s33-kim-penn",
+     "s33-raquel-cayla",
+     "s33-ryan-dusty",
+     "s33-arun-natalia",
+     "s33-lulu-lala"
+    ],
+    "out": [
+     "s33-lulu-lala"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Thessaloniki",
+     "country": "Greece",
+     "lat": 40.626,
+     "lon": 22.948
+    },
+    "order": [
+     "s33-raquel-cayla",
+     "s33-kim-penn",
+     "s33-arun-natalia",
+     "s33-ryan-dusty"
+    ],
+    "out": [],
+    "saved": [
+     "s33-ryan-dusty"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Cabo Espichel",
+     "country": "Portugal",
+     "lat": 38.416,
+     "lon": -9.215
+    },
+    "order": [
+     "s33-raquel-cayla",
+     "s33-kim-penn",
+     "s33-ryan-dusty",
+     "s33-arun-natalia"
+    ],
+    "out": [
+     "s33-arun-natalia"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Carson, California",
+     "country": "United States",
+     "lat": 33.864,
+     "lon": -118.261
+    },
+    "order": [
+     "s33-kim-penn",
+     "s33-raquel-cayla",
+     "s33-ryan-dusty"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "34": {
+  "start": {
+   "place": "Munich",
+   "country": "Germany",
+   "lat": 48.158,
+   "lon": 11.503
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Munich",
+     "country": "Germany",
+     "lat": 48.145,
+     "lon": 11.601
+    },
+    "order": [
+     "s34-derek-claire",
+     "s34-glenda-lumumba",
+     "s34-quinton-mattie",
+     "s34-linton-sharik",
+     "s34-emily-molly",
+     "s34-marcus-michael",
+     "s34-tim-rex",
+     "s34-abby-will",
+     "s34-rich-dom",
+     "s34-luis-michelle",
+     "s34-aubrey-david",
+     "s34-aastha-nina"
+    ],
+    "out": [
+     "s34-aastha-nina"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Innsbruck",
+     "country": "Austria",
+     "lat": 47.268,
+     "lon": 11.397
+    },
+    "order": [
+     "s34-marcus-michael",
+     "s34-glenda-lumumba",
+     "s34-linton-sharik",
+     "s34-derek-claire",
+     "s34-luis-michelle",
+     "s34-abby-will",
+     "s34-emily-molly",
+     "s34-aubrey-david",
+     "s34-rich-dom",
+     "s34-quinton-mattie",
+     "s34-tim-rex"
+    ],
+    "out": [
+     "s34-tim-rex"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Florence",
+     "country": "Italy",
+     "lat": 43.772,
+     "lon": 11.245
+    },
+    "order": [
+     "s34-emily-molly",
+     "s34-marcus-michael",
+     "s34-abby-will",
+     "s34-luis-michelle",
+     "s34-quinton-mattie",
+     "s34-aubrey-david",
+     "s34-derek-claire",
+     "s34-glenda-lumumba",
+     "s34-linton-sharik",
+     "s34-rich-dom"
+    ],
+    "out": [
+     "s34-rich-dom"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Petra",
+     "country": "Jordan",
+     "lat": 30.328,
+     "lon": 35.443
+    },
+    "order": [
+     "s34-luis-michelle",
+     "s34-derek-claire",
+     "s34-marcus-michael",
+     "s34-abby-will",
+     "s34-emily-molly",
+     "s34-quinton-mattie",
+     "s34-glenda-lumumba",
+     "s34-aubrey-david",
+     "s34-linton-sharik"
+    ],
+    "out": [
+     "s34-linton-sharik"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Amman",
+     "country": "Jordan",
+     "lat": 31.951,
+     "lon": 35.934
+    },
+    "order": [
+     "s34-luis-michelle",
+     "s34-aubrey-david",
+     "s34-quinton-mattie",
+     "s34-derek-claire",
+     "s34-marcus-michael",
+     "s34-emily-molly",
+     "s34-glenda-lumumba",
+     "s34-abby-will"
+    ],
+    "out": [
+     "s34-abby-will"
+    ],
+    "saved": [
+     "s34-glenda-lumumba"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Domme",
+     "country": "France",
+     "lat": 44.798,
+     "lon": 1.226
+    },
+    "order": [
+     "s34-marcus-michael",
+     "s34-emily-molly",
+     "s34-derek-claire",
+     "s34-luis-michelle",
+     "s34-quinton-mattie",
+     "s34-aubrey-david",
+     "s34-glenda-lumumba"
+    ],
+    "out": [
+     "s34-glenda-lumumba"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Toulouse",
+     "country": "France",
+     "lat": 43.597,
+     "lon": 1.431
+    },
+    "order": [
+     "s34-derek-claire",
+     "s34-luis-michelle",
+     "s34-emily-molly",
+     "s34-marcus-michael",
+     "s34-aubrey-david",
+     "s34-quinton-mattie"
+    ],
+    "out": [
+     "s34-quinton-mattie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Ronda",
+     "country": "Spain",
+     "lat": 36.742,
+     "lon": -5.167
+    },
+    "order": [
+     "s34-luis-michelle",
+     "s34-aubrey-david",
+     "s34-derek-claire",
+     "s34-emily-molly",
+     "s34-marcus-michael"
+    ],
+    "out": [
+     "s34-marcus-michael"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Gullfoss",
+     "country": "Iceland",
+     "lat": 64.327,
+     "lon": -20.121
+    },
+    "order": [
+     "s34-derek-claire",
+     "s34-luis-michelle",
+     "s34-emily-molly",
+     "s34-aubrey-david"
+    ],
+    "out": [
+     "s34-aubrey-david"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Nashville, Tennessee",
+     "country": "United States",
+     "lat": 36.161,
+     "lon": -86.778
+    },
+    "order": [
+     "s34-derek-claire",
+     "s34-emily-molly",
+     "s34-luis-michelle"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "35": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.134,
+   "lon": -118.321
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Nonthaburi",
+     "country": "Thailand",
+     "lat": 13.86,
+     "lon": 100.49
+    },
+    "order": [
+     "s35-jocelyn-victor",
+     "s35-rob-corey",
+     "s35-greg-john",
+     "s35-morgan-lena",
+     "s35-todd-ashlie",
+     "s35-steve-anna-leigh",
+     "s35-joel-garrett",
+     "s35-liam-yeremi",
+     "s35-joe-ian",
+     "s35-andrea-malaina",
+     "s35-robbin-chelsea",
+     "s35-elizabeth-iliana",
+     "s35-alexandra-sheridan"
+    ],
+    "out": [
+     "s35-alexandra-sheridan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Sam Phran",
+     "country": "Thailand",
+     "lat": 13.721,
+     "lon": 100.273
+    },
+    "order": [
+     "s35-jocelyn-victor",
+     "s35-rob-corey",
+     "s35-greg-john",
+     "s35-morgan-lena",
+     "s35-todd-ashlie",
+     "s35-steve-anna-leigh",
+     "s35-joe-ian",
+     "s35-liam-yeremi",
+     "s35-joel-garrett",
+     "s35-andrea-malaina",
+     "s35-robbin-chelsea",
+     "s35-elizabeth-iliana"
+    ],
+    "out": [
+     "s35-elizabeth-iliana"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Cần Thơ",
+     "country": "Vietnam",
+     "lat": 10.02,
+     "lon": 105.77
+    },
+    "order": [
+     "s35-steve-anna-leigh",
+     "s35-joel-garrett",
+     "s35-rob-corey",
+     "s35-todd-ashlie",
+     "s35-robbin-chelsea",
+     "s35-morgan-lena",
+     "s35-joe-ian",
+     "s35-greg-john",
+     "s35-andrea-malaina",
+     "s35-jocelyn-victor",
+     "s35-liam-yeremi"
+    ],
+    "out": [],
+    "saved": [
+     "s35-liam-yeremi"
+    ]
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Cần Thơ",
+     "country": "Vietnam",
+     "lat": 10.03,
+     "lon": 105.78
+    },
+    "order": [
+     "s35-robbin-chelsea",
+     "s35-steve-anna-leigh",
+     "s35-todd-ashlie",
+     "s35-joe-ian",
+     "s35-rob-corey",
+     "s35-liam-yeremi",
+     "s35-andrea-malaina",
+     "s35-greg-john",
+     "s35-joel-garrett",
+     "s35-morgan-lena",
+     "s35-jocelyn-victor"
+    ],
+    "out": [
+     "s35-jocelyn-victor"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Jaipur",
+     "country": "India",
+     "lat": 26.977,
+     "lon": 75.846
+    },
+    "order": [
+     "s35-steve-anna-leigh",
+     "s35-greg-john",
+     "s35-joel-garrett",
+     "s35-andrea-malaina",
+     "s35-todd-ashlie",
+     "s35-rob-corey",
+     "s35-robbin-chelsea",
+     "s35-liam-yeremi",
+     "s35-morgan-lena",
+     "s35-joe-ian"
+    ],
+    "out": [
+     "s35-joe-ian"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Jaipur",
+     "country": "India",
+     "lat": 26.924,
+     "lon": 75.827
+    },
+    "order": [
+     "s35-greg-john",
+     "s35-rob-corey",
+     "s35-joel-garrett",
+     "s35-morgan-lena",
+     "s35-todd-ashlie",
+     "s35-andrea-malaina",
+     "s35-steve-anna-leigh",
+     "s35-robbin-chelsea",
+     "s35-liam-yeremi"
+    ],
+    "out": [
+     "s35-liam-yeremi"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Cologne",
+     "country": "Germany",
+     "lat": 50.93,
+     "lon": 6.964
+    },
+    "order": [
+     "s35-greg-john",
+     "s35-robbin-chelsea",
+     "s35-todd-ashlie",
+     "s35-rob-corey",
+     "s35-steve-anna-leigh",
+     "s35-morgan-lena",
+     "s35-joel-garrett",
+     "s35-andrea-malaina"
+    ],
+    "out": [
+     "s35-andrea-malaina"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Ljubljana",
+     "country": "Slovenia",
+     "lat": 46.051,
+     "lon": 14.512
+    },
+    "order": [
+     "s35-greg-john",
+     "s35-todd-ashlie",
+     "s35-rob-corey",
+     "s35-joel-garrett",
+     "s35-robbin-chelsea",
+     "s35-steve-anna-leigh",
+     "s35-morgan-lena"
+    ],
+    "out": [
+     "s35-morgan-lena"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Socerb",
+     "country": "Slovenia",
+     "lat": 45.597,
+     "lon": 13.879
+    },
+    "order": [
+     "s35-greg-john",
+     "s35-joel-garrett",
+     "s35-steve-anna-leigh",
+     "s35-rob-corey",
+     "s35-todd-ashlie",
+     "s35-robbin-chelsea"
+    ],
+    "out": [
+     "s35-robbin-chelsea"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Stockholm",
+     "country": "Sweden",
+     "lat": 59.327,
+     "lon": 18.071
+    },
+    "order": [
+     "s35-joel-garrett",
+     "s35-greg-john",
+     "s35-rob-corey",
+     "s35-steve-anna-leigh",
+     "s35-todd-ashlie"
+    ],
+    "out": [
+     "s35-todd-ashlie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Dublin",
+     "country": "Ireland",
+     "lat": 53.34,
+     "lon": -6.271
+    },
+    "order": [
+     "s35-rob-corey",
+     "s35-greg-john",
+     "s35-joel-garrett",
+     "s35-steve-anna-leigh"
+    ],
+    "out": [
+     "s35-steve-anna-leigh"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Redmond, Washington",
+     "country": "United States",
+     "lat": 47.667,
+     "lon": -122.115
+    },
+    "order": [
+     "s35-greg-john",
+     "s35-joel-garrett",
+     "s35-rob-corey"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "36": {
+  "start": {
+   "place": "Puerto Vallarta",
+   "country": "Mexico",
+   "lat": 20.655,
+   "lon": -105.24
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Puerto Vallarta",
+     "country": "Mexico",
+     "lat": 20.607,
+     "lon": -105.235
+    },
+    "order": [
+     "s36-rod-leticia",
+     "s36-ricky-cesar",
+     "s36-derek-shelisa",
+     "s36-juan-shane",
+     "s36-michelle-sean",
+     "s36-yvonne-melissa",
+     "s36-angie-danny",
+     "s36-anthony-bailey",
+     "s36-sunny-bizzy",
+     "s36-kishori-karishma",
+     "s36-chris-mary",
+     "s36-amber-vinny",
+     "s36-maya-rohan"
+    ],
+    "out": [
+     "s36-maya-rohan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Puerto Vallarta",
+     "country": "Mexico",
+     "lat": 20.603,
+     "lon": -105.231
+    },
+    "order": [
+     "s36-rod-leticia",
+     "s36-ricky-cesar",
+     "s36-derek-shelisa",
+     "s36-juan-shane",
+     "s36-yvonne-melissa",
+     "s36-angie-danny",
+     "s36-amber-vinny",
+     "s36-anthony-bailey",
+     "s36-sunny-bizzy",
+     "s36-kishori-karishma",
+     "s36-michelle-sean",
+     "s36-chris-mary"
+    ],
+    "out": [
+     "s36-chris-mary"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "El Peñol",
+     "country": "Colombia",
+     "lat": 6.22,
+     "lon": -75.19
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-amber-vinny",
+     "s36-derek-shelisa",
+     "s36-juan-shane",
+     "s36-rod-leticia",
+     "s36-yvonne-melissa",
+     "s36-sunny-bizzy",
+     "s36-kishori-karishma",
+     "s36-angie-danny",
+     "s36-michelle-sean",
+     "s36-anthony-bailey"
+    ],
+    "out": [
+     "s36-anthony-bailey"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Medellín",
+     "country": "Colombia",
+     "lat": 6.246,
+     "lon": -75.575
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-amber-vinny",
+     "s36-angie-danny",
+     "s36-rod-leticia",
+     "s36-juan-shane",
+     "s36-derek-shelisa",
+     "s36-yvonne-melissa",
+     "s36-sunny-bizzy",
+     "s36-kishori-karishma",
+     "s36-michelle-sean"
+    ],
+    "out": [
+     "s36-michelle-sean"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Santiago",
+     "country": "Chile",
+     "lat": -33.432,
+     "lon": -70.652
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-juan-shane",
+     "s36-amber-vinny",
+     "s36-angie-danny",
+     "s36-rod-leticia",
+     "s36-yvonne-melissa",
+     "s36-sunny-bizzy",
+     "s36-derek-shelisa",
+     "s36-kishori-karishma"
+    ],
+    "out": [
+     "s36-kishori-karishma"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Córdoba",
+     "country": "Argentina",
+     "lat": -31.417,
+     "lon": -64.183
+    },
+    "order": [
+     "s36-juan-shane",
+     "s36-ricky-cesar",
+     "s36-rod-leticia",
+     "s36-amber-vinny",
+     "s36-angie-danny",
+     "s36-yvonne-melissa",
+     "s36-sunny-bizzy",
+     "s36-derek-shelisa"
+    ],
+    "out": [
+     "s36-derek-shelisa"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Montevideo",
+     "country": "Uruguay",
+     "lat": -34.887,
+     "lon": -56.108
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-angie-danny",
+     "s36-rod-leticia",
+     "s36-amber-vinny",
+     "s36-yvonne-melissa",
+     "s36-juan-shane",
+     "s36-sunny-bizzy"
+    ],
+    "out": [
+     "s36-sunny-bizzy"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Hastings, Christ Church",
+     "country": "Barbados",
+     "lat": 13.075,
+     "lon": -59.598
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-juan-shane",
+     "s36-amber-vinny",
+     "s36-yvonne-melissa",
+     "s36-rod-leticia",
+     "s36-angie-danny"
+    ],
+    "out": [
+     "s36-angie-danny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Puerto Plata",
+     "country": "Dominican Republic",
+     "lat": 19.797,
+     "lon": -70.69
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-rod-leticia",
+     "s36-juan-shane",
+     "s36-amber-vinny",
+     "s36-yvonne-melissa"
+    ],
+    "out": [
+     "s36-yvonne-melissa"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "La Boca",
+     "country": "Dominican Republic",
+     "lat": 19.765,
+     "lon": -70.41
+    },
+    "order": [
+     "s36-rod-leticia",
+     "s36-juan-shane",
+     "s36-ricky-cesar",
+     "s36-amber-vinny"
+    ],
+    "out": [
+     "s36-amber-vinny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Philadelphia, Pennsylvania",
+     "country": "United States",
+     "lat": 40.05,
+     "lon": -74.983
+    },
+    "order": [
+     "s36-ricky-cesar",
+     "s36-juan-shane",
+     "s36-rod-leticia"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
+ "37": {
+  "start": {
+   "place": "Los Angeles, California",
+   "country": "United States",
+   "lat": 34.063,
+   "lon": -118.36
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Hong Kong",
+     "country": "China",
+     "lat": 22.301,
+     "lon": 114.159
+    },
+    "order": [
+     "s37-carson-jack",
+     "s37-alyssa-josiah",
+     "s37-jonathan-ana",
+     "s37-brett-mark",
+     "s37-scott-lori",
+     "s37-ernest-bridget",
+     "s37-pops-jeff",
+     "s37-bernie-carrigain",
+     "s37-han-holden",
+     "s37-nick-mike",
+     "s37-melinda-erika",
+     "s37-courtney-jasmin",
+     "s37-mark-larry",
+     "s37-jackye-lauren"
+    ],
+    "out": [
+     "s37-mark-larry",
+     "s37-jackye-lauren"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Minoh",
+     "country": "Japan",
+     "lat": 34.862,
+     "lon": 135.468
+    },
+    "order": [
+     "s37-jonathan-ana",
+     "s37-scott-lori",
+     "s37-alyssa-josiah",
+     "s37-carson-jack",
+     "s37-melinda-erika",
+     "s37-courtney-jasmin",
+     "s37-pops-jeff",
+     "s37-bernie-carrigain",
+     "s37-brett-mark",
+     "s37-nick-mike",
+     "s37-han-holden",
+     "s37-ernest-bridget"
+    ],
+    "out": [
+     "s37-ernest-bridget"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Kyoto",
+     "country": "Japan",
+     "lat": 35.014,
+     "lon": 135.789
+    },
+    "order": [
+     "s37-scott-lori",
+     "s37-carson-jack",
+     "s37-jonathan-ana",
+     "s37-melinda-erika",
+     "s37-brett-mark",
+     "s37-pops-jeff",
+     "s37-alyssa-josiah",
+     "s37-nick-mike",
+     "s37-han-holden",
+     "s37-bernie-carrigain",
+     "s37-courtney-jasmin"
+    ],
+    "out": [
+     "s37-courtney-jasmin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Kubu, Bali",
+     "country": "Indonesia",
+     "lat": -8.422,
+     "lon": 115.357
+    },
+    "order": [
+     "s37-jonathan-ana",
+     "s37-carson-jack",
+     "s37-scott-lori",
+     "s37-melinda-erika",
+     "s37-alyssa-josiah",
+     "s37-han-holden",
+     "s37-brett-mark",
+     "s37-nick-mike",
+     "s37-pops-jeff",
+     "s37-bernie-carrigain"
+    ],
+    "out": [
+     "s37-bernie-carrigain"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Nusa Dua",
+     "country": "Indonesia",
+     "lat": -8.797,
+     "lon": 115.221
+    },
+    "order": [
+     "s37-brett-mark",
+     "s37-carson-jack",
+     "s37-alyssa-josiah",
+     "s37-pops-jeff",
+     "s37-han-holden",
+     "s37-melinda-erika",
+     "s37-nick-mike",
+     "s37-jonathan-ana",
+     "s37-scott-lori"
+    ],
+    "out": [
+     "s37-scott-lori"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Dubai",
+     "country": "United Arab Emirates",
+     "lat": 25.219,
+     "lon": 55.282
+    },
+    "order": [
+     "s37-carson-jack",
+     "s37-han-holden",
+     "s37-alyssa-josiah",
+     "s37-brett-mark",
+     "s37-jonathan-ana",
+     "s37-melinda-erika",
+     "s37-nick-mike",
+     "s37-pops-jeff"
+    ],
+    "out": [
+     "s37-pops-jeff"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Elin Pelin",
+     "country": "Bulgaria",
+     "lat": 42.664,
+     "lon": 23.603
+    },
+    "order": [
+     "s37-alyssa-josiah",
+     "s37-brett-mark",
+     "s37-jonathan-ana",
+     "s37-han-holden",
+     "s37-melinda-erika",
+     "s37-carson-jack",
+     "s37-nick-mike"
+    ],
+    "out": [
+     "s37-nick-mike"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Sofia",
+     "country": "Bulgaria",
+     "lat": 42.696,
+     "lon": 23.333
+    },
+    "order": [
+     "s37-brett-mark",
+     "s37-alyssa-josiah",
+     "s37-jonathan-ana",
+     "s37-carson-jack",
+     "s37-han-holden",
+     "s37-melinda-erika"
+    ],
+    "out": [
+     "s37-melinda-erika"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Naples",
+     "country": "Italy",
+     "lat": 40.838,
+     "lon": 14.253
+    },
+    "order": [
+     "s37-jonathan-ana",
+     "s37-brett-mark",
+     "s37-alyssa-josiah",
+     "s37-carson-jack",
+     "s37-han-holden"
+    ],
+    "out": [],
+    "saved": [
+     "s37-han-holden"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Scherwiller",
+     "country": "France",
+     "lat": 48.278,
+     "lon": 7.399
+    },
+    "order": [
+     "s37-carson-jack",
+     "s37-alyssa-josiah",
+     "s37-jonathan-ana",
+     "s37-han-holden",
+     "s37-brett-mark"
+    ],
+    "out": [
+     "s37-brett-mark"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Vila Nova de Gaia",
+     "country": "Portugal",
+     "lat": 41.137,
+     "lon": -8.613
+    },
+    "order": [
+     "s37-carson-jack",
+     "s37-han-holden",
+     "s37-jonathan-ana",
+     "s37-alyssa-josiah"
+    ],
+    "out": [
+     "s37-alyssa-josiah"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Miami, Florida",
+     "country": "United States",
+     "lat": 25.778,
+     "lon": -80.22
+    },
+    "order": [
+     "s37-carson-jack",
+     "s37-han-holden",
+     "s37-jonathan-ana"
     ],
     "out": [],
     "saved": []

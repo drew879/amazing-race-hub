@@ -1,0 +1,133 @@
+{
+ "season": 20,
+ "start": {
+  "place": "Santa Ynez, California",
+  "country": "United States",
+  "lat": 34.614,
+  "lon": -120.08,
+  "venue": "Bridlewood Estate Winery",
+  "wiki": "Santa Ynez, California"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Cafayate",
+   "country": "Argentina",
+   "lat": -26.07,
+   "lon": -65.98,
+   "venue": "Patios de Cafayate",
+   "wiki": "Cafayate",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Buenos Aires",
+   "country": "Argentina",
+   "lat": -34.588,
+   "lon": -58.39,
+   "venue": "Plaza Intendente Alvear - El Gomero",
+   "wiki": "Buenos Aires",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Asunción",
+   "country": "Paraguay",
+   "lat": -25.28,
+   "lon": -57.64,
+   "venue": "Escalinata de Antequera",
+   "wiki": "Asunción",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Turin",
+   "country": "Italy",
+   "lat": 45.07,
+   "lon": 7.686,
+   "venue": "Piazza Castello",
+   "wiki": "Turin",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Schwangau",
+   "country": "Germany",
+   "lat": 47.57,
+   "lon": 10.74,
+   "venue": "Landhannes Farm, Horn",
+   "wiki": "Schwangau",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Baku",
+   "country": "Azerbaijan",
+   "lat": 40.37,
+   "lon": 49.84,
+   "venue": "Boulevard Esplanade Estakada",
+   "wiki": "Baku Boulevard",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Ngorongoro Crater",
+   "country": "Tanzania",
+   "lat": -3.17,
+   "lon": 35.58,
+   "venue": "Simba Campsite",
+   "wiki": "Ngorongoro Crater",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Lake Manyara",
+   "country": "Tanzania",
+   "lat": -3.6,
+   "lon": 35.8,
+   "venue": "Lake Manyara",
+   "wiki": "Lake Manyara",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Kochi",
+   "country": "India",
+   "lat": 9.98,
+   "lon": 76.27,
+   "venue": "Bolgatty Palace",
+   "wiki": "Bolgatty Palace",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Vypin",
+   "country": "India",
+   "lat": 9.99,
+   "lon": 76.23,
+   "venue": "Cheena Vala Fishing Nets",
+   "wiki": "Vypin",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Osaka",
+   "country": "Japan",
+   "lat": 34.687,
+   "lon": 135.526,
+   "venue": "Osaka Castle",
+   "wiki": "Osaka",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Kualoa Ranch, Oahu",
+   "country": "United States",
+   "lat": 21.52,
+   "lon": -157.84,
+   "venue": "Secret Island, Kualoa Valley",
+   "wiki": "Kualoa Ranch",
+   "note": ""
+  }
+ ]
+}

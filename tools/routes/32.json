@@ -1,0 +1,123 @@
+{
+ "season": 32,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.112,
+  "lon": -118.339,
+  "venue": "Hollywood Bowl",
+  "wiki": "Hollywood Bowl"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Buccoo",
+   "country": "Trinidad and Tobago",
+   "lat": 11.185,
+   "lon": -60.804,
+   "venue": "Buccoo Integrated Facility",
+   "wiki": "Buccoo",
+   "note": "Pit Stop had no rest period; last team was eliminated but all remaining teams were told to keep racing straight into leg 2."
+  },
+  {
+   "leg": 2,
+   "place": "Bogotá",
+   "country": "Colombia",
+   "lat": 4.653,
+   "lon": -74.067,
+   "venue": "Parque Nacional Enrique Olaya Herrera",
+   "wiki": "Bogotá",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Manaus",
+   "country": "Brazil",
+   "lat": -3.119,
+   "lon": -60.022,
+   "venue": "Rio Negro (Barco Corrêa Filho)",
+   "wiki": "Manaus",
+   "note": "Pit Stop was on a boat on the Rio Negro near Manaus; coordinates are Manaus city centre."
+  },
+  {
+   "leg": 4,
+   "place": "Asunción",
+   "country": "Paraguay",
+   "lat": -25.284,
+   "lon": -57.636,
+   "venue": "Plaza Italia",
+   "wiki": "Asunción",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Paris",
+   "country": "France",
+   "lat": 48.858,
+   "lon": 2.337,
+   "venue": "Pont des Arts",
+   "wiki": "Paris",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Berlin",
+   "country": "Germany",
+   "lat": 52.481,
+   "lon": 13.435,
+   "venue": "Neukölln",
+   "wiki": "Berlin",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Almaty",
+   "country": "Kazakhstan",
+   "lat": 43.19,
+   "lon": 76.9,
+   "venue": "First President's Park",
+   "wiki": "Almaty",
+   "note": "Park coordinates approximate; Almaty city level."
+  },
+  {
+   "leg": 8,
+   "place": "Hyderabad",
+   "country": "India",
+   "lat": 17.331,
+   "lon": 78.467,
+   "venue": "Taj Falaknuma Palace",
+   "wiki": "Hyderabad",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Siem Reap",
+   "country": "Cambodia",
+   "lat": 13.444,
+   "lon": 103.868,
+   "venue": "Angkor Thom - East Gate",
+   "wiki": "Siem Reap",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Manila",
+   "country": "Philippines",
+   "lat": 14.582,
+   "lon": 120.979,
+   "venue": "Rizal Park - Lapu-Lapu Circle",
+   "wiki": "Manila",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "New Orleans, Louisiana",
+   "country": "United States",
+   "lat": 29.951,
+   "lon": -90.081,
+   "venue": "Mercedes-Benz Superdome",
+   "wiki": "New Orleans",
+   "note": ""
+  }
+ ]
+}

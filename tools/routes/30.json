@@ -1,0 +1,133 @@
+{
+ "season": 30,
+ "start": {
+  "place": "New York City, New York",
+  "country": "United States",
+  "lat": 40.731,
+  "lon": -73.997,
+  "venue": "Washington Square Park",
+  "wiki": "Washington Square Park"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Reykjavík",
+   "country": "Iceland",
+   "lat": 64.144,
+   "lon": -21.94,
+   "venue": "Reykjavíkurtjörn – Iðnaðarmannahúsið",
+   "wiki": "Tjörnin",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Antwerp",
+   "country": "Belgium",
+   "lat": 51.221,
+   "lon": 4.4,
+   "venue": "Grote Markt",
+   "wiki": "Grote Markt (Antwerp)",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Tangier",
+   "country": "Morocco",
+   "lat": 35.784,
+   "lon": -5.812,
+   "venue": "Moulay Hafid Palace",
+   "wiki": "Tangier",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Saint-Tropez",
+   "country": "France",
+   "lat": 43.271,
+   "lon": 6.639,
+   "venue": "Place des Lices",
+   "wiki": "Place des Lices (Saint-Tropez)",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Les Baux-de-Provence",
+   "country": "France",
+   "lat": 43.744,
+   "lon": 4.795,
+   "venue": "Hotel Benvengudo",
+   "wiki": "Les Baux-de-Provence",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Prague",
+   "country": "Czech Republic",
+   "lat": 50.098,
+   "lon": 14.425,
+   "venue": "Letenské Park",
+   "wiki": "Letná Park",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Imire Rhino & Wildlife Conservancy",
+   "country": "Zimbabwe",
+   "lat": -18.55,
+   "lon": 31.6,
+   "venue": "Imire Rhino & Wildlife Conservancy – Savanna Plains Overlook",
+   "wiki": "Mashonaland East Province",
+   "note": "UNSURE of precise coordinates: conservancy is near Wedza in Mashonaland East; given from memory, approximate (province centre in Wikipedia is much further north)."
+  },
+  {
+   "leg": 8,
+   "place": "Harare",
+   "country": "Zimbabwe",
+   "lat": -17.829,
+   "lon": 31.053,
+   "venue": "First Street Pedestrian Mall",
+   "wiki": "Harare",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Sakhir",
+   "country": "Bahrain",
+   "lat": 26.044,
+   "lon": 50.468,
+   "venue": "Tree of Life",
+   "wiki": "Tree of Life (Bahrain)",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Chiang Mai",
+   "country": "Thailand",
+   "lat": 18.787,
+   "lon": 98.987,
+   "venue": "Wat Chedi Luang",
+   "wiki": "Wat Chedi Luang",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Hong Kong",
+   "country": "China",
+   "lat": 22.277,
+   "lon": 114.172,
+   "venue": "Intersection of Johnston Road & Wan Chai Road",
+   "wiki": "Wan Chai",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Alameda, California",
+   "country": "United States",
+   "lat": 37.772,
+   "lon": -122.3,
+   "venue": "USS Hornet",
+   "wiki": "USS Hornet Museum",
+   "note": ""
+  }
+ ]
+}

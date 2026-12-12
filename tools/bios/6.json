@@ -1,0 +1,203 @@
+{
+ "season": 6,
+ "teams": [
+  {
+   "id": "s6-freddy-kendra",
+   "members": [
+    {
+     "name": "Freddy",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Pilot and model"
+    },
+    {
+     "name": "Kendra",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Model"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s6-kris-jon",
+   "members": [
+    {
+     "name": "Kris",
+     "agePublished": null,
+     "hometown": "Long Beach, California",
+     "occupation": "Student and waitress"
+    },
+    {
+     "name": "Jon",
+     "agePublished": null,
+     "hometown": "Scottsdale, Arizona",
+     "occupation": "Nightclub partner"
+    }
+   ],
+   "note": "Jon's infobox says 'Restaurant partner' but profile says working partner/part owner of a nightclub; used profile. Kris's 30th birthday is mentioned only as when they met, so no age."
+  },
+  {
+   "id": "s6-adam-rebecca",
+   "members": [
+    {
+     "name": "Adam",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Personal trainer"
+    },
+    {
+     "name": "Rebecca",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Personal trainer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s6-hayden-aaron",
+   "members": [
+    {
+     "name": "Hayden",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Model and actor"
+    },
+    {
+     "name": "Aaron",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Model and actor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s6-lori-bolo",
+   "members": [
+    {
+     "name": "Lori",
+     "agePublished": null,
+     "hometown": "Molino, Florida",
+     "occupation": "Barrel horse racer"
+    },
+    {
+     "name": "Bolo",
+     "agePublished": null,
+     "hometown": "Molino, Florida",
+     "occupation": "Pro wrestler"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s6-jonathan-victoria",
+   "members": [
+    {
+     "name": "Jonathan",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Entrepreneur"
+    },
+    {
+     "name": "Victoria",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Model and pop artist"
+    }
+   ],
+   "note": "Victoria: infobox 'Pop artist painter/model'; shortened."
+  },
+  {
+   "id": "s6-gus-hera",
+   "members": [
+    {
+     "name": "Gus",
+     "agePublished": null,
+     "hometown": "Gaithersburg, Maryland",
+     "occupation": "Adventure pilot"
+    },
+    {
+     "name": "Hera",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Special education teacher"
+    }
+   ],
+   "note": "Gus's infobox occupation 'Adventure pilot'; profile calls him a former CIA agent and North Pole pilot."
+  },
+  {
+   "id": "s6-don-mary-jean",
+   "members": [
+    {
+     "name": "Don",
+     "agePublished": 69,
+     "hometown": "Portola Valley, California",
+     "occupation": "Physician"
+    },
+    {
+     "name": "Mary Jean",
+     "agePublished": 65,
+     "hometown": "Portola Valley, California",
+     "occupation": "Interior designer"
+    }
+   ],
+   "note": "Profile calls Don 'Donald'."
+  },
+  {
+   "id": "s6-lena-kristy",
+   "members": [
+    {
+     "name": "Lena",
+     "agePublished": null,
+     "hometown": "Pleasant Grove, Utah",
+     "occupation": "Student"
+    },
+    {
+     "name": "Kristy",
+     "agePublished": null,
+     "hometown": "Pleasant Grove, Utah",
+     "occupation": "Student and model"
+    }
+   ],
+   "note": "Kristy: profile says student (starting last year of college); infobox also lists Model."
+  },
+  {
+   "id": "s6-meredith-maria",
+   "members": [
+    {
+     "name": "Meredith",
+     "agePublished": null,
+     "hometown": "Queens, New York",
+     "occupation": "Licensing manager"
+    },
+    {
+     "name": "Maria",
+     "agePublished": null,
+     "hometown": "Queens, New York",
+     "occupation": "Sales assistant"
+    }
+   ],
+   "note": "Maria's infobox occupation 'Registered sales assistant'; shortened."
+  },
+  {
+   "id": "s6-avi-joe",
+   "members": [
+    {
+     "name": "Avi",
+     "agePublished": null,
+     "hometown": "Brooklyn, New York",
+     "occupation": "High school teacher"
+    },
+    {
+     "name": "Joe",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Advertising agency owner"
+    }
+   ],
+   "note": "Joe: profile says he moved to Los Angeles six years ago; infobox hometown is 'Ventura, Caifornia' (typo); used profile."
+  }
+ ]
+}

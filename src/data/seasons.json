@@ -13,8 +13,8 @@
    "name": "Rob & Brennan",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 2,
@@ -30,8 +30,8 @@
    "name": "Chris & Alex",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 3,
@@ -47,8 +47,8 @@
    "name": "Flo & Zach",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 4,
@@ -64,8 +64,8 @@
    "name": "Reichen & Chip",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 5,
@@ -98,8 +98,8 @@
    "name": "Freddy & Kendra",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 7,
@@ -115,8 +115,8 @@
    "name": "Uchenna & Joyce",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 8,
@@ -132,8 +132,8 @@
    "name": "Linz Family",
    "heads": 4
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 9,

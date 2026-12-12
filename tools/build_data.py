@@ -7,6 +7,8 @@ assert sorted(s for s,_ in ORDER)==list(range(1,38))
 rank={s:(i+1,r) for i,(s,r) in enumerate(ORDER)}
 SUB={8:'Family Edition',11:'All-Stars',18:'Unfinished Business',24:'All-Stars'}
 PILOT={17,5}
+# Seasons whose team pages and replays are live on the site. Add a batch here once it has been checked.
+RELEASED=PILOT|set(int(x) for x in os.environ.get('RELEASED','').split(',') if x)
 _rp=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','src','data','replay.json')
 REPLAYS=set(json.load(open(_rp))) if os.path.exists(_rp) else set()
 seasons=[]
@@ -18,7 +20,7 @@ for n in range(1,38):
     wid=f's{n}-{slug(w[2])}'
     seasons.append({'n':n,'rating':rank[n][1],'rank':rank[n][0],'year':year,'subtitle':SUB.get(n),
         'teamCount':len(r['teams']),'legs':num(r['legs']),'countries':num(r['countries']),
-        'winner':{'id':wid,'name':w[2],'heads':man[wid]['faces']},'hasTeams':n in PILOT,'hasReplay':str(n) in REPLAYS})
+        'winner':{'id':wid,'name':w[2],'heads':man[wid]['faces']},'hasTeams':n in RELEASED,'hasReplay':str(n) in REPLAYS and n in RELEASED})
     assert num(r['nteams'])==len(r['teams']), n
 
 def age(b, on):
@@ -53,22 +55,31 @@ P={
 # leg in which each team left the race (from the wiki leaderboards); None = reached the final leg
 # The leg each team left the race in, from the leaderboard (tools/legs.py writes legs_all.json)
 _legs=json.load(open('legs_all.json'))
-OUT_LEG={}
+OUT_LEG={}; WITHDREW=set()
 for _n,_info in _legs.items():
     for _label,_row in _info['teams'].items():
         _last=max(i for i,c in enumerate(_row) if c)
         if _row[_last][1] in ('elim','withdrew'): OUT_LEG[f's{_n}-{slug(_label)}']=_last+1
+        if _row[_last][1]=='withdrew': WITHDREW.add(f's{_n}-{slug(_label)}')
+_bp=os.path.join(os.path.dirname(os.path.abspath(__file__)),'bios_final.json')
+BIOS=json.load(open(_bp)) if os.path.exists(_bp) else {}
 teams={}
-for n in sorted(PILOT):
+for n in sorted(RELEASED):
     lst=[]
+    reviewed={t['id']:t for t in BIOS.get(str(n),[])}
     for fname,page,label,status,place,rel in raw[str(n)]['teams']:
-        tid=f's{n}-{slug(label)}'; rel_,mem=P[tid]; m=man[tid]
+        tid=f's{n}-{slug(label)}'; m=man[tid]
+        assert m.get('portrait'), ('no portrait', tid)
         pl=int(re.match(r'(\d+)',place).group(1))
-        lst.append({'id':tid,'name':label,'place':pl,'relation':rel_,
-          'members':[{'name':a,'age':b,'hometown':c,'occupation':d} for a,b,c,d in mem],
-          'focal':m['focal'],'outLeg':OUT_LEG.get(tid)})
-        print(tid, pl, [(x[0],x[1]) for x in mem])
-    assert [t['place'] for t in lst]==list(range(1,len(lst)+1))
+        if n in PILOT:
+            rel_,mem=P[tid]; members=[{'name':a,'age':b,'hometown':c,'occupation':d} for a,b,c,d in mem]; before=[]
+        else:
+            r=reviewed[tid]; rel_=r['relation']; members=r['members']; before=r['before']
+        t={'id':tid,'name':label,'place':pl,'relation':rel_,'members':members,'focal':m['focal'],'outLeg':OUT_LEG.get(tid)}
+        if tid in WITHDREW: t['withdrew']=True
+        if before: t['before']=before
+        lst.append(t)
+    assert [t['place'] for t in lst]==list(range(1,len(lst)+1)), (n,[t['place'] for t in lst])
     teams[str(n)]=lst
 dst=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'data'); os.makedirs(dst,exist_ok=True)
 json.dump(seasons, open(f'{dst}/seasons.json','w'), indent=1, ensure_ascii=False)

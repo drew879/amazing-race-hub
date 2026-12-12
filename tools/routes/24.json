@@ -1,0 +1,133 @@
+{
+ "season": 24,
+ "start": {
+  "place": "Santa Clarita, California",
+  "country": "United States",
+  "lat": 34.41,
+  "lon": -118.57,
+  "venue": "College of the Canyons - Cougar Stadium",
+  "wiki": "College of the Canyons"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Guangzhou",
+   "country": "China",
+   "lat": 23.12,
+   "lon": 113.26,
+   "venue": "Guangzhou Opera House",
+   "wiki": "Guangzhou Opera House",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Guangzhou",
+   "country": "China",
+   "lat": 23.108,
+   "lon": 113.24,
+   "venue": "Shamian Island Promenade",
+   "wiki": "Shamian",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Kota Kinabalu",
+   "country": "Malaysia",
+   "lat": 5.95,
+   "lon": 116.05,
+   "venue": "Tanjung Aru Water Village",
+   "wiki": "Tanjung Aru",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Batu Caves, Gombak",
+   "country": "Malaysia",
+   "lat": 3.237,
+   "lon": 101.684,
+   "venue": "Lord Murugan Statue, Batu Caves",
+   "wiki": "Batu Caves",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Colombo",
+   "country": "Sri Lanka",
+   "lat": 6.93,
+   "lon": 79.85,
+   "venue": "Colombo Rowing Club",
+   "wiki": "Colombo",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Mount Lavinia",
+   "country": "Sri Lanka",
+   "lat": 6.83,
+   "lon": 79.863,
+   "venue": "Mount Lavinia Hotel Beach",
+   "wiki": "Mount Lavinia",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Rome",
+   "country": "Italy",
+   "lat": 41.91,
+   "lon": 12.476,
+   "venue": "Piazza del Popolo",
+   "wiki": "Piazza del Popolo",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Orvieto",
+   "country": "Italy",
+   "lat": 42.717,
+   "lon": 12.11,
+   "venue": "Piazza del Duomo",
+   "wiki": "Orvieto Cathedral",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Mount Titlis, Engelberg",
+   "country": "Switzerland",
+   "lat": 46.77,
+   "lon": 8.43,
+   "venue": "Mount Titlis",
+   "wiki": "Mount Titlis",
+   "note": "Pit Stop 9 on Mount Titlis per the Wikipedia row; leg 10 starts at Engelberg cable car station."
+  },
+  {
+   "leg": 10,
+   "place": "Seville",
+   "country": "Spain",
+   "lat": 37.377,
+   "lon": -5.987,
+   "venue": "Plaza de Espana",
+   "wiki": "Plaza de España, Seville",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Peckforton Castle",
+   "country": "England",
+   "lat": 53.12,
+   "lon": -2.68,
+   "venue": "Peckforton Castle",
+   "wiki": "Peckforton Castle",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Las Vegas, Nevada",
+   "country": "United States",
+   "lat": 36.272,
+   "lon": -115.01,
+   "venue": "Las Vegas Motor Speedway",
+   "wiki": "Las Vegas Motor Speedway",
+   "note": ""
+  }
+ ]
+}

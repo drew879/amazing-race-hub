@@ -1,0 +1,203 @@
+{
+ "season": 22,
+ "teams": [
+  {
+   "id": "s22-bates-anthony",
+   "members": [
+    {
+     "name": "Bates",
+     "agePublished": 36,
+     "hometown": "Raleigh, North Carolina",
+     "occupation": "Former professional hockey player"
+    },
+    {
+     "name": "Anthony",
+     "agePublished": 33,
+     "hometown": "Raleigh, North Carolina",
+     "occupation": "Professional hockey player"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-max-katie",
+   "members": [
+    {
+     "name": "Max",
+     "agePublished": 30,
+     "hometown": "Buffalo, New York",
+     "occupation": "Cigar sales"
+    },
+    {
+     "name": "Katie",
+     "agePublished": 24,
+     "hometown": "Buffalo, New York",
+     "occupation": "Pharmacist"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-mona-beth",
+   "members": [
+    {
+     "name": "Mona",
+     "agePublished": 33,
+     "hometown": "Castle Pines, Colorado",
+     "occupation": "Captioner"
+    },
+    {
+     "name": "Beth",
+     "agePublished": 36,
+     "hometown": "Arvada, Colorado",
+     "occupation": "Internet department employee"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-caroline-jennifer",
+   "members": [
+    {
+     "name": "Caroline",
+     "agePublished": 29,
+     "hometown": "Austin, Texas",
+     "occupation": "Singer and songwriter"
+    },
+    {
+     "name": "Jennifer",
+     "agePublished": 30,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Songwriter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-joey-meghan",
+   "members": [
+    {
+     "name": "Joey",
+     "agePublished": 21,
+     "hometown": "Los Angeles, California",
+     "occupation": "YouTube host"
+    },
+    {
+     "name": "Meghan",
+     "agePublished": 25,
+     "hometown": "Los Angeles, California",
+     "occupation": "YouTube content creator"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-chuck-wynona",
+   "members": [
+    {
+     "name": "Chuck",
+     "agePublished": 46,
+     "hometown": "Daphne, Alabama",
+     "occupation": "Retail manager and taxidermist"
+    },
+    {
+     "name": "Wynona",
+     "agePublished": 49,
+     "hometown": "Daphne, Alabama",
+     "occupation": "Cosmetologist and hairstylist"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-pam-winnie",
+   "members": [
+    {
+     "name": "Pam",
+     "agePublished": 29,
+     "hometown": "Los Angeles, California",
+     "occupation": "Art director and fitness instructor"
+    },
+    {
+     "name": "Winnie",
+     "agePublished": 29,
+     "hometown": "Los Angeles, California",
+     "occupation": "Senior project manager"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-dave-connor",
+   "members": [
+    {
+     "name": "Dave",
+     "agePublished": 58,
+     "hometown": "Salt Lake City, Utah",
+     "occupation": "Investment properties"
+    },
+    {
+     "name": "Connor",
+     "agePublished": 21,
+     "hometown": "Salt Lake City, Utah",
+     "occupation": "Professional cyclist"
+    }
+   ],
+   "note": "Dave's profile occupation is 'Investment Properties' (purchases and operates them); infobox says real estate developer. Kept profile wording."
+  },
+  {
+   "id": "s22-jessica-john",
+   "members": [
+    {
+     "name": "Jessica",
+     "agePublished": 26,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Account manager"
+    },
+    {
+     "name": "John",
+     "agePublished": 27,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Entrepreneur and computer programmer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-idries-jamil",
+   "members": [
+    {
+     "name": "Idries",
+     "agePublished": 36,
+     "hometown": "Chicago, Illinois",
+     "occupation": "OB/GYN physician"
+    },
+    {
+     "name": "Jamil",
+     "agePublished": 36,
+     "hometown": "Chicago, Illinois",
+     "occupation": "OB/GYN physician"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s22-matt-daniel",
+   "members": [
+    {
+     "name": "Matt",
+     "agePublished": 25,
+     "hometown": "Gaffney, South Carolina",
+     "occupation": "Firefighter"
+    },
+    {
+     "name": "Daniel",
+     "agePublished": 24,
+     "hometown": "Gaffney, South Carolina",
+     "occupation": "Firefighter"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

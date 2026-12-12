@@ -1,0 +1,134 @@
+{
+ "season": 16,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.058,
+  "lon": -118.26,
+  "venue": "Vista Hermosa Natural Park",
+  "wiki": "Vista Hermosa Natural Park",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Valparaíso",
+   "country": "Chile",
+   "lat": -33.041,
+   "lon": -71.62,
+   "venue": "Palacio Baburizza",
+   "wiki": "Palacio Baburizza",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Puerto Varas",
+   "country": "Chile",
+   "lat": -41.32,
+   "lon": -72.985,
+   "venue": "Iglesia del Sagrado Corazón de Jesús – Gruta de la Virgen",
+   "wiki": "Puerto Varas",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Fortín Chacabuco, Neuquén",
+   "country": "Argentina",
+   "lat": -41.0,
+   "lon": -71.15,
+   "venue": "Estancia Fortin Chacabuco",
+   "wiki": "Neuquén Province",
+   "note": "Estancia is in Neuquén Province east of Bariloche (after Ñirihuau); exact location unknown, coordinates approximate and unverified."
+  },
+  {
+   "leg": 4,
+   "place": "Hamburg",
+   "country": "Germany",
+   "lat": 53.551,
+   "lon": 9.96,
+   "venue": "Reeperbahn – Indra Musikclub",
+   "wiki": "The Beatles in Hamburg",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Wargemoulin-Hurlus",
+   "country": "France",
+   "lat": 49.13,
+   "lon": 4.8,
+   "venue": "Mairie",
+   "wiki": "Wargemoulin-Hurlus",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Épernay",
+   "country": "France",
+   "lat": 49.04,
+   "lon": 3.96,
+   "venue": "l'ORCCA – La Maison Gallice",
+   "wiki": "Épernay",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Anse Volbert",
+   "country": "Seychelles",
+   "lat": -4.315,
+   "lon": 55.69,
+   "venue": "Paradise Sun Hotel",
+   "wiki": "Praslin Island",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "George Town, Penang",
+   "country": "Malaysia",
+   "lat": 5.417,
+   "lon": 100.337,
+   "venue": "Pinang Peranakan Mansion",
+   "wiki": "Pinang Peranakan Mansion",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Singapore",
+   "country": "Singapore",
+   "lat": 1.28,
+   "lon": 103.87,
+   "venue": "Marina Barrage",
+   "wiki": "Marina Barrage",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Shanghai",
+   "country": "China",
+   "lat": 31.22,
+   "lon": 121.54,
+   "venue": "Shanghai Science and Technology Museum",
+   "wiki": "Shanghai Science and Technology Museum",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Shanghai",
+   "country": "China",
+   "lat": 31.24,
+   "lon": 121.5,
+   "venue": "Riverside Promenade",
+   "wiki": "Shanghai",
+   "note": "Pudong riverside promenade; coordinates approximate."
+  },
+  {
+   "leg": 12,
+   "place": "San Francisco, California",
+   "country": "United States",
+   "lat": 37.714,
+   "lon": -122.386,
+   "venue": "Candlestick Park",
+   "wiki": "Candlestick Park",
+   "note": ""
+  }
+ ]
+}

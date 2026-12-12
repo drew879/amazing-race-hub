@@ -1,0 +1,203 @@
+{
+ "season": 18,
+ "teams": [
+  {
+   "id": "s18-kisha-jen",
+   "members": [
+    {
+     "name": "Kisha",
+     "agePublished": 30,
+     "hometown": "The Bronx, New York",
+     "occupation": "Basketball coach"
+    },
+    {
+     "name": "Jen",
+     "agePublished": 26,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Assistant volleyball coach"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-flight-time-big-easy",
+   "members": [
+    {
+     "name": "Flight Time",
+     "agePublished": 34,
+     "hometown": "Brinkley, Arkansas",
+     "occupation": "Professional basketball player"
+    },
+    {
+     "name": "Big Easy",
+     "agePublished": 30,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Professional basketball player"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-gary-mallory",
+   "members": [
+    {
+     "name": "Gary",
+     "agePublished": 53,
+     "hometown": "Morganfield, Kentucky",
+     "occupation": "Construction company owner"
+    },
+    {
+     "name": "Mallory",
+     "agePublished": 25,
+     "hometown": "Morganfield, Kentucky",
+     "occupation": "Entertainer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-zev-justin",
+   "members": [
+    {
+     "name": "Zev",
+     "agePublished": 28,
+     "hometown": "Sherman Oaks, California",
+     "occupation": "Actor"
+    },
+    {
+     "name": "Justin",
+     "agePublished": 31,
+     "hometown": "Los Angeles, California",
+     "occupation": "Film producer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-kent-vyxsin",
+   "members": [
+    {
+     "name": "Kent",
+     "agePublished": 35,
+     "hometown": "Los Angeles, California",
+     "occupation": "Print and runway model"
+    },
+    {
+     "name": "Vyxsin",
+     "agePublished": 32,
+     "hometown": "Los Angeles, California",
+     "occupation": "Print and runway model"
+    }
+   ],
+   "note": "Kent was called Kynt in season 12; used current residence (Los Angeles) rather than Louisville hometown."
+  },
+  {
+   "id": "s18-jet-cord",
+   "members": [
+    {
+     "name": "Jet",
+     "agePublished": 31,
+     "hometown": "Ada, Oklahoma",
+     "occupation": "Cowboy"
+    },
+    {
+     "name": "Cord",
+     "agePublished": 30,
+     "hometown": "Tupelo, Oklahoma",
+     "occupation": "Cowboy"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-ron-christina",
+   "members": [
+    {
+     "name": "Ron",
+     "agePublished": 61,
+     "hometown": "Tacoma, Washington",
+     "occupation": "Vice president"
+    },
+    {
+     "name": "Christina",
+     "agePublished": 29,
+     "hometown": "Washington, District of Columbia",
+     "occupation": "Consultant"
+    }
+   ],
+   "note": "Ron's profile hometown is Tacoma, Washington but the infobox says Seattle, Washington; used profile."
+  },
+  {
+   "id": "s18-margie-luke",
+   "members": [
+    {
+     "name": "Margie",
+     "agePublished": 53,
+     "hometown": "Colorado Springs, Colorado",
+     "occupation": "Clinical research associate"
+    },
+    {
+     "name": "Luke",
+     "agePublished": 25,
+     "hometown": "Colorado Springs, Colorado",
+     "occupation": "Motivational speaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-jaime-cara",
+   "members": [
+    {
+     "name": "Jaime",
+     "agePublished": 32,
+     "hometown": "Fort Lauderdale, Florida",
+     "occupation": "Playboy Playmate"
+    },
+    {
+     "name": "Cara",
+     "agePublished": 28,
+     "hometown": "Boca Raton, Florida",
+     "occupation": "Government relations consultant"
+    }
+   ],
+   "note": "Jaime's profile says she moved to LA but the stated hometown is Fort Lauderdale; used that."
+  },
+  {
+   "id": "s18-mel-mike",
+   "members": [
+    {
+     "name": "Mel",
+     "agePublished": 70,
+     "hometown": "Lynchburg, Virginia",
+     "occupation": "Writer and activist"
+    },
+    {
+     "name": "Mike",
+     "agePublished": 40,
+     "hometown": "Los Angeles, California",
+     "occupation": "Writer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s18-amanda-kris",
+   "members": [
+    {
+     "name": "Amanda",
+     "agePublished": 25,
+     "hometown": "Pismo Beach, California",
+     "occupation": "College admissions"
+    },
+    {
+     "name": "Kris",
+     "agePublished": 26,
+     "hometown": "Pismo Beach, California",
+     "occupation": "Insurance agent"
+    }
+   ],
+   "note": "Infobox misspells Pismo Beach as Prismo Beach; profile used."
+  }
+ ]
+}

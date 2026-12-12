@@ -1,0 +1,203 @@
+{
+ "season": 21,
+ "teams": [
+  {
+   "id": "s21-josh-brent",
+   "members": [
+    {
+     "name": "Josh",
+     "agePublished": 43,
+     "hometown": "Sharon Springs, New York",
+     "occupation": "Goat farmer"
+    },
+    {
+     "name": "Brent",
+     "agePublished": 38,
+     "hometown": "Sharon Springs, New York",
+     "occupation": "CEO"
+    }
+   ],
+   "note": "Josh's profile hometown says he goes back and forth weekly between New York City and Sharon Springs; used Sharon Springs (infobox). Josh lists goat farmer, advertising executive and author; kept the first."
+  },
+  {
+   "id": "s21-jaymes-james",
+   "members": [
+    {
+     "name": "Jaymes",
+     "agePublished": 30,
+     "hometown": "Las Vegas, Nevada",
+     "occupation": "Chippendales MC"
+    },
+    {
+     "name": "James",
+     "agePublished": 27,
+     "hometown": "Las Vegas, Nevada",
+     "occupation": "Chippendales dancer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-trey-lexi",
+   "members": [
+    {
+     "name": "Trey",
+     "agePublished": 23,
+     "hometown": "Austin, Texas",
+     "occupation": "Land consultant"
+    },
+    {
+     "name": "Lexi",
+     "agePublished": 22,
+     "hometown": "Dripping Springs, Texas",
+     "occupation": "Clothing designer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-natalie-nadiya",
+   "members": [
+    {
+     "name": "Natalie",
+     "agePublished": 26,
+     "hometown": "Edgewater, New Jersey",
+     "occupation": "Physical therapy student"
+    },
+    {
+     "name": "Nadiya",
+     "agePublished": 26,
+     "hometown": "Edgewater, New Jersey",
+     "occupation": "Project coordinator"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-abbie-ryan",
+   "members": [
+    {
+     "name": "Abbie",
+     "agePublished": 31,
+     "hometown": "Encinitas, California",
+     "occupation": "Dance instructor"
+    },
+    {
+     "name": "Ryan",
+     "agePublished": 35,
+     "hometown": "San Diego, California",
+     "occupation": "Financial services company owner"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-james-abba",
+   "members": [
+    {
+     "name": "James",
+     "agePublished": 53,
+     "hometown": "Scituate, Massachusetts",
+     "occupation": "Professional musician"
+    },
+    {
+     "name": "Abba",
+     "agePublished": 45,
+     "hometown": "Denver, Colorado",
+     "occupation": "Entertainment lawyer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-rob-kelley",
+   "members": [
+    {
+     "name": "Rob",
+     "agePublished": 46,
+     "hometown": "Boston, Georgia",
+     "occupation": "Monster truck driver"
+    },
+    {
+     "name": "Kelley",
+     "agePublished": 50,
+     "hometown": "Boston, Georgia",
+     "occupation": "Monster truck driver"
+    }
+   ],
+   "note": "Profile occupation is 'Married Monster Truckers' (shared); rendered as Monster truck driver."
+  },
+  {
+   "id": "s21-gary-will",
+   "members": [
+    {
+     "name": "Gary",
+     "agePublished": 52,
+     "hometown": "Livonia, Michigan",
+     "occupation": "Substitute teacher"
+    },
+    {
+     "name": "Will",
+     "agePublished": 53,
+     "hometown": "Dearborn Heights, Michigan",
+     "occupation": "Substitute teacher"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-caitlin-brittany",
+   "members": [
+    {
+     "name": "Caitlin",
+     "agePublished": 24,
+     "hometown": "Atlanta, Georgia",
+     "occupation": "Special education teacher"
+    },
+    {
+     "name": "Brittany",
+     "agePublished": 25,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Medical device sales"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s21-amy-daniel",
+   "members": [
+    {
+     "name": "Amy",
+     "agePublished": 32,
+     "hometown": "Summit County, Colorado",
+     "occupation": "Motivational speaker"
+    },
+    {
+     "name": "Daniel",
+     "agePublished": 36,
+     "hometown": "Summit County, Colorado",
+     "occupation": "Executive director"
+    }
+   ],
+   "note": "Hometown is a county (Summit County), as published."
+  },
+  {
+   "id": "s21-rob-sheila",
+   "members": [
+    {
+     "name": "Rob",
+     "agePublished": 52,
+     "hometown": "Ketchikan, Alaska",
+     "occupation": "Lumberjack"
+    },
+    {
+     "name": "Sheila",
+     "agePublished": 44,
+     "hometown": "Pigeon Forge, Tennessee",
+     "occupation": "Retail manager"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

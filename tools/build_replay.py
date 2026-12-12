@@ -39,25 +39,50 @@ ROUTES={
      ]},
 }
 
+def route_of(n):
+    """The hand-checked pilot routes above, otherwise tools/routes/<n>.json."""
+    if n in ROUTES: return ROUTES[n]
+    d = json.load(open(os.path.join(HERE, 'routes', f'{n}.json')))
+    keep = lambda x: {'place': x['place'], 'country': x['country'], 'lat': x['lat'], 'lon': x['lon']}
+    return {'start': keep(d['start']), 'stops': [keep(x) for x in d['stops']]}
+
+def have_route(n):
+    return n in ROUTES or os.path.exists(os.path.join(HERE, 'routes', f'{n}.json'))
+
 def build(n):
     nlegs, split, teams = leaderboard(n)
-    route = ROUTES[n]
+    route = route_of(n)
     assert len(route['stops']) == nlegs, (n, nlegs, len(route['stops']))
     final = {name: i for i, (name, _) in enumerate(teams)}   # rows are in finishing order, which settles ties
-    legs = []
+    tid = lambda name: f's{n}-{slug(by_page[n].get(name, name))}'
+    legs = []; carry = None
     for i in range(nlegs):
         racing = sorted((cell[0], final[name], name, cell[1]) for name, row in teams if (cell := row[i]) and cell[0])
         places = [p for p, *_ in racing]
-        assert places == list(range(1, len(places) + 1)), (n, i + 1, places)
-        tid = lambda name: f's{n}-{slug(name)}'
-        legs.append({'n': i + 1, 'to': route['stops'][i], 'order': [tid(x[2]) for x in racing],
-                     'out': [tid(x[2]) for x in racing if x[3] == 'elim'], 'saved': [tid(x[2]) for x in racing if x[3] == 'saved']})
+        # ties share a place on the wiki; the board still needs one row each
+        assert places == sorted(places) and places[0] == 1 and len(places) >= 1, (n, i + 1, places)
+        names = [x[2] for x in racing]
+        leg = {'n': i + 1, 'to': route['stops'][i], 'order': [tid(x) for x in names],
+               'out': [tid(x[2]) for x in racing if x[3] == 'elim'], 'saved': [tid(x[2]) for x in racing if x[3] == 'saved']}
+        if carry is not None:
+            # teams that left without being eliminated, and eliminated teams brought back (season 33)
+            left = [x for x in carry if x not in names]; back = [x for x in names if x not in carry]
+            if left: leg['left'] = [tid(x) for x in left]
+            if back: leg['back'] = [tid(x) for x in back]
+        carry = [x[2] for x in racing if x[3] != 'elim']
+        legs.append(leg)
     return {'start': route['start'], 'legs': legs}
+
+_raw = json.load(open(os.path.join(HERE, 'seasons_raw.json')))
+by_page = {int(k): {t[1]: t[2] for t in v['teams']} for k, v in _raw.items()}
 
 if __name__ == '__main__':
     out = {}
-    for n in sorted(ROUTES):
+    for n in range(1, 38):
+        if not have_route(n): continue
         out[str(n)] = build(n)
-        for leg in out[str(n)]['legs']:
-            print(n, leg['n'], leg['to']['place'], len(leg['order']), 'first', leg['order'][0], 'out', leg['out'], 'saved', leg['saved'])
+        legs = out[str(n)]['legs']
+        print(n, len(legs), 'legs;', ' > '.join(l['to']['place'] for l in legs))
+        for l in legs:
+            if l.get('left') or l.get('back'): print('   leg', l['n'], 'left', l.get('left'), 'back', l.get('back'))
     json.dump(out, open(os.path.join(HERE, '..', 'src', 'data', 'replay.json'), 'w'), indent=1, ensure_ascii=False)

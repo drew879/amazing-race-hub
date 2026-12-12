@@ -11,6 +11,7 @@ det=dlib.get_frontal_face_detector()
 FACE_FRAC=0.125   # face box height as share of crop height
 FACE_Y=0.33       # where the faces sit vertically in the crop
 ASPECT=4/5
+MIN_W=440        # small source photos: never cut a crop narrower than this when the photo allows it
 
 def slug(name):
     return re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
@@ -54,11 +55,13 @@ def process(fname, team_id, n=2, heads_only=False, winner=True):
     ch=F/FACE_FRAC; cw=ch*ASPECT
     need_w=(right-left)+1.6*F          # keep every face inside with air on both sides
     if cw<need_w: cw=need_w; ch=cw/ASPECT
+    if cw<MIN_W: cw=MIN_W; ch=cw/ASPECT
+    if n==4: cw=W; ch=cw/ASPECT        # family photos: the full width, so nobody at the edge is cut
     if cw>W: cw=W; ch=cw/ASPECT
     if ch>H: ch=H; cw=ch*ASPECT
     x0=clamp(cx-cw/2,0,W-cw)
     y0=cy-ch*FACE_Y
-    y0=min(y0, top-0.75*F)             # room for hair
+    y0=min(y0, top-(0.9 if n==4 else 0.75)*F)   # room for hair
     y0=clamp(y0,0,H-ch)
     box=tuple(int(round(v)) for v in (x0,y0,x0+cw,y0+ch))
     if heads_only:

@@ -1,0 +1,133 @@
+{
+ "season": 31,
+ "start": {
+  "place": "Hermosa Beach, California",
+  "country": "United States",
+  "lat": 33.862,
+  "lon": -118.4,
+  "venue": "Hermosa Beach Pier",
+  "wiki": "Hermosa Beach, California"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Tokyo",
+   "country": "Japan",
+   "lat": 35.667,
+   "lon": 139.75,
+   "venue": "Atago Jinja",
+   "wiki": "Atago Shrine (Tokyo)",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Luang Prabang",
+   "country": "Laos",
+   "lat": 19.869,
+   "lon": 102.106,
+   "venue": "Prince Phetsarath's Palace, Ban Xiengkeo",
+   "wiki": "Xiengkeo Palace",
+   "note": "Teams traveled by boat from Wat Xieng Thong, Luang Prabang, to Ban Xiengkeo; coordinates from Wikipedia's Xiengkeo Palace article."
+  },
+  {
+   "leg": 3,
+   "place": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "lat": 10.768,
+   "lon": 106.674,
+   "venue": "Hồ Thị Kỷ Flower Market",
+   "wiki": "Ho Chi Minh City",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "lat": 10.8,
+   "lon": 106.73,
+   "venue": "Tầm Vu Park",
+   "wiki": "Ho Chi Minh City",
+   "note": "UNSURE of exact location: park is beside the Thanh Đa Canal (Thanh Đa, Bình Thạnh), coordinates approximate."
+  },
+  {
+   "leg": 5,
+   "place": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.08,
+   "lon": 55.14,
+   "venue": "Dubai Marina",
+   "wiki": "Dubai Marina",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Kampala",
+   "country": "Uganda",
+   "lat": 0.25,
+   "lon": 32.62,
+   "venue": "Jahazi Pier",
+   "wiki": "Kampala",
+   "note": "UNSURE of exact pier location on Lake Victoria shore (south-east Kampala); coordinates approximate."
+  },
+  {
+   "leg": 7,
+   "place": "Meiringen",
+   "country": "Switzerland",
+   "lat": 46.727,
+   "lon": 8.188,
+   "venue": "Michaelskirche",
+   "wiki": "Meiringen",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Brienz",
+   "country": "Switzerland",
+   "lat": 46.726,
+   "lon": 8.017,
+   "venue": "Grand Hotel Giessbach",
+   "wiki": "Brienz",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Split",
+   "country": "Croatia",
+   "lat": 43.503,
+   "lon": 16.444,
+   "venue": "Matejuška Pier",
+   "wiki": "Split, Croatia",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Giethoorn",
+   "country": "Netherlands",
+   "lat": 52.735,
+   "lon": 6.075,
+   "venue": "Bovenwijde Lake Island",
+   "wiki": "Giethoorn",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "London",
+   "country": "England",
+   "lat": 51.541,
+   "lon": -0.147,
+   "venue": "Camden Market",
+   "wiki": "Camden Market",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Detroit, Michigan",
+   "country": "United States",
+   "lat": 42.299,
+   "lon": -83.089,
+   "venue": "Fort Wayne",
+   "wiki": "Fort Wayne (Detroit)",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "season": 4,
+ "teams": [
+  {
+   "id": "s4-reichen-chip",
+   "members": [
+    {
+     "name": "Reichen",
+     "agePublished": 28,
+     "hometown": "Los Angeles, California",
+     "occupation": "Pilot"
+    },
+    {
+     "name": "Chip",
+     "agePublished": 36,
+     "hometown": "Los Angeles, California",
+     "occupation": "Consultant"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-kelly-jon",
+   "members": [
+    {
+     "name": "Kelly",
+     "agePublished": 30,
+     "hometown": "Miami, Florida",
+     "occupation": "Model"
+    },
+    {
+     "name": "Jon",
+     "agePublished": 28,
+     "hometown": "Miami, Florida",
+     "occupation": "Real estate agent"
+    }
+   ],
+   "note": "Jon is originally from New Jersey; lives in Miami."
+  },
+  {
+   "id": "s4-david-jeff",
+   "members": [
+    {
+     "name": "David",
+     "agePublished": 32,
+     "hometown": "Los Angeles, California",
+     "occupation": "Marketing agency owner"
+    },
+    {
+     "name": "Jeff",
+     "agePublished": 37,
+     "hometown": "Manhattan Beach, California",
+     "occupation": "Real estate broker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-jon-al",
+   "members": [
+    {
+     "name": "Jon",
+     "agePublished": 40,
+     "hometown": "Long Island, New York",
+     "occupation": "Human cannonball"
+    },
+    {
+     "name": "Al",
+     "agePublished": 34,
+     "hometown": "Long Island, New York",
+     "occupation": "Substitute teacher"
+    }
+   ],
+   "note": "Hometown is only given as 'Long Island, New York' (no city)."
+  },
+  {
+   "id": "s4-millie-chuck",
+   "members": [
+    {
+     "name": "Millie",
+     "agePublished": 29,
+     "hometown": "Chattanooga, Tennessee",
+     "occupation": "Environmental teacher"
+    },
+    {
+     "name": "Chuck",
+     "agePublished": 28,
+     "hometown": "Chattanooga, Tennessee",
+     "occupation": "Self-employed"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-tian-jaree",
+   "members": [
+    {
+     "name": "Tian",
+     "agePublished": 30,
+     "hometown": "Miami, Florida",
+     "occupation": "Actress and singer"
+    },
+    {
+     "name": "Jaree",
+     "agePublished": 33,
+     "hometown": "Miami, Florida",
+     "occupation": "Model and actress"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-monica-sheree",
+   "members": [
+    {
+     "name": "Monica",
+     "agePublished": 29,
+     "hometown": "Duluth, Georgia",
+     "occupation": "Homemaker"
+    },
+    {
+     "name": "Sheree",
+     "agePublished": 31,
+     "hometown": "Duluth, Georgia",
+     "occupation": "Homemaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-steve-dave",
+   "members": [
+    {
+     "name": "Steve",
+     "agePublished": 46,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Air traffic controller"
+    },
+    {
+     "name": "Dave",
+     "agePublished": 43,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Air traffic controller"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-steve-josh",
+   "members": [
+    {
+     "name": "Steve",
+     "agePublished": 47,
+     "hometown": "Santa Barbara, California",
+     "occupation": "Juvenile detention supervisor"
+    },
+    {
+     "name": "Josh",
+     "agePublished": 21,
+     "hometown": "Los Angeles, California",
+     "occupation": "Computer technician"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-russell-cindy",
+   "members": [
+    {
+     "name": "Russell",
+     "agePublished": 32,
+     "hometown": "Hermosa Beach, California",
+     "occupation": "Model and actor"
+    },
+    {
+     "name": "Cindy",
+     "agePublished": 39,
+     "hometown": "Los Angeles, California",
+     "occupation": "Inventor"
+    }
+   ],
+   "note": "Russell's infobox occupation is model/actor/entrepreneur; shortened."
+  },
+  {
+   "id": "s4-amanda-chris",
+   "members": [
+    {
+     "name": "Amanda",
+     "agePublished": 25,
+     "hometown": "Sioux Falls, South Dakota",
+     "occupation": "Medical technician"
+    },
+    {
+     "name": "Chris",
+     "agePublished": 28,
+     "hometown": "Sioux Falls, South Dakota",
+     "occupation": "Freelance graphic designer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s4-debra-steve",
+   "members": [
+    {
+     "name": "Debra",
+     "agePublished": 49,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Artist's colony director"
+    },
+    {
+     "name": "Steve",
+     "agePublished": 40,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Radio news director"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "season": 11,
+ "teams": [
+  {
+   "id": "s11-eric-danielle",
+   "members": [
+    {
+     "name": "Eric",
+     "agePublished": null,
+     "hometown": "Deerfield Beach, Florida",
+     "occupation": "Waiter"
+    },
+    {
+     "name": "Danielle",
+     "agePublished": null,
+     "hometown": "Staten Island, New York",
+     "occupation": "Bartender"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11-dustin-kandice",
+   "members": [
+    {
+     "name": "Dustin",
+     "agePublished": null,
+     "hometown": "Seattle, Washington",
+     "occupation": "Marketing director"
+    },
+    {
+     "name": "Kandice",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Rockette"
+    }
+   ],
+   "note": "Profile text truncated in input; Dustin's occupation taken from infobox (Marketing director), may be outdated."
+  },
+  {
+   "id": "s11-charla-mirna",
+   "members": [
+    {
+     "name": "Charla",
+     "agePublished": null,
+     "hometown": "Phoenix, Maryland",
+     "occupation": "Store manager"
+    },
+    {
+     "name": "Mirna",
+     "agePublished": null,
+     "hometown": "Towson, Maryland",
+     "occupation": "Attorney"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11-oswald-danny",
+   "members": [
+    {
+     "name": "Oswald",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Ad agency consultant"
+    },
+    {
+     "name": "Danny",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Program manager"
+    }
+   ],
+   "note": "Infobox hometown for Danny is 'Miami, Florida (Danny, formerly Oswald)'; used Miami for Danny."
+  },
+  {
+   "id": "s11-uchenna-joyce",
+   "members": [
+    {
+     "name": "Uchenna",
+     "agePublished": null,
+     "hometown": "Houston, Texas",
+     "occupation": "Energy broker"
+    },
+    {
+     "name": "Joyce",
+     "agePublished": null,
+     "hometown": "Houston, Texas",
+     "occupation": "Sales manager"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11-joe-bill",
+   "members": [
+    {
+     "name": "Joe",
+     "agePublished": null,
+     "hometown": "Laguna Niguel, California",
+     "occupation": null
+    },
+    {
+     "name": "Bill",
+     "agePublished": null,
+     "hometown": "Laguna Niguel, California",
+     "occupation": null
+    }
+   ],
+   "note": "No occupations given in infobox or profile."
+  },
+  {
+   "id": "s11-teri-ian",
+   "members": [
+    {
+     "name": "Teri",
+     "agePublished": null,
+     "hometown": "Palm City, Florida",
+     "occupation": "Homemaker"
+    },
+    {
+     "name": "Ian",
+     "agePublished": null,
+     "hometown": "Palm City, Florida",
+     "occupation": "Retired private investigator"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11-rob-amber",
+   "members": [
+    {
+     "name": "Rob",
+     "agePublished": null,
+     "hometown": "Pensacola, Florida",
+     "occupation": "TV personality"
+    },
+    {
+     "name": "Amber",
+     "agePublished": null,
+     "hometown": "Pensacola, Florida",
+     "occupation": "TV personality"
+    }
+   ],
+   "note": "Infobox lists Construction Foreman/Administrative Assistant plus TV personality, untagged; used TV personality for All-Stars."
+  },
+  {
+   "id": "s11-david-mary",
+   "members": [
+    {
+     "name": "David",
+     "agePublished": null,
+     "hometown": "Stone, Kentucky",
+     "occupation": "Coal miner"
+    },
+    {
+     "name": "Mary",
+     "agePublished": null,
+     "hometown": "Stone, Kentucky",
+     "occupation": "Homemaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11-kevin-drew",
+   "members": [
+    {
+     "name": "Kevin",
+     "agePublished": null,
+     "hometown": "Bayonne, New Jersey",
+     "occupation": "Litigation consultant"
+    },
+    {
+     "name": "Drew",
+     "agePublished": null,
+     "hometown": "Staten Island, New York",
+     "occupation": "Court officer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s11-john-vito-jill",
+   "members": [
+    {
+     "name": "John Vito",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Bond trader"
+    },
+    {
+     "name": "Jill",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Product controller"
+    }
+   ],
+   "note": "Profile says they reside in Manhattan."
+  }
+ ]
+}

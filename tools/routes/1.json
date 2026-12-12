@@ -1,0 +1,144 @@
+{
+ "season": 1,
+ "start": {
+  "place": "New York City, New York",
+  "country": "United States",
+  "lat": 40.774,
+  "lon": -73.971,
+  "venue": "Central Park - Bethesda Fountain",
+  "wiki": "Bethesda Fountain",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Livingstone",
+   "country": "Zambia",
+   "lat": -17.9,
+   "lon": 25.82,
+   "venue": "Songwe Village",
+   "wiki": "Tokaleya",
+   "note": "Songwe Village is on the Zambezi near Victoria Falls; coordinates approximate (Livingstone area)."
+  },
+  {
+   "leg": 2,
+   "place": "Paris",
+   "country": "France",
+   "lat": 48.874,
+   "lon": 2.295,
+   "venue": "Arc de Triomphe",
+   "wiki": "Arc de Triomphe",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Les Baux-de-Provence",
+   "country": "France",
+   "lat": 43.744,
+   "lon": 4.795,
+   "venue": "Château des Baux",
+   "wiki": "Les Baux-de-Provence",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "El Djem",
+   "country": "Tunisia",
+   "lat": 35.296,
+   "lon": 10.707,
+   "venue": "Amphitheatre of El Jem",
+   "wiki": "El Djem",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Ksar Ghilane",
+   "country": "Tunisia",
+   "lat": 32.99,
+   "lon": 9.63,
+   "venue": "Ksar Ghilane Oasis",
+   "wiki": "Ksar Ghilane",
+   "note": "Wikipedia says 'Jebil National Park (Ksar Ghilane)'; coordinates are for the Ksar Ghilane oasis."
+  },
+  {
+   "leg": 6,
+   "place": "Sant'Agata Bolognese",
+   "country": "Italy",
+   "lat": 44.65,
+   "lon": 11.12,
+   "venue": "Town Square",
+   "wiki": "Sant'Agata Bolognese",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Agra",
+   "country": "India",
+   "lat": 27.17,
+   "lon": 78.04,
+   "venue": "Taj Khema Hotel",
+   "wiki": "Agra",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Bikaner",
+   "country": "India",
+   "lat": 28.02,
+   "lon": 73.31,
+   "venue": "Laxmi Niwas Palace",
+   "wiki": "Laxmi Niwas Palace",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Krabi",
+   "country": "Thailand",
+   "lat": 8.12,
+   "lon": 98.92,
+   "venue": "Tiger Cave Temple",
+   "wiki": "Krabi",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Ao Nang",
+   "country": "Thailand",
+   "lat": 8.04,
+   "lon": 98.83,
+   "venue": "Pai Plong Beach",
+   "wiki": "Ao Nang",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Beijing",
+   "country": "China",
+   "lat": 39.882,
+   "lon": 116.407,
+   "venue": "Tiantan Park (Temple of Heaven)",
+   "wiki": "Temple of Heaven",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Trapper Creek, Alaska",
+   "country": "United States",
+   "lat": 62.32,
+   "lon": -150.24,
+   "venue": "Wilderness Cabin",
+   "wiki": "Trapper Creek",
+   "note": ""
+  },
+  {
+   "leg": 13,
+   "place": "New York City, New York",
+   "country": "United States",
+   "lat": 40.746,
+   "lon": -73.846,
+   "venue": "Flushing Meadows Park - Unisphere",
+   "wiki": "Flushing Meadows–Corona Park",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "season": 28,
+ "start": {
+  "place": "Teams' home cities",
+  "country": "United States",
+  "lat": 39.8,
+  "lon": -98.6,
+  "venue": "Teams' homes (no starting line)",
+  "wiki": "",
+  "note": "Teams set off from their own homes; the point is the middle of the contiguous United States."
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Mexico City",
+   "country": "Mexico",
+   "lat": 19.44,
+   "lon": -99.204,
+   "venue": "Museo Soumaya",
+   "wiki": "Museo Soumaya",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Cartagena",
+   "country": "Colombia",
+   "lat": 10.424,
+   "lon": -75.551,
+   "venue": "Plaza Bolívar",
+   "wiki": "Cartagena, Colombia",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Cartagena",
+   "country": "Colombia",
+   "lat": 10.424,
+   "lon": -75.549,
+   "venue": "Baluarte de Santiago",
+   "wiki": "Cartagena, Colombia",
+   "note": "Coordinates approximate, city-level for Cartagena old town."
+  },
+  {
+   "leg": 4,
+   "place": "Chamonix",
+   "country": "France",
+   "lat": 45.924,
+   "lon": 6.87,
+   "venue": "Place du Triangle de l'Amitié",
+   "wiki": "Chamonix",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Chamonix",
+   "country": "France",
+   "lat": 45.923,
+   "lon": 6.87,
+   "venue": "Place Balmat – Michel-Gabriel Paccard Statue",
+   "wiki": "Chamonix",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Garni",
+   "country": "Armenia",
+   "lat": 40.112,
+   "lon": 44.73,
+   "venue": "Temple of Garni",
+   "wiki": "Garni",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Tbilisi",
+   "country": "Georgia",
+   "lat": 41.692,
+   "lon": 44.809,
+   "venue": "Rike Park",
+   "wiki": "Tbilisi",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.268,
+   "lon": 55.299,
+   "venue": "Deira Old Souq Station",
+   "wiki": "Deira, Dubai",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Denpasar",
+   "country": "Indonesia",
+   "lat": -8.68,
+   "lon": 115.262,
+   "venue": "Semawang Beach – Pinisi",
+   "wiki": "Denpasar",
+   "note": "Semawang Beach is at Sanur within Denpasar; coordinates approximate."
+  },
+  {
+   "leg": 10,
+   "place": "Denpasar",
+   "country": "Indonesia",
+   "lat": -8.675,
+   "lon": 115.236,
+   "venue": "Bajra Sandhi Monument",
+   "wiki": "Bajra Sandhi Monument",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Shenzhen",
+   "country": "China",
+   "lat": 22.541,
+   "lon": 114.057,
+   "venue": "Shenzhen Library Terrace",
+   "wiki": "Shenzhen Library",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Santa Ynez, California",
+   "country": "United States",
+   "lat": 34.614,
+   "lon": -120.08,
+   "venue": "Grassini Family Vineyards",
+   "wiki": "Santa Ynez, California",
+   "note": "Vineyard is in the Santa Ynez Valley area (Happy Canyon); coordinates are town-level for Santa Ynez."
+  }
+ ]
+}

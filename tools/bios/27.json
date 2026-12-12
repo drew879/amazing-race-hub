@@ -1,0 +1,38 @@
+{
+  "season": 27,
+  "teams": [
+    {"id": "s27-kelsey-joey", "members": [
+      {"name": "Kelsey", "agePublished": 25, "hometown": "Ventura, California", "occupation": "News reporter"},
+      {"name": "Joey", "agePublished": 26, "hometown": "Santa Barbara, California", "occupation": "News anchor"}], "note": "Joey: profile hometown is Simi Valley, California, currently lives in Santa Barbara; used current residence."},
+    {"id": "s27-justin-diana", "members": [
+      {"name": "Justin", "agePublished": 39, "hometown": "Bronx, New York", "occupation": "Morning radio personality"},
+      {"name": "Diana", "agePublished": 30, "hometown": "Sharon Hill, Pennsylvania", "occupation": "Sixth grade teacher"}], "note": ""},
+    {"id": "s27-logan-chris", "members": [
+      {"name": "Logan", "agePublished": 36, "hometown": "Miami, Florida", "occupation": "Paparazzi photographer"},
+      {"name": "Chris", "agePublished": 46, "hometown": "Miami, Florida", "occupation": "Paparazzi photographer"}], "note": ""},
+    {"id": "s27-tiffany-krista", "members": [
+      {"name": "Tiffany", "agePublished": 28, "hometown": "Hoboken, New Jersey", "occupation": "Healthcare consultant"},
+      {"name": "Krista", "agePublished": 28, "hometown": "New York, New York", "occupation": "Speech pathologist"}], "note": "Tiffany: profile hometown is Little Falls, New Jersey, currently lives in Hoboken; used current residence."},
+    {"id": "s27-denise-james-earl", "members": [
+      {"name": "Denise", "agePublished": 51, "hometown": "Prattville, Alabama", "occupation": "Administrative assistant"},
+      {"name": "James Earl", "agePublished": 26, "hometown": "Prattville, Alabama", "occupation": "Resident physician"}], "note": ""},
+    {"id": "s27-tanner-josh", "members": [
+      {"name": "Tanner", "agePublished": 26, "hometown": "Fort Worth, Texas", "occupation": "Pharmaceutical sales rep"},
+      {"name": "Josh", "agePublished": 28, "hometown": "Dallas, Texas", "occupation": "Medical device sales"}], "note": ""},
+    {"id": "s27-cindy-rick", "members": [
+      {"name": "Cindy", "agePublished": 36, "hometown": "San Diego, California", "occupation": "Dentist"},
+      {"name": "Rick", "agePublished": 38, "hometown": "San Diego, California", "occupation": "OB/GYN"}], "note": ""},
+    {"id": "s27-jazmine-danielle", "members": [
+      {"name": "Jazmine", "agePublished": 23, "hometown": "Moreno Valley, California", "occupation": "LA Galaxy Star Squad girl"},
+      {"name": "Danielle", "agePublished": 23, "hometown": "Riverside, California", "occupation": "Student"}], "note": ""},
+    {"id": "s27-ernest-jin", "members": [
+      {"name": "Ernest", "agePublished": 29, "hometown": "Burlington, Vermont", "occupation": "Dance instructor"},
+      {"name": "Jin", "agePublished": 26, "hometown": "Boston, Massachusetts", "occupation": "Student and stock boy"}], "note": "Ernest: profile hometown is Boston, currently living in Burlington, Vermont; used current residence. Occupation lists many jobs; kept the first."},
+    {"id": "s27-alex-adam", "members": [
+      {"name": "Alex", "agePublished": 22, "hometown": "Champaign, Illinois", "occupation": "Retail department supervisor"},
+      {"name": "Adam", "agePublished": 24, "hometown": "Valley Village, California", "occupation": "Host/server"}], "note": "Adam: profile hometown is Des Moines, Iowa, currently lives in Valley Village, California; used current residence."},
+    {"id": "s27-kelly-shevonne", "members": [
+      {"name": "Kelly", "agePublished": 37, "hometown": "Los Angeles, California", "occupation": "Television editor"},
+      {"name": "Shevonne", "agePublished": 31, "hometown": "Los Angeles, California", "occupation": "Post production supervisor"}], "note": "Shevonne: profile hometown is Taunton, Massachusetts, currently lives in Los Angeles; used current residence."}
+  ]
+}

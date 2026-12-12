@@ -1,0 +1,133 @@
+{
+ "season": 18,
+ "start": {
+  "place": "Palm Springs, California",
+  "country": "United States",
+  "lat": 33.92,
+  "lon": -116.6,
+  "venue": "San Gorgonio Pass Wind Farm",
+  "wiki": "Palm Springs, California"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Manly, Sydney",
+   "country": "Australia",
+   "lat": -33.801,
+   "lon": 151.298,
+   "venue": "Shelly Beach",
+   "wiki": "Manly, New South Wales",
+   "note": "No rest at this Pit Stop; teams told to keep racing, but it is a counted leg here."
+  },
+  {
+   "leg": 2,
+   "place": "Broken Hill",
+   "country": "Australia",
+   "lat": -31.953,
+   "lon": 141.453,
+   "venue": "Junction Mine",
+   "wiki": "Broken Hill",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Yokosuka",
+   "country": "Japan",
+   "lat": 35.215,
+   "lon": 139.72,
+   "venue": "Commodore Perry Monument, Kurihama",
+   "wiki": "Yokosuka, Kanagawa",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Lijiang",
+   "country": "China",
+   "lat": 26.87,
+   "lon": 100.23,
+   "venue": "Lion Hill - Eternal Tower",
+   "wiki": "Lijiang",
+   "note": "No rest at this Pit Stop (non-elimination, teams kept racing)."
+  },
+  {
+   "leg": 5,
+   "place": "Kunming",
+   "country": "China",
+   "lat": 25.04,
+   "lon": 102.69,
+   "venue": "Green Lake Park",
+   "wiki": "Green Lake (Kunming)",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Kolkata",
+   "country": "India",
+   "lat": 22.55,
+   "lon": 88.35,
+   "venue": "Maidan - Fountain of Joy",
+   "wiki": "Kolkata",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Ramnagar, Varanasi",
+   "country": "India",
+   "lat": 25.26,
+   "lon": 83.03,
+   "venue": "Ramnagar Fort",
+   "wiki": "Ramnagar, Varanasi",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Salzburg",
+   "country": "Austria",
+   "lat": 47.8,
+   "lon": 13.07,
+   "venue": "Villa Trapp, Aigen",
+   "wiki": "Salzburg",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Zermatt",
+   "country": "Switzerland",
+   "lat": 46.02,
+   "lon": 7.75,
+   "venue": "Bergrestaurant Moos",
+   "wiki": "Zermatt",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Zermatt",
+   "country": "Switzerland",
+   "lat": 46.02,
+   "lon": 7.75,
+   "venue": "Chalet Gadi - Swiss Cabin",
+   "wiki": "Zermatt",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Niterói",
+   "country": "Brazil",
+   "lat": -22.91,
+   "lon": -43.1,
+   "venue": "Praia de Boa Viagem",
+   "wiki": "Niterói",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Pigeon Key",
+   "country": "United States",
+   "lat": 24.7,
+   "lon": -81.15,
+   "venue": "Pigeon Key Historic District",
+   "wiki": "Pigeon Key",
+   "note": ""
+  }
+ ]
+}

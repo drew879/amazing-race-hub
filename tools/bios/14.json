@@ -1,0 +1,203 @@
+{
+ "season": 14,
+ "teams": [
+  {
+   "id": "s14-tammy-victor",
+   "members": [
+    {
+     "name": "Tammy",
+     "agePublished": 26,
+     "hometown": "San Francisco, California",
+     "occupation": "Lawyer"
+    },
+    {
+     "name": "Victor",
+     "agePublished": 35,
+     "hometown": "Los Angeles, California",
+     "occupation": "Lawyer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14-jaime-cara",
+   "members": [
+    {
+     "name": "Jaime",
+     "agePublished": 29,
+     "hometown": "Fort Lauderdale, Florida",
+     "occupation": "Former police officer"
+    },
+    {
+     "name": "Cara",
+     "agePublished": 26,
+     "hometown": "Boca Raton, Florida",
+     "occupation": "Law student"
+    }
+   ],
+   "note": "Profile lists Cara (26) before Jaime (29); reordered to team-name order."
+  },
+  {
+   "id": "s14-margie-luke",
+   "members": [
+    {
+     "name": "Margie",
+     "agePublished": 50,
+     "hometown": "Denver, Colorado",
+     "occupation": "Clinical research associate"
+    },
+    {
+     "name": "Luke",
+     "agePublished": 22,
+     "hometown": "Denver, Colorado",
+     "occupation": "College graduate"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14-kisha-jen",
+   "members": [
+    {
+     "name": "Kisha",
+     "agePublished": 28,
+     "hometown": "Bronx, New York",
+     "occupation": "Program coordinator"
+    },
+    {
+     "name": "Jen",
+     "agePublished": 24,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Marketing assistant"
+    }
+   ],
+   "note": "Profile names are LaKisha and Jennifer."
+  },
+  {
+   "id": "s14-mark-michael",
+   "members": [
+    {
+     "name": "Mark",
+     "agePublished": 48,
+     "hometown": "Los Angeles, California",
+     "occupation": "Stuntman and jockey"
+    },
+    {
+     "name": "Michael",
+     "agePublished": 51,
+     "hometown": "Maui, Hawaii",
+     "occupation": "Stuntman and actor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14-mel-mike",
+   "members": [
+    {
+     "name": "Mel",
+     "agePublished": 68,
+     "hometown": "Lynchburg, Virginia",
+     "occupation": "Writer and clergyman"
+    },
+    {
+     "name": "Mike",
+     "agePublished": 38,
+     "hometown": "Santa Monica, California",
+     "occupation": "Writer, producer and actor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14-christie-jodi",
+   "members": [
+    {
+     "name": "Christie",
+     "agePublished": 37,
+     "hometown": "Choctaw, Oklahoma",
+     "occupation": "Flight attendant"
+    },
+    {
+     "name": "Jodi",
+     "agePublished": 40,
+     "hometown": "Houston, Texas",
+     "occupation": "Flight attendant"
+    }
+   ],
+   "note": "Infobox spells Choctaw 'Choctow'; profile spelling used."
+  },
+  {
+   "id": "s14-amanda-kris",
+   "members": [
+    {
+     "name": "Amanda",
+     "agePublished": 23,
+     "hometown": "San Diego, California",
+     "occupation": "Student"
+    },
+    {
+     "name": "Kris",
+     "agePublished": 24,
+     "hometown": "San Diego, California",
+     "occupation": "Sales representative"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14-brad-victoria",
+   "members": [
+    {
+     "name": "Brad",
+     "agePublished": 52,
+     "hometown": "Columbus, Ohio",
+     "occupation": "Distribution dispatcher"
+    },
+    {
+     "name": "Victoria",
+     "agePublished": 47,
+     "hometown": "Columbus, Ohio",
+     "occupation": "Tax manager"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s14-steve-linda",
+   "members": [
+    {
+     "name": "Steve",
+     "agePublished": 43,
+     "hometown": "Martinsville, Virginia",
+     "occupation": "Carpenter"
+    },
+    {
+     "name": "Linda",
+     "agePublished": 52,
+     "hometown": "Martinsville, Virginia",
+     "occupation": "Customer service supervisor"
+    }
+   ],
+   "note": "Profile lists Linda (52) before Steve (43); reordered to team-name order."
+  },
+  {
+   "id": "s14-preston-jennifer",
+   "members": [
+    {
+     "name": "Preston",
+     "agePublished": null,
+     "hometown": "Columbia, South Carolina",
+     "occupation": "Software engineer"
+    },
+    {
+     "name": "Jennifer",
+     "agePublished": null,
+     "hometown": "Columbia, South Carolina",
+     "occupation": "Nursing student"
+    }
+   ],
+   "note": "No profile in input; ages unavailable. Jennifer's infobox occupation is Nursing Student / Bartender; kept first."
+  }
+ ]
+}

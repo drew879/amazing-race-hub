@@ -1,0 +1,305 @@
+{
+ "season": 8,
+ "teams": [
+  {
+   "id": "s8-linz-family",
+   "members": [
+    {
+     "name": "Nick",
+     "agePublished": 24,
+     "hometown": "Cincinnati, Ohio",
+     "occupation": "Sales"
+    },
+    {
+     "name": "Alex",
+     "agePublished": 22,
+     "hometown": "Cincinnati, Ohio",
+     "occupation": "Emergency room tech"
+    },
+    {
+     "name": "Megan",
+     "agePublished": 21,
+     "hometown": "Cincinnati, Ohio",
+     "occupation": "College student"
+    },
+    {
+     "name": "Tommy",
+     "agePublished": 19,
+     "hometown": "Cincinnati, Ohio",
+     "occupation": "College student"
+    }
+   ],
+   "note": "Profile lists Tommy before Megan; ordered oldest first (as infobox does)."
+  },
+  {
+   "id": "s8-bransen-family",
+   "members": [
+    {
+     "name": "Walter",
+     "agePublished": 51,
+     "hometown": "Park Ridge, Illinois",
+     "occupation": "CFO"
+    },
+    {
+     "name": "Elizabeth",
+     "agePublished": 25,
+     "hometown": "Park Ridge, Illinois",
+     "occupation": "Social work graduate"
+    },
+    {
+     "name": "Lauren",
+     "agePublished": 22,
+     "hometown": "Park Ridge, Illinois",
+     "occupation": "College graduate"
+    },
+    {
+     "name": "Lindsay",
+     "agePublished": 20,
+     "hometown": "Park Ridge, Illinois",
+     "occupation": "College student"
+    }
+   ],
+   "note": "Profile names are Walter and Elizabeth; infobox uses Wally and Beth."
+  },
+  {
+   "id": "s8-weaver-family",
+   "members": [
+    {
+     "name": "Linda",
+     "agePublished": 46,
+     "hometown": "Ormond Beach, Florida",
+     "occupation": "Elementary school teacher"
+    },
+    {
+     "name": "Rebecca",
+     "agePublished": 19,
+     "hometown": "Ormond Beach, Florida",
+     "occupation": "College student"
+    },
+    {
+     "name": "Rachel",
+     "agePublished": 16,
+     "hometown": "Ormond Beach, Florida",
+     "occupation": "High school student"
+    },
+    {
+     "name": "Rolly",
+     "agePublished": 14,
+     "hometown": "Ormond Beach, Florida",
+     "occupation": "High school student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s8-godlewski-family",
+   "members": [
+    {
+     "name": "Michelle",
+     "agePublished": 42,
+     "hometown": "Des Plaines, Illinois",
+     "occupation": null
+    },
+    {
+     "name": "Sharon",
+     "agePublished": 39,
+     "hometown": "Des Plaines, Illinois",
+     "occupation": "Insurance claim consultant"
+    },
+    {
+     "name": "Christine",
+     "agePublished": 37,
+     "hometown": "Des Plaines, Illinois",
+     "occupation": "Homemaker"
+    },
+    {
+     "name": "Tricia",
+     "agePublished": 26,
+     "hometown": "Des Plaines, Illinois",
+     "occupation": null
+    }
+   ],
+   "note": "Occupations for Michelle and Tricia not stated."
+  },
+  {
+   "id": "s8-paolo-family",
+   "members": [
+    {
+     "name": "Tony",
+     "agePublished": 52,
+     "hometown": "Carmel, New York",
+     "occupation": "Sanitation worker"
+    },
+    {
+     "name": "Marion",
+     "agePublished": 52,
+     "hometown": "Carmel, New York",
+     "occupation": "Homemaker"
+    },
+    {
+     "name": "DJ",
+     "agePublished": 24,
+     "hometown": "Carmel, New York",
+     "occupation": "Title report production"
+    },
+    {
+     "name": "Brian",
+     "agePublished": 16,
+     "hometown": "Carmel, New York",
+     "occupation": "High school student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s8-gaghan-family",
+   "members": [
+    {
+     "name": "Bill",
+     "agePublished": 40,
+     "hometown": "Glastonbury, Connecticut",
+     "occupation": "Jet-engine sales"
+    },
+    {
+     "name": "Tammy",
+     "agePublished": 42,
+     "hometown": "Glastonbury, Connecticut",
+     "occupation": "Substitute teacher"
+    },
+    {
+     "name": "Billy",
+     "agePublished": 12,
+     "hometown": "Glastonbury, Connecticut",
+     "occupation": "Student"
+    },
+    {
+     "name": "Carissa",
+     "agePublished": 9,
+     "hometown": "Glastonbury, Connecticut",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s8-schroeder-family",
+   "members": [
+    {
+     "name": "Mark",
+     "agePublished": 40,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Architect"
+    },
+    {
+     "name": "Char",
+     "agePublished": 39,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Public relations director"
+    },
+    {
+     "name": "Stassi",
+     "agePublished": 16,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "High school student"
+    },
+    {
+     "name": "Hunter",
+     "agePublished": 14,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Student"
+    }
+   ],
+   "note": "Hunter's infobox occupation is 'Middle school graduate'; profile says entering ninth grade."
+  },
+  {
+   "id": "s8-aiello-family",
+   "members": [
+    {
+     "name": "Tony",
+     "agePublished": 57,
+     "hometown": "Mansfield, Massachusetts",
+     "occupation": "Restaurant consultant"
+    },
+    {
+     "name": "Kevin",
+     "agePublished": 31,
+     "hometown": "Mansfield, Massachusetts",
+     "occupation": "Public relations"
+    },
+    {
+     "name": "Matt",
+     "agePublished": 31,
+     "hometown": "Mansfield, Massachusetts",
+     "occupation": "Corporate project manager"
+    },
+    {
+     "name": "David",
+     "agePublished": 26,
+     "hometown": "Mansfield, Massachusetts",
+     "occupation": "Police officer"
+    }
+   ],
+   "note": "David's own residence not stated (works as a police officer in Rhode Island); gave team hometown."
+  },
+  {
+   "id": "s8-rogers-family",
+   "members": [
+    {
+     "name": "Denny",
+     "agePublished": null,
+     "hometown": "Shreveport, Louisiana",
+     "occupation": "Car business"
+    },
+    {
+     "name": "Renee",
+     "agePublished": null,
+     "hometown": "Shreveport, Louisiana",
+     "occupation": "Boutique owner"
+    },
+    {
+     "name": "Brittney",
+     "agePublished": null,
+     "hometown": "Shreveport, Louisiana",
+     "occupation": "Pharmaceutical sales"
+    },
+    {
+     "name": "Brock",
+     "agePublished": null,
+     "hometown": "Shreveport, Louisiana",
+     "occupation": "High school graduate"
+    }
+   ],
+   "note": "No profile section; names, hometown and occupations from infobox only, ages not stated. Brock's occupation 'High school graduate' is not a job."
+  },
+  {
+   "id": "s8-black-family",
+   "members": [
+    {
+     "name": "Reggie",
+     "agePublished": 42,
+     "hometown": "Woodbridge, Virginia",
+     "occupation": "High school teacher"
+    },
+    {
+     "name": "Kimberly",
+     "agePublished": 40,
+     "hometown": "Woodbridge, Virginia",
+     "occupation": "Fifth grade teacher"
+    },
+    {
+     "name": "Kenneth",
+     "agePublished": 11,
+     "hometown": "Woodbridge, Virginia",
+     "occupation": "Student"
+    },
+    {
+     "name": "Austin",
+     "agePublished": 8,
+     "hometown": "Woodbridge, Virginia",
+     "occupation": "Student"
+    }
+   ],
+   "note": "Profile uses Kimberly; infobox uses Kim."
+  }
+ ]
+}

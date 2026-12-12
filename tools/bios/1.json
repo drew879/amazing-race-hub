@@ -1,0 +1,203 @@
+{
+ "season": 1,
+ "teams": [
+  {
+   "id": "s1-rob-brennan",
+   "members": [
+    {
+     "name": "Rob",
+     "agePublished": null,
+     "hometown": "Minneapolis, Minnesota",
+     "occupation": "Lawyer"
+    },
+    {
+     "name": "Brennan",
+     "agePublished": null,
+     "hometown": "Rochester, New York",
+     "occupation": "Lawyer"
+    }
+   ],
+   "note": "Hometowns from infobox; profile says they worked at a Los Angeles law firm."
+  },
+  {
+   "id": "s1-frank-margarita",
+   "members": [
+    {
+     "name": "Frank",
+     "agePublished": null,
+     "hometown": "Queens, New York",
+     "occupation": null
+    },
+    {
+     "name": "Margarita",
+     "agePublished": null,
+     "hometown": "Queens, New York",
+     "occupation": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-joe-bill",
+   "members": [
+    {
+     "name": "Joe",
+     "agePublished": null,
+     "hometown": "Laguna Niguel, California",
+     "occupation": null
+    },
+    {
+     "name": "Bill",
+     "agePublished": null,
+     "hometown": "Laguna Niguel, California",
+     "occupation": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-kevin-drew",
+   "members": [
+    {
+     "name": "Kevin",
+     "agePublished": null,
+     "hometown": "Bayonne, New Jersey",
+     "occupation": "Litigation consultant"
+    },
+    {
+     "name": "Drew",
+     "agePublished": null,
+     "hometown": "Staten Island, New York",
+     "occupation": "Court officer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-nancy-emily",
+   "members": [
+    {
+     "name": "Nancy",
+     "agePublished": null,
+     "hometown": "Waco, Texas",
+     "occupation": "Home economist"
+    },
+    {
+     "name": "Emily",
+     "agePublished": null,
+     "hometown": "Waco, Texas",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-lenny-karyn",
+   "members": [
+    {
+     "name": "Lenny",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": null
+    },
+    {
+     "name": "Karyn",
+     "agePublished": null,
+     "hometown": "Montclair, New Jersey",
+     "occupation": "Lawyer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-paul-amie",
+   "members": [
+    {
+     "name": "Paul",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Actor"
+    },
+    {
+     "name": "Amie",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Bartender"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-dave-margaretta",
+   "members": [
+    {
+     "name": "Dave",
+     "agePublished": null,
+     "hometown": "Rockwall, Texas",
+     "occupation": "Air Force pilot"
+    },
+    {
+     "name": "Margaretta",
+     "agePublished": null,
+     "hometown": "Rockwall, Texas",
+     "occupation": "Retired"
+    }
+   ],
+   "note": "Dave's occupation from infobox; profile only says he was a young Air Force pilot in 1959 (may be retired). Profile calls him David."
+  },
+  {
+   "id": "s1-pat-brenda",
+   "members": [
+    {
+     "name": "Pat",
+     "agePublished": null,
+     "hometown": "Landenberg, Pennsylvania",
+     "occupation": null
+    },
+    {
+     "name": "Brenda",
+     "agePublished": null,
+     "hometown": "Elkton, Maryland",
+     "occupation": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-kim-leslie",
+   "members": [
+    {
+     "name": "Kim",
+     "agePublished": null,
+     "hometown": "Baytown, Texas",
+     "occupation": "Teacher"
+    },
+    {
+     "name": "Leslie",
+     "agePublished": null,
+     "hometown": "Baytown, Texas",
+     "occupation": "Teacher"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s1-matt-ana",
+   "members": [
+    {
+     "name": "Matt",
+     "agePublished": null,
+     "hometown": "Simsbury, Connecticut",
+     "occupation": "Military personnel"
+    },
+    {
+     "name": "Ana",
+     "agePublished": null,
+     "hometown": "Simsbury, Connecticut",
+     "occupation": "Military personnel"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

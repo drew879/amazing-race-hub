@@ -1,0 +1,133 @@
+{
+ "season": 27,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 33.985,
+  "lon": -118.472,
+  "venue": "Venice Beach",
+  "wiki": "Venice, Los Angeles"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Rio de Janeiro",
+   "country": "Brazil",
+   "lat": -22.989,
+   "lon": -43.19,
+   "venue": "Arpoador Lookout",
+   "wiki": "Arpoador",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Buenos Aires",
+   "country": "Argentina",
+   "lat": -34.571,
+   "lon": -58.43,
+   "venue": "Campo Argentino de Polo",
+   "wiki": "Campo Argentino de Polo",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "San Antonio de Areco",
+   "country": "Argentina",
+   "lat": -34.25,
+   "lon": -59.47,
+   "venue": "Parque Criollo y Museo Gauchesco Ricardo Güiraldes",
+   "wiki": "San Antonio de Areco",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Victoria Falls",
+   "country": "Zimbabwe",
+   "lat": -17.93,
+   "lon": 25.83,
+   "venue": "Rose of Charity Orphanage",
+   "wiki": "Victoria Falls, Zimbabwe",
+   "note": "Leg 4 started in Argentina, flew via Zambia; Pit Stop in Victoria Falls, Zimbabwe. Orphanage coordinates are town-level."
+  },
+  {
+   "leg": 5,
+   "place": "Victoria Falls",
+   "country": "Zimbabwe",
+   "lat": -17.99,
+   "lon": 25.73,
+   "venue": "Masuwe Private Game Reserve – Masuwe Lodge",
+   "wiki": "Victoria Falls, Zimbabwe",
+   "note": "Leg 5 started at the leg 4 Pit Stop area and ended near Victoria Falls; Masuwe reserve coordinates are approximate."
+  },
+  {
+   "leg": 6,
+   "place": "Paris",
+   "country": "France",
+   "lat": 48.874,
+   "lon": 2.295,
+   "venue": "Place Charles de Gaulle",
+   "wiki": "Place Charles de Gaulle",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "The Hague",
+   "country": "Netherlands",
+   "lat": 52.087,
+   "lon": 4.296,
+   "venue": "Peace Palace",
+   "wiki": "The Hague",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Kraków",
+   "country": "Poland",
+   "lat": 50.051,
+   "lon": 19.947,
+   "venue": "Klezmer-Hois",
+   "wiki": "Kraków",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Agra",
+   "country": "India",
+   "lat": 27.183,
+   "lon": 78.045,
+   "venue": "Mehtab Bagh",
+   "wiki": "Mehtab Bagh",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Agra",
+   "country": "India",
+   "lat": 27.18,
+   "lon": 78.01,
+   "venue": "Shree Ramchandra Farm House",
+   "wiki": "Agra",
+   "note": "UNSURE of exact farm house location; coordinates are approximate, city-level for Agra."
+  },
+  {
+   "leg": 11,
+   "place": "Macau",
+   "country": "China",
+   "lat": 22.19,
+   "lon": 113.54,
+   "venue": "Centro Náutico da Praia Grande",
+   "wiki": "Macau",
+   "note": "Leg 11 went India to Hong Kong to Macau; Pit Stop in Macau."
+  },
+  {
+   "leg": 12,
+   "place": "Southampton, New York",
+   "country": "United States",
+   "lat": 40.88,
+   "lon": -72.39,
+   "venue": "1620 Meadow Lane",
+   "wiki": "Southampton, New York",
+   "note": ""
+  }
+ ]
+}

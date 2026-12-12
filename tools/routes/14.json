@@ -1,0 +1,134 @@
+{
+ "season": 14,
+ "start": {
+  "place": "Los Alamitos, California",
+  "country": "United States",
+  "lat": 33.79,
+  "lon": -118.05,
+  "venue": "Los Alamitos Joint Forces Training Base",
+  "wiki": "Joint Forces Training Base - Los Alamitos",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Stechelberg",
+   "country": "Switzerland",
+   "lat": 46.55,
+   "lon": 7.9,
+   "venue": "Alpenhof Stechelberg",
+   "wiki": "Stechelberg",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Salzburg",
+   "country": "Austria",
+   "lat": 47.762,
+   "lon": 13.06,
+   "venue": "Schloss Hellbrunn",
+   "wiki": "Hellbrunn Palace",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Bran",
+   "country": "Romania",
+   "lat": 45.515,
+   "lon": 25.367,
+   "venue": "Vila Panoramic",
+   "wiki": "Bran, Brașov",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Krasnoyarsk",
+   "country": "Russia",
+   "lat": 56.01,
+   "lon": 92.853,
+   "venue": "Krasnoyarsk Theater of Musical Comedy",
+   "wiki": "Krasnoyarsk",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Novosibirsk",
+   "country": "Russia",
+   "lat": 55.03,
+   "lon": 82.92,
+   "venue": "Novosibirsk Opera and Ballet Theatre",
+   "wiki": "Novosibirsk Opera and Ballet Theatre",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Amber",
+   "country": "India",
+   "lat": 26.986,
+   "lon": 75.845,
+   "venue": "Jaigarh Fort",
+   "wiki": "Jaigarh Fort",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Phuket",
+   "country": "Thailand",
+   "lat": 7.88,
+   "lon": 98.39,
+   "venue": "Wat Thep Nimit Temple",
+   "wiki": "Phuket City",
+   "note": "Coordinates are Phuket Town centre; temple not pinned."
+  },
+  {
+   "leg": 8,
+   "place": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.765,
+   "lon": 100.531,
+   "venue": "Phaya Thai Palace",
+   "wiki": "Phaya Thai Palace",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Guilin",
+   "country": "China",
+   "lat": 25.272,
+   "lon": 110.292,
+   "venue": "Banyan Lake – Sun and Moon Pagodas",
+   "wiki": "Sun and Moon Pagodas",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Beijing",
+   "country": "China",
+   "lat": 39.94,
+   "lon": 116.397,
+   "venue": "Drum Tower",
+   "wiki": "Drum Tower and Bell Tower of Beijing",
+   "note": "Leaderboard has 12 columns vs 11 Wikipedia legs. Wikipedia leg 10 was a double-length leg in Beijing (aired over two episodes) with a mid-leg Pit Stop at the Drum Tower. Assumed leaderboard split it: column 10 = Drum Tower, column 11 = Beijing National Stadium. Mapping is by judgment."
+  },
+  {
+   "leg": 11,
+   "place": "Beijing",
+   "country": "China",
+   "lat": 39.993,
+   "lon": 116.396,
+   "venue": "Beijing National Stadium",
+   "wiki": "Beijing National Stadium",
+   "note": "Second half of Wikipedia's double-length leg 10; see leg 10 note."
+  },
+  {
+   "leg": 12,
+   "place": "Waikapu",
+   "country": "United States",
+   "lat": 20.85,
+   "lon": -156.51,
+   "venue": "King Kamehameha Golf Club",
+   "wiki": "Waikapu",
+   "note": ""
+  }
+ ]
+}

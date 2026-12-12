@@ -27,6 +27,10 @@ export type Team = {
   focal: [number, number]
   /** Leg in which the team left the race. Null for teams that reached the final leg. */
   outLeg: number | null
+  /** True when the team left the race without being eliminated. */
+  withdrew?: boolean
+  /** Earlier seasons this team raced in. */
+  before?: number[]
 }
 
 export const seasons = seasonsJson as Season[]

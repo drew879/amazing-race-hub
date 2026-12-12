@@ -1,0 +1,38 @@
+{
+  "season": 30,
+  "teams": [
+    {"id": "s30-cody-jessica", "members": [
+      {"name": "Cody", "agePublished": 32, "hometown": "Plano, Texas", "occupation": "Unemployed"},
+      {"name": "Jessica", "agePublished": 26, "hometown": "Los Angeles, California", "occupation": "Unemployed"}], "note": ""},
+    {"id": "s30-henry-evan", "members": [
+      {"name": "Henry", "agePublished": 22, "hometown": "Los Angeles, California", "occupation": "Management consultant"},
+      {"name": "Evan", "agePublished": 22, "hometown": "Los Angeles, California", "occupation": "Management consultant"}], "note": ""},
+    {"id": "s30-kristi-jen", "members": [
+      {"name": "Kristi", "agePublished": 36, "hometown": "Uniontown, Pennsylvania", "occupation": "Retired professional skier"},
+      {"name": "Jen", "agePublished": 30, "hometown": "Park City, Utah", "occupation": "Professional skier"}], "note": "Kristi: profile hometown lists both Uniontown, Pennsylvania and Scottsdale, Arizona; used the first."},
+    {"id": "s30-alex-conor", "members": [
+      {"name": "Alex", "agePublished": 26, "hometown": "Indianapolis, Indiana", "occupation": "IndyCar driver"},
+      {"name": "Conor", "agePublished": 25, "hometown": "Indianapolis, Indiana", "occupation": "IndyCar driver"}], "note": ""},
+    {"id": "s30-lucas-brittany", "members": [
+      {"name": "Lucas", "agePublished": 35, "hometown": "Miami Springs, Florida", "occupation": "Lifeguard lieutenant"},
+      {"name": "Brittany", "agePublished": 31, "hometown": "Miami Springs, Florida", "occupation": "Ocean rescue lifeguard"}], "note": ""},
+    {"id": "s30-eric-daniel", "members": [
+      {"name": "Eric", "agePublished": 33, "hometown": "Ponchatoula, Louisiana", "occupation": "Firefighter/paramedic"},
+      {"name": "Daniel", "agePublished": 33, "hometown": "Gonzales, Louisiana", "occupation": "Firefighter/paramedic"}], "note": ""},
+    {"id": "s30-trevor-chris", "members": [
+      {"name": "Trevor", "agePublished": 31, "hometown": "New York, New York", "occupation": "Musician"},
+      {"name": "Chris", "agePublished": 33, "hometown": "New York, New York", "occupation": "Musician"}], "note": ""},
+    {"id": "s30-joey-tim", "members": [
+      {"name": "Joey", "agePublished": 33, "hometown": "San Jose, California", "occupation": "Competitive eater"},
+      {"name": "Tim", "agePublished": 41, "hometown": "New York, New York", "occupation": "Waiter and competitive eater"}], "note": ""},
+    {"id": "s30-cedric-shawn", "members": [
+      {"name": "Cedric", "agePublished": 48, "hometown": "Maui, Hawaii", "occupation": "Retired NBA player"},
+      {"name": "Shawn", "agePublished": 39, "hometown": "Chicago, Illinois", "occupation": "Retired NBA player"}], "note": "Cedric: profile gives no hometown; used infobox value (Maui, Hawaii)."},
+    {"id": "s30-april-sarah", "members": [
+      {"name": "April", "agePublished": 39, "hometown": "Gilbert, Arizona", "occupation": "Goat yoga owner"},
+      {"name": "Sarah", "agePublished": 39, "hometown": "Mesa, Arizona", "occupation": "Goat yoga instructor"}], "note": ""},
+    {"id": "s30-dessie-kayla", "members": [
+      {"name": "Dessie", "agePublished": 27, "hometown": "Apollo, Pennsylvania", "occupation": "Model"},
+      {"name": "Kayla", "agePublished": 26, "hometown": "Clermont, Florida", "occupation": "Model"}], "note": ""}
+  ]
+}

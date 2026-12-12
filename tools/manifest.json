@@ -64,14 +64,14 @@
   ],
   "faces": 2,
   "portrait": [
-   294,
-   368
+   434,
+   542
   ],
   "focal": [
-   0.5,
-   0.33
+   0.459,
+   0.231
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.085,
   "season": 4,
   "file": "S4 ReichenChip.jpg"
  },
@@ -330,14 +330,14 @@
   ],
   "faces": 4,
   "portrait": [
-   969,
-   1211
+   1080,
+   1350
   ],
   "focal": [
-   0.5,
+   0.535,
    0.33
   ],
-  "faceFrac": 0.094,
+  "faceFrac": 0.068,
   "season": 8,
   "file": "S8 LinzFamily.jpg"
  },
@@ -349,14 +349,14 @@
   ],
   "faces": 2,
   "portrait": [
-   244,
-   305
+   266,
+   332
   ],
   "focal": [
-   0.5,
-   0.314
+   0.466,
+   0.287
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.114,
   "season": 9,
   "file": "S9 BJTyler.jpg"
  },
@@ -425,14 +425,14 @@
   ],
   "faces": 2,
   "portrait": [
-   384,
-   480
+   418,
+   522
   ],
   "focal": [
-   0.621,
+   0.652,
    0.33
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.115,
   "season": 13,
   "file": "S13 NickStarr.jpg"
  },
@@ -463,14 +463,14 @@
   ],
   "faces": 2,
   "portrait": [
-   295,
-   369
+   400,
+   500
   ],
   "focal": [
-   0.5,
-   0.279
+   0.479,
+   0.205
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.092,
   "season": 15,
   "file": "S15 MeghanCheyne.jpg"
  },
@@ -482,14 +482,14 @@
   ],
   "faces": 2,
   "portrait": [
-   272,
-   340
+   333,
+   416
   ],
   "focal": [
-   0.5,
-   0.267
+   0.462,
+   0.218
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.102,
   "season": 16,
   "file": "S16 DanJordan.jpg"
  },
@@ -748,14 +748,14 @@
   ],
   "faces": 2,
   "portrait": [
-   416,
-   520
+   440,
+   550
   ],
   "focal": [
    0.5,
-   0.319
+   0.302
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.118,
   "season": 20,
   "file": "S20 RachelDave.jpg"
  },
@@ -767,14 +767,14 @@
   ],
   "faces": 2,
   "portrait": [
-   416,
-   520
+   440,
+   550
   ],
   "focal": [
    0.5,
-   0.319
+   0.302
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.118,
   "season": 21,
   "file": "S21 JoshBrent.jpg"
  },
@@ -805,14 +805,14 @@
   ],
   "faces": 2,
   "portrait": [
-   419,
-   524
+   440,
+   550
   ],
   "focal": [
    0.5,
-   0.33
+   0.328
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.119,
   "season": 23,
   "file": "S23 JasonAmy.jpg"
  },
@@ -824,14 +824,14 @@
   ],
   "faces": 2,
   "portrait": [
-   384,
-   480
+   440,
+   550
   ],
   "focal": [
    0.5,
-   0.33
+   0.292
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.109,
   "season": 24,
   "file": "S24 DaveConnor.jpg"
  },
@@ -843,14 +843,14 @@
   ],
   "faces": 2,
   "portrait": [
-   243,
-   304
+   333,
+   416
   ],
   "focal": [
-   0.5,
-   0.33
+   0.447,
+   0.3
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.091,
   "season": 25,
   "file": "S25 AmyMaya.jpg"
  },
@@ -881,14 +881,14 @@
   ],
   "faces": 2,
   "portrait": [
-   419,
-   524
+   440,
+   550
   ],
   "focal": [
    0.5,
-   0.201
+   0.191
   ],
-  "faceFrac": 0.125,
+  "faceFrac": 0.119,
   "season": 27,
   "file": "S27 KelseyJoey.jpg"
  },
@@ -1081,5 +1081,6864 @@
   "faceFrac": 0.148,
   "season": 37,
   "file": "S37 CarsonJack.jpg"
+ },
+ "s1-frank-margarita": {
+  "id": "s1-frank-margarita",
+  "src": [
+   440,
+   553
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.536,
+   0.43
+  ],
+  "faceFrac": 0.188,
+  "season": 1,
+  "file": "S1 FrankMargarita.jpg"
+ },
+ "s1-joe-bill": {
+  "id": "s1-joe-bill",
+  "src": [
+   440,
+   549
+  ],
+  "faces": 2,
+  "portrait": [
+   439,
+   549
+  ],
+  "focal": [
+   0.558,
+   0.27
+  ],
+  "faceFrac": 0.142,
+  "season": 1,
+  "file": "S1 JoeBill.jpg"
+ },
+ "s1-kevin-drew": {
+  "id": "s1-kevin-drew",
+  "src": [
+   440,
+   539
+  ],
+  "faces": 2,
+  "portrait": [
+   431,
+   539
+  ],
+  "focal": [
+   0.475,
+   0.285
+  ],
+  "faceFrac": 0.134,
+  "season": 1,
+  "file": "S1 KevinDrew.jpg"
+ },
+ "s1-nancy-emily": {
+  "id": "s1-nancy-emily",
+  "src": [
+   440,
+   606
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.495,
+   0.242
+  ],
+  "faceFrac": 0.157,
+  "season": 1,
+  "file": "S1 NancyEmily.jpg"
+ },
+ "s1-lenny-karyn": {
+  "id": "s1-lenny-karyn",
+  "src": [
+   440,
+   549
+  ],
+  "faces": 2,
+  "portrait": [
+   439,
+   549
+  ],
+  "focal": [
+   0.433,
+   0.246
+  ],
+  "faceFrac": 0.144,
+  "season": 1,
+  "file": "S1 LennyKaren.jpg"
+ },
+ "s1-paul-amie": {
+  "id": "s1-paul-amie",
+  "src": [
+   440,
+   548
+  ],
+  "faces": 2,
+  "portrait": [
+   438,
+   548
+  ],
+  "focal": [
+   0.504,
+   0.283
+  ],
+  "faceFrac": 0.12,
+  "season": 1,
+  "file": "S1 PaulAmie.jpg"
+ },
+ "s1-dave-margaretta": {
+  "id": "s1-dave-margaretta",
+  "src": [
+   440,
+   545
+  ],
+  "faces": 2,
+  "portrait": [
+   436,
+   545
+  ],
+  "focal": [
+   0.464,
+   0.311
+  ],
+  "faceFrac": 0.159,
+  "season": 1,
+  "file": "S1 DaveMargaretta.jpg"
+ },
+ "s1-pat-brenda": {
+  "id": "s1-pat-brenda",
+  "src": [
+   440,
+   545
+  ],
+  "faces": 2,
+  "portrait": [
+   436,
+   545
+  ],
+  "focal": [
+   0.495,
+   0.318
+  ],
+  "faceFrac": 0.143,
+  "season": 1,
+  "file": "S1 PatBrenda.jpg"
+ },
+ "s1-kim-leslie": {
+  "id": "s1-kim-leslie",
+  "src": [
+   440,
+   545
+  ],
+  "faces": 2,
+  "portrait": [
+   436,
+   545
+  ],
+  "focal": [
+   0.495,
+   0.311
+  ],
+  "faceFrac": 0.143,
+  "season": 1,
+  "file": "S1 KimLeslie.jpg"
+ },
+ "s1-matt-ana": {
+  "id": "s1-matt-ana",
+  "src": [
+   440,
+   551
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.57,
+   0.287
+  ],
+  "faceFrac": 0.132,
+  "season": 1,
+  "file": "S1 MattAna.jpg"
+ },
+ "s2-tara-wil": {
+  "id": "s2-tara-wil",
+  "src": [
+   1000,
+   1247
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.318
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 TaraWil.jpg"
+ },
+ "s2-blake-paige": {
+  "id": "s2-blake-paige",
+  "src": [
+   1000,
+   1244
+  ],
+  "faces": 2,
+  "portrait": [
+   550,
+   688
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 BlakePaige.jpg"
+ },
+ "s2-oswald-danny": {
+  "id": "s2-oswald-danny",
+  "src": [
+   1000,
+   1244
+  ],
+  "faces": 2,
+  "portrait": [
+   864,
+   1080
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 OswaldDanny.jpg"
+ },
+ "s2-gary-dave": {
+  "id": "s2-gary-dave",
+  "src": [
+   1000,
+   1244
+  ],
+  "faces": 2,
+  "portrait": [
+   864,
+   1080
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 GaryDave.jpg"
+ },
+ "s2-mary-peach": {
+  "id": "s2-mary-peach",
+  "src": [
+   1000,
+   1521
+  ],
+  "faces": 2,
+  "portrait": [
+   1000,
+   1250
+  ],
+  "focal": [
+   0.494,
+   0.33
+  ],
+  "faceFrac": 0.129,
+  "season": 2,
+  "file": "S2 MaryPeach.jpg"
+ },
+ "s2-cyndi-russell": {
+  "id": "s2-cyndi-russell",
+  "src": [
+   1000,
+   1241
+  ],
+  "faces": 2,
+  "portrait": [
+   874,
+   1092
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 CyndiRussell.jpg"
+ },
+ "s2-shola-doyin": {
+  "id": "s2-shola-doyin",
+  "src": [
+   1000,
+   1255
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.326
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 SholaDoyin.jpg"
+ },
+ "s2-peggy-claire": {
+  "id": "s2-peggy-claire",
+  "src": [
+   1000,
+   1247
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.477,
+   0.382
+  ],
+  "faceFrac": 0.155,
+  "season": 2,
+  "file": "S2 PeggyClaire.jpg"
+ },
+ "s2-hope-norm": {
+  "id": "s2-hope-norm",
+  "src": [
+   1000,
+   1270
+  ],
+  "faces": 2,
+  "portrait": [
+   599,
+   749
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 HopeNorm.jpg"
+ },
+ "s2-deidre-hillary": {
+  "id": "s2-deidre-hillary",
+  "src": [
+   1000,
+   1282
+  ],
+  "faces": 2,
+  "portrait": [
+   864,
+   1080
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 2,
+  "file": "S2 DeidreHillary.jpg"
+ },
+ "s3-teri-ian": {
+  "id": "s3-teri-ian",
+  "src": [
+   1656,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 3,
+  "file": "S3 TeriIan.jpg"
+ },
+ "s3-ken-gerard": {
+  "id": "s3-ken-gerard",
+  "src": [
+   1647,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.553,
+   0.331
+  ],
+  "faceFrac": 0.131,
+  "season": 3,
+  "file": "S3 KenGerard.jpg"
+ },
+ "s3-derek-drew": {
+  "id": "s3-derek-drew",
+  "src": [
+   1668,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.308
+  ],
+  "faceFrac": 0.125,
+  "season": 3,
+  "file": "S3 DerekDrew.jpg"
+ },
+ "s3-john-vito-jill": {
+  "id": "s3-john-vito-jill",
+  "src": [
+   1666,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.467,
+   0.294
+  ],
+  "faceFrac": 0.131,
+  "season": 3,
+  "file": "S3 JohnVitoJill.jpg"
+ },
+ "s3-andre-damon": {
+  "id": "s3-andre-damon",
+  "src": [
+   1666,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.328
+  ],
+  "faceFrac": 0.125,
+  "season": 3,
+  "file": "S3 AndreDamon.jpg"
+ },
+ "s3-aaron-arianne": {
+  "id": "s3-aaron-arianne",
+  "src": [
+   1662,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.516,
+   0.331
+  ],
+  "faceFrac": 0.131,
+  "season": 3,
+  "file": "S3 AaronArianne.jpg"
+ },
+ "s3-michael-kathy": {
+  "id": "s3-michael-kathy",
+  "src": [
+   1631,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.35
+  ],
+  "faceFrac": 0.125,
+  "season": 3,
+  "file": "S3 MichaelKathy.jpg"
+ },
+ "s3-heather-eve": {
+  "id": "s3-heather-eve",
+  "src": [
+   1686,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.47,
+   0.338
+  ],
+  "faceFrac": 0.144,
+  "season": 3,
+  "file": "S3 HeatherEve.jpg"
+ },
+ "s3-dennis-andrew": {
+  "id": "s3-dennis-andrew",
+  "src": [
+   1650,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.569,
+   0.272
+  ],
+  "faceFrac": 0.131,
+  "season": 3,
+  "file": "S3 DennisAndrew.jpg"
+ },
+ "s3-tramel-talicia": {
+  "id": "s3-tramel-talicia",
+  "src": [
+   1651,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 3,
+  "file": "S3 TramelTalicia.jpg"
+ },
+ "s3-gina-sylvia": {
+  "id": "s3-gina-sylvia",
+  "src": [
+   1653,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 3,
+  "file": "S3 GinaSylvia.jpg"
+ },
+ "s4-kelly-jon": {
+  "id": "s4-kelly-jon",
+  "src": [
+   500,
+   617
+  ],
+  "faces": 2,
+  "portrait": [
+   494,
+   618
+  ],
+  "focal": [
+   0.512,
+   0.309
+  ],
+  "faceFrac": 0.127,
+  "season": 4,
+  "file": "S4 KellyJon.jpg"
+ },
+ "s4-david-jeff": {
+  "id": "s4-david-jeff",
+  "src": [
+   1654,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.539,
+   0.265
+  ],
+  "faceFrac": 0.131,
+  "season": 4,
+  "file": "S4 DavidJeff.jpg"
+ },
+ "s4-jon-al": {
+  "id": "s4-jon-al",
+  "src": [
+   440,
+   547
+  ],
+  "faces": 2,
+  "portrait": [
+   438,
+   548
+  ],
+  "focal": [
+   0.496,
+   0.25
+  ],
+  "faceFrac": 0.157,
+  "season": 4,
+  "file": "S4 JonAl.jpg"
+ },
+ "s4-millie-chuck": {
+  "id": "s4-millie-chuck",
+  "src": [
+   440,
+   547
+  ],
+  "faces": 2,
+  "portrait": [
+   438,
+   548
+  ],
+  "focal": [
+   0.547,
+   0.269
+  ],
+  "faceFrac": 0.1,
+  "season": 4,
+  "file": "S4 MillieChuck.jpg"
+ },
+ "s4-tian-jaree": {
+  "id": "s4-tian-jaree",
+  "src": [
+   440,
+   551
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.516,
+   0.322
+  ],
+  "faceFrac": 0.098,
+  "season": 4,
+  "file": "S4 TianJaree.jpg"
+ },
+ "s4-monica-sheree": {
+  "id": "s4-monica-sheree",
+  "src": [
+   440,
+   541
+  ],
+  "faces": 2,
+  "portrait": [
+   432,
+   540
+  ],
+  "focal": [
+   0.5,
+   0.287
+  ],
+  "faceFrac": 0.121,
+  "season": 4,
+  "file": "S4 MonicaSheree.jpg"
+ },
+ "s4-steve-dave": {
+  "id": "s4-steve-dave",
+  "src": [
+   440,
+   554
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.416,
+   0.295
+  ],
+  "faceFrac": 0.12,
+  "season": 4,
+  "file": "S4 SteveDave.jpg"
+ },
+ "s4-steve-josh": {
+  "id": "s4-steve-josh",
+  "src": [
+   440,
+   550
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.547,
+   0.214
+  ],
+  "faceFrac": 0.131,
+  "season": 4,
+  "file": "S4 SteveJosh.jpg"
+ },
+ "s4-russell-cindy": {
+  "id": "s4-russell-cindy",
+  "src": [
+   440,
+   543
+  ],
+  "faces": 2,
+  "portrait": [
+   434,
+   542
+  ],
+  "focal": [
+   0.513,
+   0.338
+  ],
+  "faceFrac": 0.11,
+  "season": 4,
+  "file": "S4 RussellCindy.jpg"
+ },
+ "s4-amanda-chris": {
+  "id": "s4-amanda-chris",
+  "src": [
+   440,
+   543
+  ],
+  "faces": 2,
+  "portrait": [
+   434,
+   542
+  ],
+  "focal": [
+   0.494,
+   0.175
+  ],
+  "faceFrac": 0.078,
+  "season": 4,
+  "file": "S4 AmandaChris.jpg"
+ },
+ "s4-debra-steve": {
+  "id": "s4-debra-steve",
+  "src": [
+   440,
+   547
+  ],
+  "faces": 2,
+  "portrait": [
+   438,
+   548
+  ],
+  "focal": [
+   0.538,
+   0.164
+  ],
+  "faceFrac": 0.069,
+  "season": 4,
+  "file": "S4 DebraSteve.jpg"
+ },
+ "s6-kris-jon": {
+  "id": "s6-kris-jon",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.539,
+   0.33
+  ],
+  "faceFrac": 0.177,
+  "season": 6,
+  "file": "S6 KrisJon.jpg"
+ },
+ "s6-adam-rebecca": {
+  "id": "s6-adam-rebecca",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.451,
+   0.33
+  ],
+  "faceFrac": 0.148,
+  "season": 6,
+  "file": "S6 AdamRebecca.jpg"
+ },
+ "s6-hayden-aaron": {
+  "id": "s6-hayden-aaron",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.488,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 6,
+  "file": "S6 HaydenAaron.jpg"
+ },
+ "s6-lori-bolo": {
+  "id": "s6-lori-bolo",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.256
+  ],
+  "faceFrac": 0.125,
+  "season": 6,
+  "file": "S6 LoriBolo.jpg"
+ },
+ "s6-jonathan-victoria": {
+  "id": "s6-jonathan-victoria",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.515,
+   0.279
+  ],
+  "faceFrac": 0.134,
+  "season": 6,
+  "file": "S6 JonathanVictoria.jpg"
+ },
+ "s6-gus-hera": {
+  "id": "s6-gus-hera",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.529,
+   0.33
+  ],
+  "faceFrac": 0.161,
+  "season": 6,
+  "file": "S6 GusHera.jpg"
+ },
+ "s6-don-mary-jean": {
+  "id": "s6-don-mary-jean",
+  "src": [
+   1346,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.473,
+   0.319
+  ],
+  "faceFrac": 0.146,
+  "season": 6,
+  "file": "S6 DonMaryJean.jpg"
+ },
+ "s6-lena-kristy": {
+  "id": "s6-lena-kristy",
+  "src": [
+   1303,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.48,
+   0.285
+  ],
+  "faceFrac": 0.137,
+  "season": 6,
+  "file": "S6 LenaKristy.jpg"
+ },
+ "s6-meredith-maria": {
+  "id": "s6-meredith-maria",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.543,
+   0.33
+  ],
+  "faceFrac": 0.134,
+  "season": 6,
+  "file": "S6 MeredithMaria.jpg"
+ },
+ "s6-avi-joe": {
+  "id": "s6-avi-joe",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.293
+  ],
+  "faceFrac": 0.125,
+  "season": 6,
+  "file": "S6 AviJoe.jpg"
+ },
+ "s7-rob-amber": {
+  "id": "s7-rob-amber",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.422,
+   0.301
+  ],
+  "faceFrac": 0.134,
+  "season": 7,
+  "file": "S7 RobAmber.jpg"
+ },
+ "s7-ron-kelly": {
+  "id": "s7-ron-kelly",
+  "src": [
+   1405,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.43,
+   0.33
+  ],
+  "faceFrac": 0.14,
+  "season": 7,
+  "file": "S7 RonKelly.jpg"
+ },
+ "s7-meredith-gretchen": {
+  "id": "s7-meredith-gretchen",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.552,
+   0.33
+  ],
+  "faceFrac": 0.161,
+  "season": 7,
+  "file": "S7 MeredithGretchen.jpg"
+ },
+ "s7-lynn-alex": {
+  "id": "s7-lynn-alex",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.404,
+   0.257
+  ],
+  "faceFrac": 0.134,
+  "season": 7,
+  "file": "S7 LynnAlex.jpg"
+ },
+ "s7-brian-greg": {
+  "id": "s7-brian-greg",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.505,
+   0.33
+  ],
+  "faceFrac": 0.148,
+  "season": 7,
+  "file": "S7 BrianGreg.jpg"
+ },
+ "s7-ray-deana": {
+  "id": "s7-ray-deana",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.57,
+   0.33
+  ],
+  "faceFrac": 0.177,
+  "season": 7,
+  "file": "S7 RayDeana.jpg"
+ },
+ "s7-susan-patrick": {
+  "id": "s7-susan-patrick",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.474,
+   0.33
+  ],
+  "faceFrac": 0.161,
+  "season": 7,
+  "file": "S7 SusanPatrick.jpg"
+ },
+ "s7-debbie-bianca": {
+  "id": "s7-debbie-bianca",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.528,
+   0.33
+  ],
+  "faceFrac": 0.193,
+  "season": 7,
+  "file": "S7 DebbieBianca.jpg"
+ },
+ "s7-megan-heidi": {
+  "id": "s7-megan-heidi",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.541,
+   0.33
+  ],
+  "faceFrac": 0.161,
+  "season": 7,
+  "file": "S7 MeganHeidi.jpg"
+ },
+ "s7-ryan-chuck": {
+  "id": "s7-ryan-chuck",
+  "src": [
+   1334,
+   2048
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.54,
+   0.33
+  ],
+  "faceFrac": 0.161,
+  "season": 7,
+  "file": "S7 RyanChuck.jpg"
+ },
+ "s8-bransen-family": {
+  "id": "s8-bransen-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.512,
+   0.33
+  ],
+  "faceFrac": 0.068,
+  "season": 8,
+  "file": "S8 BransenFamily.jpg"
+ },
+ "s8-weaver-family": {
+  "id": "s8-weaver-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.479,
+   0.235
+  ],
+  "faceFrac": 0.069,
+  "season": 8,
+  "file": "S8 WeaverFamily.jpg"
+ },
+ "s8-godlewski-family": {
+  "id": "s8-godlewski-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.474,
+   0.33
+  ],
+  "faceFrac": 0.06,
+  "season": 8,
+  "file": "S8 GodlewskiFamily.jpg"
+ },
+ "s8-paolo-family": {
+  "id": "s8-paolo-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.491,
+   0.297
+  ],
+  "faceFrac": 0.072,
+  "season": 8,
+  "file": "S8 PaoloFamily.jpg"
+ },
+ "s8-gaghan-family": {
+  "id": "s8-gaghan-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.435,
+   0.319
+  ],
+  "faceFrac": 0.075,
+  "season": 8,
+  "file": "S8 GaghanFamily.jpg"
+ },
+ "s8-schroeder-family": {
+  "id": "s8-schroeder-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.497,
+   0.33
+  ],
+  "faceFrac": 0.063,
+  "season": 8,
+  "file": "S8 SchroederFamily.jpg"
+ },
+ "s8-aiello-family": {
+  "id": "s8-aiello-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.465,
+   0.33
+  ],
+  "faceFrac": 0.068,
+  "season": 8,
+  "file": "S8 AielloFamily.jpg"
+ },
+ "s8-rogers-family": {
+  "id": "s8-rogers-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.47,
+   0.33
+  ],
+  "faceFrac": 0.06,
+  "season": 8,
+  "file": "S8 RogersFamily.jpg"
+ },
+ "s8-black-family": {
+  "id": "s8-black-family",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 4,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.465,
+   0.33
+  ],
+  "faceFrac": 0.103,
+  "season": 8,
+  "file": "S8 BlackFamily.jpg"
+ },
+ "s9-eric-jeremy": {
+  "id": "s9-eric-jeremy",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.472,
+   0.274
+  ],
+  "faceFrac": 0.128,
+  "season": 9,
+  "file": "S9 EricJeremy.jpg"
+ },
+ "s9-ray-yolanda": {
+  "id": "s9-ray-yolanda",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.514,
+   0.263
+  ],
+  "faceFrac": 0.105,
+  "season": 9,
+  "file": "S9 RayYolanda.jpg"
+ },
+ "s9-joseph-monica": {
+  "id": "s9-joseph-monica",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.544,
+   0.245
+  ],
+  "faceFrac": 0.126,
+  "season": 9,
+  "file": "S9 JosephMonica.jpg"
+ },
+ "s9-fran-barry": {
+  "id": "s9-fran-barry",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.475,
+   0.315
+  ],
+  "faceFrac": 0.14,
+  "season": 9,
+  "file": "S9 FranBarry.jpg"
+ },
+ "s9-lake-michelle": {
+  "id": "s9-lake-michelle",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.481,
+   0.275
+  ],
+  "faceFrac": 0.114,
+  "season": 9,
+  "file": "S9 LakeMichelle.jpg"
+ },
+ "s9-dave-lori": {
+  "id": "s9-dave-lori",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.541,
+   0.256
+  ],
+  "faceFrac": 0.138,
+  "season": 9,
+  "file": "S9 DaveLori.jpg"
+ },
+ "s9-danielle-dani": {
+  "id": "s9-danielle-dani",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.525,
+   0.307
+  ],
+  "faceFrac": 0.126,
+  "season": 9,
+  "file": "S9 DanielleDani.jpg"
+ },
+ "s9-wanda-desiree": {
+  "id": "s9-wanda-desiree",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.474,
+   0.294
+  ],
+  "faceFrac": 0.116,
+  "season": 9,
+  "file": "S9 WandaDesiree.jpg"
+ },
+ "s9-lisa-joni": {
+  "id": "s9-lisa-joni",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.505,
+   0.301
+  ],
+  "faceFrac": 0.114,
+  "season": 9,
+  "file": "S9 LisaJoni.jpg"
+ },
+ "s9-john-scott": {
+  "id": "s9-john-scott",
+  "src": [
+   266,
+   400
+  ],
+  "faces": 2,
+  "portrait": [
+   266,
+   332
+  ],
+  "focal": [
+   0.477,
+   0.265
+  ],
+  "faceFrac": 0.128,
+  "season": 9,
+  "file": "S9 JohnScott.jpg"
+ },
+ "s10-rob-kimberly": {
+  "id": "s10-rob-kimberly",
+  "src": [
+   399,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   399,
+   499
+  ],
+  "focal": [
+   0.493,
+   0.215
+  ],
+  "faceFrac": 0.101,
+  "season": 10,
+  "file": "S10 RobKimberly.jpg"
+ },
+ "s10-lyn-karlyn": {
+  "id": "s10-lyn-karlyn",
+  "src": [
+   443,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.489,
+   0.154
+  ],
+  "faceFrac": 0.1,
+  "season": 10,
+  "file": "S10 LynKarlyn.jpg"
+ },
+ "s10-dustin-kandice": {
+  "id": "s10-dustin-kandice",
+  "src": [
+   407,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   407,
+   509
+  ],
+  "focal": [
+   0.458,
+   0.167
+  ],
+  "faceFrac": 0.09,
+  "season": 10,
+  "file": "S10 DustinKandice.jpg"
+ },
+ "s10-erwin-godwin": {
+  "id": "s10-erwin-godwin",
+  "src": [
+   446,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.501,
+   0.165
+  ],
+  "faceFrac": 0.119,
+  "season": 10,
+  "file": "S10 ErwinGodwin.jpg"
+ },
+ "s10-david-mary": {
+  "id": "s10-david-mary",
+  "src": [
+   425,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.506,
+   0.176
+  ],
+  "faceFrac": 0.104,
+  "season": 10,
+  "file": "S10 DavidMary.jpg"
+ },
+ "s10-peter-sarah": {
+  "id": "s10-peter-sarah",
+  "src": [
+   398,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   398,
+   498
+  ],
+  "focal": [
+   0.562,
+   0.229
+  ],
+  "faceFrac": 0.102,
+  "season": 10,
+  "file": "S10 PeterSarah.jpg"
+ },
+ "s10-tom-terry": {
+  "id": "s10-tom-terry",
+  "src": [
+   446,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.533,
+   0.185
+  ],
+  "faceFrac": 0.12,
+  "season": 10,
+  "file": "S10 TomTerry.jpg"
+ },
+ "s10-duke-lauren": {
+  "id": "s10-duke-lauren",
+  "src": [
+   386,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   386,
+   482
+  ],
+  "focal": [
+   0.495,
+   0.198
+  ],
+  "faceFrac": 0.105,
+  "season": 10,
+  "file": "S10 DukeLauren.jpg"
+ },
+ "s10-kellie-jamie": {
+  "id": "s10-kellie-jamie",
+  "src": [
+   419,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   419,
+   524
+  ],
+  "focal": [
+   0.463,
+   0.194
+  ],
+  "faceFrac": 0.126,
+  "season": 10,
+  "file": "S10 KellieJamie.jpg"
+ },
+ "s10-vipul-arti": {
+  "id": "s10-vipul-arti",
+  "src": [
+   442,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.501,
+   0.217
+  ],
+  "faceFrac": 0.118,
+  "season": 10,
+  "file": "S10 VipulArti.jpg"
+ },
+ "s10-bilal-sa-eed": {
+  "id": "s10-bilal-sa-eed",
+  "src": [
+   461,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.127
+  ],
+  "faceFrac": 0.11,
+  "season": 10,
+  "file": "S10 BilalSa'eed.jpg"
+ },
+ "s11-dustin-kandice": {
+  "id": "s11-dustin-kandice",
+  "src": [
+   389,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   389,
+   486
+  ],
+  "focal": [
+   0.434,
+   0.216
+  ],
+  "faceFrac": 0.135,
+  "season": 11,
+  "file": "S11 DustinKandice.jpg"
+ },
+ "s11-charla-mirna": {
+  "id": "s11-charla-mirna",
+  "src": [
+   424,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   424,
+   530
+  ],
+  "focal": [
+   0.443,
+   0.289
+  ],
+  "faceFrac": 0.103,
+  "season": 11,
+  "file": "S11 CharlaMirna.jpg"
+ },
+ "s11-oswald-danny": {
+  "id": "s11-oswald-danny",
+  "src": [
+   457,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   457,
+   571
+  ],
+  "focal": [
+   0.473,
+   0.161
+  ],
+  "faceFrac": 0.137,
+  "season": 11,
+  "file": "S11 OswaldDanny.jpg"
+ },
+ "s11-uchenna-joyce": {
+  "id": "s11-uchenna-joyce",
+  "src": [
+   440,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.497,
+   0.237
+  ],
+  "faceFrac": 0.132,
+  "season": 11,
+  "file": "S11 UchennaJoyce.jpg"
+ },
+ "s11-joe-bill": {
+  "id": "s11-joe-bill",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.537,
+   0.192
+  ],
+  "faceFrac": 0.151,
+  "season": 11,
+  "file": "S11 JoeBill.jpg"
+ },
+ "s11-teri-ian": {
+  "id": "s11-teri-ian",
+  "src": [
+   431,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   431,
+   539
+  ],
+  "focal": [
+   0.591,
+   0.208
+  ],
+  "faceFrac": 0.122,
+  "season": 11,
+  "file": "S11 TeriIan.jpg"
+ },
+ "s11-rob-amber": {
+  "id": "s11-rob-amber",
+  "src": [
+   714,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   714,
+   892
+  ],
+  "focal": [
+   0.492,
+   0.271
+  ],
+  "faceFrac": 0.166,
+  "season": 11,
+  "file": "S11 RobAmber.jpg"
+ },
+ "s11-david-mary": {
+  "id": "s11-david-mary",
+  "src": [
+   439,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   439,
+   549
+  ],
+  "focal": [
+   0.457,
+   0.399
+  ],
+  "faceFrac": 0.323,
+  "season": 11,
+  "file": "S11 DavidMary.jpg"
+ },
+ "s11-kevin-drew": {
+  "id": "s11-kevin-drew",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.486,
+   0.242
+  ],
+  "faceFrac": 0.15,
+  "season": 11,
+  "file": "S11 KevinDrew.jpg"
+ },
+ "s11-john-vito-jill": {
+  "id": "s11-john-vito-jill",
+  "src": [
+   399,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   399,
+   499
+  ],
+  "focal": [
+   0.462,
+   0.343
+  ],
+  "faceFrac": 0.207,
+  "season": 11,
+  "file": "S11 JohnVitoJill.jpg"
+ },
+ "s12-ron-christina": {
+  "id": "s12-ron-christina",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.498,
+   0.312
+  ],
+  "faceFrac": 0.203,
+  "season": 12,
+  "file": "S12 RonChristina.jpg"
+ },
+ "s12-nicolas-donald": {
+  "id": "s12-nicolas-donald",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.536,
+   0.39
+  ],
+  "faceFrac": 0.223,
+  "season": 12,
+  "file": "S12 NicolasDonald.jpg"
+ },
+ "s12-nathan-jennifer": {
+  "id": "s12-nathan-jennifer",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.543,
+   0.368
+  ],
+  "faceFrac": 0.155,
+  "season": 12,
+  "file": "S12 NathanJennifer.jpg"
+ },
+ "s12-kynt-vyxsin": {
+  "id": "s12-kynt-vyxsin",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.518,
+   0.313
+  ],
+  "faceFrac": 0.155,
+  "season": 12,
+  "file": "S12 KyntVyxsin.jpg"
+ },
+ "s12-azaria-hendekea": {
+  "id": "s12-azaria-hendekea",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.539,
+   0.338
+  ],
+  "faceFrac": 0.2,
+  "season": 12,
+  "file": "S12 AzariaHendekea.jpg"
+ },
+ "s12-shana-jennifer": {
+  "id": "s12-shana-jennifer",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.483,
+   0.33
+  ],
+  "faceFrac": 0.185,
+  "season": 12,
+  "file": "S12 ShanaJennifer.jpg"
+ },
+ "s12-lorena-jason": {
+  "id": "s12-lorena-jason",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.457,
+   0.352
+  ],
+  "faceFrac": 0.203,
+  "season": 12,
+  "file": "S12 LorenaJason.jpg"
+ },
+ "s12-marianna-julia": {
+  "id": "s12-marianna-julia",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.455,
+   0.33
+  ],
+  "faceFrac": 0.223,
+  "season": 12,
+  "file": "S12 MariannaJulia.jpg"
+ },
+ "s12-kate-pat": {
+  "id": "s12-kate-pat",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.545,
+   0.308
+  ],
+  "faceFrac": 0.186,
+  "season": 12,
+  "file": "S12 KatePat.jpg"
+ },
+ "s12-ari-staella": {
+  "id": "s12-ari-staella",
+  "src": [
+   260,
+   355
+  ],
+  "faces": 2,
+  "portrait": [
+   260,
+   325
+  ],
+  "focal": [
+   0.528,
+   0.312
+  ],
+  "faceFrac": 0.185,
+  "season": 12,
+  "file": "S12 AriStaella.jpg"
+ },
+ "s13-ken-tina": {
+  "id": "s13-ken-tina",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.441,
+   0.33
+  ],
+  "faceFrac": 0.115,
+  "season": 13,
+  "file": "S13 KenTina.jpg"
+ },
+ "s13-andrew-dan": {
+  "id": "s13-andrew-dan",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.521,
+   0.307
+  ],
+  "faceFrac": 0.166,
+  "season": 13,
+  "file": "S13 AndrewDan.jpg"
+ },
+ "s13-toni-dallas": {
+  "id": "s13-toni-dallas",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.571,
+   0.234
+  ],
+  "faceFrac": 0.088,
+  "season": 13,
+  "file": "S13 ToniDallas.jpg"
+ },
+ "s13-terence-sarah": {
+  "id": "s13-terence-sarah",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.46,
+   0.31
+  ],
+  "faceFrac": 0.18,
+  "season": 13,
+  "file": "S13 TerenceSarah.jpg"
+ },
+ "s13-kelly-christy": {
+  "id": "s13-kelly-christy",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.505,
+   0.268
+  ],
+  "faceFrac": 0.088,
+  "season": 13,
+  "file": "S13 KellyChristy.jpg"
+ },
+ "s13-aja-ty": {
+  "id": "s13-aja-ty",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.516,
+   0.33
+  ],
+  "faceFrac": 0.097,
+  "season": 13,
+  "file": "S13 AjaTy.jpg"
+ },
+ "s13-marisa-brooke": {
+  "id": "s13-marisa-brooke",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.372,
+   0.288
+  ],
+  "faceFrac": 0.105,
+  "season": 13,
+  "file": "S13 MarisaBrooke.jpg"
+ },
+ "s13-mark-bill": {
+  "id": "s13-mark-bill",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.434,
+   0.198
+  ],
+  "faceFrac": 0.107,
+  "season": 13,
+  "file": "S13 MarkBill.jpg"
+ },
+ "s13-anthony-stephanie": {
+  "id": "s13-anthony-stephanie",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.412,
+   0.33
+  ],
+  "faceFrac": 0.165,
+  "season": 13,
+  "file": "S13 AnthonyStephanie.jpg"
+ },
+ "s13-anita-arthur": {
+  "id": "s13-anita-arthur",
+  "src": [
+   418,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   418,
+   522
+  ],
+  "focal": [
+   0.456,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 13,
+  "file": "S13 AnitaArthur.jpg"
+ },
+ "s14-jaime-cara": {
+  "id": "s14-jaime-cara",
+  "src": [
+   683,
+   1026
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.538,
+   0.33
+  ],
+  "faceFrac": 0.132,
+  "season": 14,
+  "file": "S14 JaimeCara.jpg"
+ },
+ "s14-margie-luke": {
+  "id": "s14-margie-luke",
+  "src": [
+   683,
+   1026
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.529,
+   0.286
+  ],
+  "faceFrac": 0.132,
+  "season": 14,
+  "file": "S14 MargieLuke.jpg"
+ },
+ "s14-kisha-jen": {
+  "id": "s14-kisha-jen",
+  "src": [
+   683,
+   1026
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.449,
+   0.308
+  ],
+  "faceFrac": 0.145,
+  "season": 14,
+  "file": "S14 KishaJen.jpg"
+ },
+ "s14-mark-michael": {
+  "id": "s14-mark-michael",
+  "src": [
+   417,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   417,
+   521
+  ],
+  "focal": [
+   0.508,
+   0.33
+  ],
+  "faceFrac": 0.15,
+  "season": 14,
+  "file": "S14 MarkMichael.jpg"
+ },
+ "s14-mel-mike": {
+  "id": "s14-mel-mike",
+  "src": [
+   683,
+   1026
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.529,
+   0.293
+  ],
+  "faceFrac": 0.132,
+  "season": 14,
+  "file": "S14 MelMike.jpg"
+ },
+ "s14-christie-jodi": {
+  "id": "s14-christie-jodi",
+  "src": [
+   417,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   417,
+   521
+  ],
+  "focal": [
+   0.425,
+   0.33
+  ],
+  "faceFrac": 0.15,
+  "season": 14,
+  "file": "S14 ChristieJodi.jpg"
+ },
+ "s14-amanda-kris": {
+  "id": "s14-amanda-kris",
+  "src": [
+   683,
+   1026
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.433,
+   0.327
+  ],
+  "faceFrac": 0.173,
+  "season": 14,
+  "file": "S14 AmandaKris.jpg"
+ },
+ "s14-brad-victoria": {
+  "id": "s14-brad-victoria",
+  "src": [
+   417,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   417,
+   521
+  ],
+  "focal": [
+   0.543,
+   0.284
+  ],
+  "faceFrac": 0.127,
+  "season": 14,
+  "file": "S14 BradVictoria.jpg"
+ },
+ "s14-steve-linda": {
+  "id": "s14-steve-linda",
+  "src": [
+   417,
+   626
+  ],
+  "faces": 1,
+  "portrait": [
+   417,
+   521
+  ],
+  "focal": [
+   0.523,
+   0.201
+  ],
+  "faceFrac": 0.18,
+  "season": 14,
+  "file": "S14 SteveLinda.jpg"
+ },
+ "s14-preston-jennifer": {
+  "id": "s14-preston-jennifer",
+  "src": [
+   417,
+   626
+  ],
+  "faces": 2,
+  "portrait": [
+   417,
+   521
+  ],
+  "focal": [
+   0.453,
+   0.275
+  ],
+  "faceFrac": 0.116,
+  "season": 14,
+  "file": "S14 PrestonJennifer.jpg"
+ },
+ "s15-sam-dan": {
+  "id": "s15-sam-dan",
+  "src": [
+   400,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   400,
+   500
+  ],
+  "focal": [
+   0.479,
+   0.18
+  ],
+  "faceFrac": 0.092,
+  "season": 15,
+  "file": "S15 SamDan.jpg"
+ },
+ "s15-brian-ericka": {
+  "id": "s15-brian-ericka",
+  "src": [
+   400,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   400,
+   500
+  ],
+  "focal": [
+   0.503,
+   0.296
+  ],
+  "faceFrac": 0.13,
+  "season": 15,
+  "file": "S15 BrianEricka.jpg"
+ },
+ "s15-flight-time-big-easy": {
+  "id": "s15-flight-time-big-easy",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   662,
+   828
+  ],
+  "focal": [
+   0.5,
+   0.23
+  ],
+  "faceFrac": 0.125,
+  "season": 15,
+  "file": "S15 FlightTimeBigEasy.jpg"
+ },
+ "s15-gary-matt": {
+  "id": "s15-gary-matt",
+  "src": [
+   400,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   400,
+   500
+  ],
+  "focal": [
+   0.516,
+   0.21
+  ],
+  "faceFrac": 0.092,
+  "season": 15,
+  "file": "S15 GaryMatt.jpg"
+ },
+ "s15-maria-tiffany": {
+  "id": "s15-maria-tiffany",
+  "src": [
+   424,
+   637
+  ],
+  "faces": 2,
+  "portrait": [
+   424,
+   530
+  ],
+  "focal": [
+   0.529,
+   0.295
+  ],
+  "faceFrac": 0.147,
+  "season": 15,
+  "file": "S15 MariaTiffany.jpg"
+ },
+ "s15-mika-canaan": {
+  "id": "s15-mika-canaan",
+  "src": [
+   400,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   400,
+   500
+  ],
+  "focal": [
+   0.433,
+   0.271
+  ],
+  "faceFrac": 0.109,
+  "season": 15,
+  "file": "S15 MikaCanaan.jpg"
+ },
+ "s15-lance-keri": {
+  "id": "s15-lance-keri",
+  "src": [
+   400,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   400,
+   500
+  ],
+  "focal": [
+   0.544,
+   0.281
+  ],
+  "faceFrac": 0.093,
+  "season": 15,
+  "file": "S15 LanceKeri.jpg"
+ },
+ "s15-zev-justin": {
+  "id": "s15-zev-justin",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   602,
+   752
+  ],
+  "focal": [
+   0.5,
+   0.229
+  ],
+  "faceFrac": 0.125,
+  "season": 15,
+  "file": "S15 ZevJustin.jpg"
+ },
+ "s15-marcy-ron": {
+  "id": "s15-marcy-ron",
+  "src": [
+   424,
+   636
+  ],
+  "faces": 2,
+  "portrait": [
+   424,
+   530
+  ],
+  "focal": [
+   0.453,
+   0.249
+  ],
+  "faceFrac": 0.112,
+  "season": 15,
+  "file": "S15 MarcyRon.jpg"
+ },
+ "s15-garrett-jessica": {
+  "id": "s15-garrett-jessica",
+  "src": [
+   400,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   400,
+   500
+  ],
+  "focal": [
+   0.531,
+   0.229
+  ],
+  "faceFrac": 0.11,
+  "season": 15,
+  "file": "S15 GarrettJessica.jpg"
+ },
+ "s15-eric-lisa": {
+  "id": "s15-eric-lisa",
+  "src": [
+   399,
+   600
+  ],
+  "faces": 2,
+  "portrait": [
+   399,
+   499
+  ],
+  "focal": [
+   0.504,
+   0.275
+  ],
+  "faceFrac": 0.131,
+  "season": 15,
+  "file": "S15 EricLisa.jpg"
+ },
+ "s16-jet-cord": {
+  "id": "s16-jet-cord",
+  "src": [
+   691,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   461,
+   576
+  ],
+  "focal": [
+   0.5,
+   0.281
+  ],
+  "faceFrac": 0.125,
+  "season": 16,
+  "file": "S16 JetCord.jpg"
+ },
+ "s16-brent-caite": {
+  "id": "s16-brent-caite",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.486,
+   0.33
+  ],
+  "faceFrac": 0.157,
+  "season": 16,
+  "file": "S16 BrentCaite.jpg"
+ },
+ "s16-louie-michael": {
+  "id": "s16-louie-michael",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.447,
+   0.33
+  ],
+  "faceFrac": 0.091,
+  "season": 16,
+  "file": "S16 LouieMichael.jpg"
+ },
+ "s16-carol-brandy": {
+  "id": "s16-carol-brandy",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.497,
+   0.215
+  ],
+  "faceFrac": 0.094,
+  "season": 16,
+  "file": "S16 CarolBrandy.jpg"
+ },
+ "s16-steve-allie": {
+  "id": "s16-steve-allie",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.515,
+   0.215
+  ],
+  "faceFrac": 0.091,
+  "season": 16,
+  "file": "S16 SteveAllie.jpg"
+ },
+ "s16-jordan-jeff": {
+  "id": "s16-jordan-jeff",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.398,
+   0.229
+  ],
+  "faceFrac": 0.091,
+  "season": 16,
+  "file": "S16 JordanJeff.jpg"
+ },
+ "s16-joe-heidi": {
+  "id": "s16-joe-heidi",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.421,
+   0.228
+  ],
+  "faceFrac": 0.112,
+  "season": 16,
+  "file": "S16 JoeHeidi.jpg"
+ },
+ "s16-monique-shawne": {
+  "id": "s16-monique-shawne",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.493,
+   0.232
+  ],
+  "faceFrac": 0.084,
+  "season": 16,
+  "file": "S16 MoniqueShawne.jpg"
+ },
+ "s16-jody-shannon": {
+  "id": "s16-jody-shannon",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.503,
+   0.282
+  ],
+  "faceFrac": 0.132,
+  "season": 16,
+  "file": "S16 JodyShannon.jpg"
+ },
+ "s16-dana-adrian": {
+  "id": "s16-dana-adrian",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.52,
+   0.33
+  ],
+  "faceFrac": 0.144,
+  "season": 16,
+  "file": "S16 DanaAdrian.jpg"
+ },
+ "s18-flight-time-big-easy": {
+  "id": "s18-flight-time-big-easy",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.475,
+   0.228
+  ],
+  "faceFrac": 0.132,
+  "season": 18,
+  "file": "S18 FlightTimeBigEasy.jpg"
+ },
+ "s18-gary-mallory": {
+  "id": "s18-gary-mallory",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   499,
+   624
+  ],
+  "focal": [
+   0.5,
+   0.278
+  ],
+  "faceFrac": 0.125,
+  "season": 18,
+  "file": "S18 GaryMallory.jpg"
+ },
+ "s18-zev-justin": {
+  "id": "s18-zev-justin",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.243
+  ],
+  "faceFrac": 0.125,
+  "season": 18,
+  "file": "S18 ZevJustin.jpg"
+ },
+ "s18-kent-vyxsin": {
+  "id": "s18-kent-vyxsin",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.449,
+   0.287
+  ],
+  "faceFrac": 0.189,
+  "season": 18,
+  "file": "S18 KentVyxsin.jpg"
+ },
+ "s18-jet-cord": {
+  "id": "s18-jet-cord",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   602,
+   752
+  ],
+  "focal": [
+   0.5,
+   0.305
+  ],
+  "faceFrac": 0.125,
+  "season": 18,
+  "file": "S18 JetCord.jpg"
+ },
+ "s18-ron-christina": {
+  "id": "s18-ron-christina",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   659,
+   824
+  ],
+  "focal": [
+   0.5,
+   0.292
+  ],
+  "faceFrac": 0.125,
+  "season": 18,
+  "file": "S18 RonChristina.jpg"
+ },
+ "s18-margie-luke": {
+  "id": "s18-margie-luke",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.499,
+   0.269
+  ],
+  "faceFrac": 0.145,
+  "season": 18,
+  "file": "S18 MargieLuke.jpg"
+ },
+ "s18-jaime-cara": {
+  "id": "s18-jaime-cara",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.263
+  ],
+  "faceFrac": 0.125,
+  "season": 18,
+  "file": "S18 JaimeCara.jpg"
+ },
+ "s18-mel-mike": {
+  "id": "s18-mel-mike",
+  "src": [
+   666,
+   1000
+  ],
+  "faces": 2,
+  "portrait": [
+   666,
+   832
+  ],
+  "focal": [
+   0.496,
+   0.263
+  ],
+  "faceFrac": 0.148,
+  "season": 18,
+  "file": "S18 MelMike.jpg"
+ },
+ "s18-amanda-kris": {
+  "id": "s18-amanda-kris",
+  "src": [
+   683,
+   1024
+  ],
+  "faces": 2,
+  "portrait": [
+   683,
+   854
+  ],
+  "focal": [
+   0.456,
+   0.33
+  ],
+  "faceFrac": 0.131,
+  "season": 18,
+  "file": "S18 AmandaKris.jpg"
+ },
+ "s19-jeremy-sandy": {
+  "id": "s19-jeremy-sandy",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.53,
+   0.198
+  ],
+  "faceFrac": 0.119,
+  "season": 19,
+  "file": "S19 JeremySandy.jpg"
+ },
+ "s19-amani-marcus": {
+  "id": "s19-amani-marcus",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.203
+  ],
+  "faceFrac": 0.11,
+  "season": 19,
+  "file": "S19 AmaniMarcus.jpg"
+ },
+ "s19-andy-tommy": {
+  "id": "s19-andy-tommy",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.16
+  ],
+  "faceFrac": 0.092,
+  "season": 19,
+  "file": "S19 AndyTommy.jpg"
+ },
+ "s19-bill-cathi": {
+  "id": "s19-bill-cathi",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.191
+  ],
+  "faceFrac": 0.119,
+  "season": 19,
+  "file": "S19 BillCathi.jpg"
+ },
+ "s19-laurence-zac": {
+  "id": "s19-laurence-zac",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.491,
+   0.254
+  ],
+  "faceFrac": 0.197,
+  "season": 19,
+  "file": "S19 LaurenceZac.jpg"
+ },
+ "s19-justin-jennifer": {
+  "id": "s19-justin-jennifer",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.505,
+   0.286
+  ],
+  "faceFrac": 0.197,
+  "season": 19,
+  "file": "S19 JustinJennifer.jpg"
+ },
+ "s19-liz-marie": {
+  "id": "s19-liz-marie",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.159
+  ],
+  "faceFrac": 0.119,
+  "season": 19,
+  "file": "S19 LizMarie.jpg"
+ },
+ "s19-kaylani-lisa": {
+  "id": "s19-kaylani-lisa",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.481,
+   0.149
+  ],
+  "faceFrac": 0.11,
+  "season": 19,
+  "file": "S19 KaylaniLisa.jpg"
+ },
+ "s19-ethan-jenna": {
+  "id": "s19-ethan-jenna",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.547,
+   0.236
+  ],
+  "faceFrac": 0.136,
+  "season": 19,
+  "file": "S19 EthanJenna.jpg"
+ },
+ "s19-ron-bill": {
+  "id": "s19-ron-bill",
+  "src": [
+   458,
+   610
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.105
+  ],
+  "faceFrac": 0.092,
+  "season": 19,
+  "file": "S19 RonBill.jpg"
+ },
+ "s20-art-jj": {
+  "id": "s20-art-jj",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.5,
+   0.218
+  ],
+  "faceFrac": 0.125,
+  "season": 20,
+  "file": "S20 ArtJJ.jpg"
+ },
+ "s20-brendon-rachel": {
+  "id": "s20-brendon-rachel",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   460,
+   575
+  ],
+  "focal": [
+   0.5,
+   0.266
+  ],
+  "faceFrac": 0.125,
+  "season": 20,
+  "file": "S20 BrendonRachel.jpg"
+ },
+ "s20-vanessa-ralph": {
+  "id": "s20-vanessa-ralph",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.315
+  ],
+  "faceFrac": 0.12,
+  "season": 20,
+  "file": "S20 VanessaRalph.jpg"
+ },
+ "s20-bopper-mark": {
+  "id": "s20-bopper-mark",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.5,
+   0.227
+  ],
+  "faceFrac": 0.125,
+  "season": 20,
+  "file": "S20 BopperMark.jpg"
+ },
+ "s20-nary-jamie": {
+  "id": "s20-nary-jamie",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.23
+  ],
+  "faceFrac": 0.12,
+  "season": 20,
+  "file": "S20 NaryJamie.jpg"
+ },
+ "s20-joey-danny": {
+  "id": "s20-joey-danny",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.282
+  ],
+  "faceFrac": 0.119,
+  "season": 20,
+  "file": "S20 JoeyDanny.jpg"
+ },
+ "s20-kerri-stacy": {
+  "id": "s20-kerri-stacy",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.108,
+  "season": 20,
+  "file": "S20 KerriStacy.jpg"
+ },
+ "s20-elliot-andrew": {
+  "id": "s20-elliot-andrew",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   461,
+   576
+  ],
+  "focal": [
+   0.5,
+   0.192
+  ],
+  "faceFrac": 0.125,
+  "season": 20,
+  "file": "S20 ElliotAndrew.jpg"
+ },
+ "s20-dave-cherie": {
+  "id": "s20-dave-cherie",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.325
+  ],
+  "faceFrac": 0.12,
+  "season": 20,
+  "file": "S20 DaveCherie.jpg"
+ },
+ "s20-misa-maiya": {
+  "id": "s20-misa-maiya",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   460,
+   575
+  ],
+  "focal": [
+   0.5,
+   0.234
+  ],
+  "faceFrac": 0.125,
+  "season": 20,
+  "file": "S20 MisaMaiya.jpg"
+ },
+ "s21-jaymes-james": {
+  "id": "s21-jaymes-james",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.256
+  ],
+  "faceFrac": 0.118,
+  "season": 21,
+  "file": "S21 JaymesJames.jpg"
+ },
+ "s21-trey-lexi": {
+  "id": "s21-trey-lexi",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.295
+  ],
+  "faceFrac": 0.119,
+  "season": 21,
+  "file": "S21 TreyLexi.jpg"
+ },
+ "s21-natalie-nadiya": {
+  "id": "s21-natalie-nadiya",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.315
+  ],
+  "faceFrac": 0.119,
+  "season": 21,
+  "file": "S21 NatalieNadiya.jpg"
+ },
+ "s21-abbie-ryan": {
+  "id": "s21-abbie-ryan",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.098,
+  "season": 21,
+  "file": "S21 AbbieRyan.jpg"
+ },
+ "s21-james-abba": {
+  "id": "s21-james-abba",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.282
+  ],
+  "faceFrac": 0.119,
+  "season": 21,
+  "file": "S21 JamesAbba.jpg"
+ },
+ "s21-rob-kelley": {
+  "id": "s21-rob-kelley",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.11,
+  "season": 21,
+  "file": "S21 RobKelley.jpg"
+ },
+ "s21-gary-will": {
+  "id": "s21-gary-will",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.321
+  ],
+  "faceFrac": 0.119,
+  "season": 21,
+  "file": "S21 GaryWill.jpg"
+ },
+ "s21-caitlin-brittany": {
+  "id": "s21-caitlin-brittany",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.295
+  ],
+  "faceFrac": 0.12,
+  "season": 21,
+  "file": "S21 CaitlinBrittany.jpg"
+ },
+ "s21-amy-daniel": {
+  "id": "s21-amy-daniel",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.245
+  ],
+  "faceFrac": 0.109,
+  "season": 21,
+  "file": "S21 AmyDaniel.jpg"
+ },
+ "s21-rob-sheila": {
+  "id": "s21-rob-sheila",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.108,
+  "season": 21,
+  "file": "S21 RobSheila.jpg"
+ },
+ "s22-max-katie": {
+  "id": "s22-max-katie",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.475,
+   0.339
+  ],
+  "faceFrac": 0.26,
+  "season": 22,
+  "file": "S22 MaxKatie.png"
+ },
+ "s22-mona-beth": {
+  "id": "s22-mona-beth",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.303
+  ],
+  "faceFrac": 0.109,
+  "season": 22,
+  "file": "S22 MonaBeth.png"
+ },
+ "s22-caroline-jennifer": {
+  "id": "s22-caroline-jennifer",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.455,
+   0.331
+  ],
+  "faceFrac": 0.217,
+  "season": 22,
+  "file": "S22 CarolineJennifer.png"
+ },
+ "s22-joey-meghan": {
+  "id": "s22-joey-meghan",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.553,
+   0.33
+  ],
+  "faceFrac": 0.181,
+  "season": 22,
+  "file": "S22 JoeyMeghan.png"
+ },
+ "s22-chuck-wynona": {
+  "id": "s22-chuck-wynona",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.51,
+   0.332
+  ],
+  "faceFrac": 0.199,
+  "season": 22,
+  "file": "S22 ChuckWynona.png"
+ },
+ "s22-pam-winnie": {
+  "id": "s22-pam-winnie",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.477,
+   0.33
+  ],
+  "faceFrac": 0.239,
+  "season": 22,
+  "file": "S22 PamWinnie.png"
+ },
+ "s22-dave-connor": {
+  "id": "s22-dave-connor",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.263
+  ],
+  "faceFrac": 0.118,
+  "season": 22,
+  "file": "S22 DaveConnor.png"
+ },
+ "s22-jessica-john": {
+  "id": "s22-jessica-john",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.583,
+   0.41
+  ],
+  "faceFrac": 0.26,
+  "season": 22,
+  "file": "S22 JessicaJohn.png"
+ },
+ "s22-idries-jamil": {
+  "id": "s22-idries-jamil",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   550,
+   688
+  ],
+  "focal": [
+   0.5,
+   0.241
+  ],
+  "faceFrac": 0.125,
+  "season": 22,
+  "file": "S22 IdriesJamil.png"
+ },
+ "s22-matt-daniel": {
+  "id": "s22-matt-daniel",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.522,
+   0.211
+  ],
+  "faceFrac": 0.126,
+  "season": 22,
+  "file": "S22 MattDaniel.png"
+ },
+ "s23-tim-marie": {
+  "id": "s23-tim-marie",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.12,
+  "season": 23,
+  "file": "S23 TimMarie.jpg"
+ },
+ "s23-nicole-travis": {
+  "id": "s23-nicole-travis",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   457,
+   571
+  ],
+  "focal": [
+   0.5,
+   0.292
+  ],
+  "faceFrac": 0.125,
+  "season": 23,
+  "file": "S23 NicoleTravis.jpg"
+ },
+ "s23-leo-jamal": {
+  "id": "s23-leo-jamal",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.118,
+  "season": 23,
+  "file": "S23 LeoJamal.jpg"
+ },
+ "s23-ally-ashley": {
+  "id": "s23-ally-ashley",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.295
+  ],
+  "faceFrac": 0.12,
+  "season": 23,
+  "file": "S23 AllyAshley.jpg"
+ },
+ "s23-nicky-kim": {
+  "id": "s23-nicky-kim",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.109,
+  "season": 23,
+  "file": "S23 NickyKim.jpg"
+ },
+ "s23-tim-danny": {
+  "id": "s23-tim-danny",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.098,
+  "season": 23,
+  "file": "S23 TimDanny.jpg"
+ },
+ "s23-brandon-adam": {
+  "id": "s23-brandon-adam",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.11,
+  "season": 23,
+  "file": "S23 BrandonAdam.jpg"
+ },
+ "s23-chester-ephraim": {
+  "id": "s23-chester-ephraim",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.308
+  ],
+  "faceFrac": 0.12,
+  "season": 23,
+  "file": "S23 ChesterEphraim.jpg"
+ },
+ "s23-rowan-shane": {
+  "id": "s23-rowan-shane",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.302
+  ],
+  "faceFrac": 0.12,
+  "season": 23,
+  "file": "S23 RowanShane.jpg"
+ },
+ "s23-hoskote-naina": {
+  "id": "s23-hoskote-naina",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   461,
+   576
+  ],
+  "focal": [
+   0.5,
+   0.279
+  ],
+  "faceFrac": 0.125,
+  "season": 23,
+  "file": "S23 HoskoteNaina.jpg"
+ },
+ "s24-caroline-jennifer": {
+  "id": "s24-caroline-jennifer",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.285
+  ],
+  "faceFrac": 0.109,
+  "season": 24,
+  "file": "S24 CarolineJennifer.jpg"
+ },
+ "s24-brendon-rachel": {
+  "id": "s24-brendon-rachel",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.243
+  ],
+  "faceFrac": 0.119,
+  "season": 24,
+  "file": "S24 BrendonRachel.jpg"
+ },
+ "s24-leo-jamal": {
+  "id": "s24-leo-jamal",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.23
+  ],
+  "faceFrac": 0.118,
+  "season": 24,
+  "file": "S24 LeoJamal.jpg"
+ },
+ "s24-jet-cord": {
+  "id": "s24-jet-cord",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.23
+  ],
+  "faceFrac": 0.12,
+  "season": 24,
+  "file": "S24 JetCord.jpg"
+ },
+ "s24-flight-time-big-easy": {
+  "id": "s24-flight-time-big-easy",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.256
+  ],
+  "faceFrac": 0.119,
+  "season": 24,
+  "file": "S24 FlightTimeBigEasy.jpg"
+ },
+ "s24-jessica-john": {
+  "id": "s24-jessica-john",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.273
+  ],
+  "faceFrac": 0.108,
+  "season": 24,
+  "file": "S24 JessicaJohn.jpg"
+ },
+ "s24-margie-luke": {
+  "id": "s24-margie-luke",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.258
+  ],
+  "faceFrac": 0.109,
+  "season": 24,
+  "file": "S24 MargieLuke.jpg"
+ },
+ "s24-joey-meghan": {
+  "id": "s24-joey-meghan",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.237
+  ],
+  "faceFrac": 0.119,
+  "season": 24,
+  "file": "S24 JoeyMeghan.jpg"
+ },
+ "s24-mark-mallory": {
+  "id": "s24-mark-mallory",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   554,
+   692
+  ],
+  "focal": [
+   0.5,
+   0.268
+  ],
+  "faceFrac": 0.125,
+  "season": 24,
+  "file": "S24 MarkMallory.jpg"
+ },
+ "s24-natalie-nadiya": {
+  "id": "s24-natalie-nadiya",
+  "src": [
+   595,
+   893
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.276
+  ],
+  "faceFrac": 0.119,
+  "season": 24,
+  "file": "S24 NatalieNadiya.jpg"
+ },
+ "s25-misti-jim": {
+  "id": "s25-misti-jim",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.491,
+   0.201
+  ],
+  "faceFrac": 0.091,
+  "season": 25,
+  "file": "S25 MistiJim.jpg"
+ },
+ "s25-adam-bethany": {
+  "id": "s25-adam-bethany",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.497,
+   0.18
+  ],
+  "faceFrac": 0.094,
+  "season": 25,
+  "file": "S25 AdamBethany.jpg"
+ },
+ "s25-brooke-robbie": {
+  "id": "s25-brooke-robbie",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.434,
+   0.299
+  ],
+  "faceFrac": 0.077,
+  "season": 25,
+  "file": "S25 BrookeRobbie.jpg"
+ },
+ "s25-kym-alli": {
+  "id": "s25-kym-alli",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.465,
+   0.235
+  ],
+  "faceFrac": 0.092,
+  "season": 25,
+  "file": "S25 KymAlli.jpg"
+ },
+ "s25-tim-te-jay": {
+  "id": "s25-tim-te-jay",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.45,
+   0.285
+  ],
+  "faceFrac": 0.101,
+  "season": 25,
+  "file": "S25 TimTeJay.jpg"
+ },
+ "s25-shelley-nici": {
+  "id": "s25-shelley-nici",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.509,
+   0.274
+  ],
+  "faceFrac": 0.092,
+  "season": 25,
+  "file": "S25 ShelleyNici.jpg"
+ },
+ "s25-keith-whitney": {
+  "id": "s25-keith-whitney",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.578,
+   0.265
+  ],
+  "faceFrac": 0.084,
+  "season": 25,
+  "file": "S25 KeithWhitney.jpg"
+ },
+ "s25-michael-scott": {
+  "id": "s25-michael-scott",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.447,
+   0.29
+  ],
+  "faceFrac": 0.092,
+  "season": 25,
+  "file": "S25 MichaelScott.jpg"
+ },
+ "s25-dennis-isabelle": {
+  "id": "s25-dennis-isabelle",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.497,
+   0.252
+  ],
+  "faceFrac": 0.085,
+  "season": 25,
+  "file": "S25 DennisIsabelle.jpg"
+ },
+ "s25-lisa-michelle": {
+  "id": "s25-lisa-michelle",
+  "src": [
+   333,
+   500
+  ],
+  "faces": 2,
+  "portrait": [
+   333,
+   416
+  ],
+  "focal": [
+   0.444,
+   0.274
+  ],
+  "faceFrac": 0.077,
+  "season": 25,
+  "file": "S25 LisaMichelle.jpg"
+ },
+ "s26-jelani-jenny": {
+  "id": "s26-jelani-jenny",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   554,
+   692
+  ],
+  "focal": [
+   0.493,
+   0.224
+  ],
+  "faceFrac": 0.125,
+  "season": 26,
+  "file": "S26 JelaniJenny.jpg"
+ },
+ "s26-hayley-blair": {
+  "id": "s26-hayley-blair",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   550,
+   688
+  ],
+  "focal": [
+   0.5,
+   0.27
+  ],
+  "faceFrac": 0.125,
+  "season": 26,
+  "file": "S26 HayleyBlair.jpg"
+ },
+ "s26-mike-rochelle": {
+  "id": "s26-mike-rochelle",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.237
+  ],
+  "faceFrac": 0.119,
+  "season": 26,
+  "file": "S26 MikeRochelle.jpg"
+ },
+ "s26-matt-ashley": {
+  "id": "s26-matt-ashley",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.118,
+  "season": 26,
+  "file": "S26 MattAshley.jpg"
+ },
+ "s26-aly-steve": {
+  "id": "s26-aly-steve",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   460,
+   575
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 26,
+  "file": "S26 AlySteve.jpg"
+ },
+ "s26-jeff-jackie": {
+  "id": "s26-jeff-jackie",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   509,
+   636
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 26,
+  "file": "S26 JeffJackie.jpg"
+ },
+ "s26-bergen-kurt": {
+  "id": "s26-bergen-kurt",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   550,
+   688
+  ],
+  "focal": [
+   0.459,
+   0.253
+  ],
+  "faceFrac": 0.125,
+  "season": 26,
+  "file": "S26 BergenKurt.jpg"
+ },
+ "s26-harley-jonathan": {
+  "id": "s26-harley-jonathan",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   461,
+   576
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 26,
+  "file": "S26 HarleyJonathan.jpg"
+ },
+ "s26-libby-cj": {
+  "id": "s26-libby-cj",
+  "src": [
+   452,
+   678
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.503,
+   0.269
+  ],
+  "faceFrac": 0.118,
+  "season": 26,
+  "file": "S26 LibbyCJ.jpg"
+ },
+ "s26-jeff-lyda": {
+  "id": "s26-jeff-lyda",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.272
+  ],
+  "faceFrac": 0.108,
+  "season": 26,
+  "file": "S26 JeffLyda.jpg"
+ },
+ "s27-justin-diana": {
+  "id": "s27-justin-diana",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.5,
+   0.271
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 JustinDiana.jpg"
+ },
+ "s27-logan-chris": {
+  "id": "s27-logan-chris",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   499,
+   624
+  ],
+  "focal": [
+   0.5,
+   0.196
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 LoganChris.jpg"
+ },
+ "s27-tiffany-krista": {
+  "id": "s27-tiffany-krista",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   502,
+   628
+  ],
+  "focal": [
+   0.5,
+   0.201
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 TiffanyKrista.jpg"
+ },
+ "s27-denise-james-earl": {
+  "id": "s27-denise-james-earl",
+  "src": [
+   596,
+   822
+  ],
+  "faces": 2,
+  "portrait": [
+   460,
+   575
+  ],
+  "focal": [
+   0.5,
+   0.181
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 DeniseJamesEarl.jpg"
+ },
+ "s27-tanner-josh": {
+  "id": "s27-tanner-josh",
+  "src": [
+   596,
+   895
+  ],
+  "faces": 2,
+  "portrait": [
+   458,
+   572
+  ],
+  "focal": [
+   0.5,
+   0.179
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 TannerJosh.jpg"
+ },
+ "s27-cindy-rick": {
+  "id": "s27-cindy-rick",
+  "src": [
+   596,
+   818
+  ],
+  "faces": 2,
+  "portrait": [
+   596,
+   745
+  ],
+  "focal": [
+   0.522,
+   0.169
+  ],
+  "faceFrac": 0.126,
+  "season": 27,
+  "file": "S27 CindyRick.jpg"
+ },
+ "s27-jazmine-danielle": {
+  "id": "s27-jazmine-danielle",
+  "src": [
+   596,
+   894
+  ],
+  "faces": 2,
+  "portrait": [
+   506,
+   632
+  ],
+  "focal": [
+   0.5,
+   0.275
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 JazmineDanielle.jpg"
+ },
+ "s27-ernest-jin": {
+  "id": "s27-ernest-jin",
+  "src": [
+   596,
+   845
+  ],
+  "faces": 2,
+  "portrait": [
+   550,
+   688
+  ],
+  "focal": [
+   0.5,
+   0.189
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 ErnestJin.jpg"
+ },
+ "s27-alex-adam": {
+  "id": "s27-alex-adam",
+  "src": [
+   596,
+   757
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.178
+  ],
+  "faceFrac": 0.118,
+  "season": 27,
+  "file": "S27 AlexAdam.jpg"
+ },
+ "s27-kelly-shevonne": {
+  "id": "s27-kelly-shevonne",
+  "src": [
+   596,
+   895
+  ],
+  "faces": 2,
+  "portrait": [
+   503,
+   629
+  ],
+  "focal": [
+   0.5,
+   0.167
+  ],
+  "faceFrac": 0.125,
+  "season": 27,
+  "file": "S27 KellyShevonne.jpg"
+ },
+ "s28-sheri-cole": {
+  "id": "s28-sheri-cole",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.408
+  ],
+  "faceFrac": 0.279,
+  "season": 28,
+  "file": "S28 SheriCole.jpg"
+ },
+ "s28-tyler-korey": {
+  "id": "s28-tyler-korey",
+  "src": [
+   532,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.411
+  ],
+  "faceFrac": 0.303,
+  "season": 28,
+  "file": "S28 TylerKorey.jpg"
+ },
+ "s28-burnie-ashley": {
+  "id": "s28-burnie-ashley",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.363
+  ],
+  "faceFrac": 0.278,
+  "season": 28,
+  "file": "S28 BurnieAshley.jpg"
+ },
+ "s28-brodie-kurt": {
+  "id": "s28-brodie-kurt",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   424,
+   530
+  ],
+  "focal": [
+   0.5,
+   0.377
+  ],
+  "faceFrac": 0.278,
+  "season": 28,
+  "file": "S28 BrodieKurt.jpg"
+ },
+ "s28-zach-rachel": {
+  "id": "s28-zach-rachel",
+  "src": [
+   530,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.377
+  ],
+  "faceFrac": 0.278,
+  "season": 28,
+  "file": "S28 ZachRachel.jpg"
+ },
+ "s28-scott-blair": {
+  "id": "s28-scott-blair",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.344
+  ],
+  "faceFrac": 0.279,
+  "season": 28,
+  "file": "S28 ScottBlair.jpg"
+ },
+ "s28-erin-joslyn": {
+  "id": "s28-erin-joslyn",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.427
+  ],
+  "faceFrac": 0.254,
+  "season": 28,
+  "file": "S28 ErinJoslyn.jpg"
+ },
+ "s28-brittany-jessica": {
+  "id": "s28-brittany-jessica",
+  "src": [
+   530,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.371
+  ],
+  "faceFrac": 0.254,
+  "season": 28,
+  "file": "S28 BrittanyJessica.jpg"
+ },
+ "s28-darius-cameron": {
+  "id": "s28-darius-cameron",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   425,
+   531
+  ],
+  "focal": [
+   0.5,
+   0.378
+  ],
+  "faceFrac": 0.304,
+  "season": 28,
+  "file": "S28 DariusCameron.jpg"
+ },
+ "s28-marty-hagan": {
+  "id": "s28-marty-hagan",
+  "src": [
+   531,
+   531
+  ],
+  "faces": 2,
+  "portrait": [
+   424,
+   530
+  ],
+  "focal": [
+   0.5,
+   0.399
+  ],
+  "faceFrac": 0.253,
+  "season": 28,
+  "file": "S28 MartyHagan.jpg"
+ },
+ "s29-tara-joey": {
+  "id": "s29-tara-joey",
+  "src": [
+   800,
+   1056
+  ],
+  "faces": 2,
+  "portrait": [
+   787,
+   984
+  ],
+  "focal": [
+   0.426,
+   0.245
+  ],
+  "faceFrac": 0.125,
+  "season": 29,
+  "file": "S29 TaraJoey.jpg"
+ },
+ "s29-london-logan": {
+  "id": "s29-london-logan",
+  "src": [
+   800,
+   1108
+  ],
+  "faces": 2,
+  "portrait": [
+   787,
+   984
+  ],
+  "focal": [
+   0.395,
+   0.256
+  ],
+  "faceFrac": 0.125,
+  "season": 29,
+  "file": "S29 LondonLogan.jpg"
+ },
+ "s29-matt-redmond": {
+  "id": "s29-matt-redmond",
+  "src": [
+   800,
+   1078
+  ],
+  "faces": 2,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.451,
+   0.189
+  ],
+  "faceFrac": 0.138,
+  "season": 29,
+  "file": "S29 MattRedmond.jpg"
+ },
+ "s29-becca-floyd": {
+  "id": "s29-becca-floyd",
+  "src": [
+   800,
+   1056
+  ],
+  "faces": 2,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.483,
+   0.189
+  ],
+  "faceFrac": 0.138,
+  "season": 29,
+  "file": "S29 BeccaFloyd.jpg"
+ },
+ "s29-liz-michael": {
+  "id": "s29-liz-michael",
+  "src": [
+   800,
+   1045
+  ],
+  "faces": 1,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.654,
+   0.345
+  ],
+  "faceFrac": 0.134,
+  "season": 29,
+  "file": "S29 LizMichael.jpg"
+ },
+ "s29-vanck-ashton": {
+  "id": "s29-vanck-ashton",
+  "src": [
+   800,
+   1082
+  ],
+  "faces": 2,
+  "portrait": [
+   791,
+   989
+  ],
+  "focal": [
+   0.5,
+   0.221
+  ],
+  "faceFrac": 0.125,
+  "season": 29,
+  "file": "S29 VanckAshton.jpg"
+ },
+ "s29-shamir-sara": {
+  "id": "s29-shamir-sara",
+  "src": [
+   800,
+   1045
+  ],
+  "faces": 2,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.533,
+   0.227
+  ],
+  "faceFrac": 0.134,
+  "season": 29,
+  "file": "S29 ShamirSara.jpg"
+ },
+ "s29-seth-olive": {
+  "id": "s29-seth-olive",
+  "src": [
+   800,
+   1141
+  ],
+  "faces": 2,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.524,
+   0.271
+  ],
+  "faceFrac": 0.135,
+  "season": 29,
+  "file": "S29 SethOlive.jpg"
+ },
+ "s29-jessie-francesca": {
+  "id": "s29-jessie-francesca",
+  "src": [
+   800,
+   1082
+  ],
+  "faces": 2,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.561,
+   0.279
+  ],
+  "faceFrac": 0.135,
+  "season": 29,
+  "file": "S29 JessieFrancesca.jpg"
+ },
+ "s29-kevin-jenn": {
+  "id": "s29-kevin-jenn",
+  "src": [
+   800,
+   1082
+  ],
+  "faces": 2,
+  "portrait": [
+   800,
+   1000
+  ],
+  "focal": [
+   0.542,
+   0.204
+  ],
+  "faceFrac": 0.135,
+  "season": 29,
+  "file": "S29 KevinJenn.jpg"
+ },
+ "s30-henry-evan": {
+  "id": "s30-henry-evan",
+  "src": [
+   721,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   502,
+   628
+  ],
+  "focal": [
+   0.5,
+   0.29
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 HenryEvan.jpg"
+ },
+ "s30-kristi-jen": {
+  "id": "s30-kristi-jen",
+  "src": [
+   719,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.328
+  ],
+  "faceFrac": 0.118,
+  "season": 30,
+  "file": "S30 KristiJen.jpg"
+ },
+ "s30-alex-conor": {
+  "id": "s30-alex-conor",
+  "src": [
+   718,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   499,
+   624
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 AlexConor.jpg"
+ },
+ "s30-lucas-brittany": {
+  "id": "s30-lucas-brittany",
+  "src": [
+   720,
+   1079
+  ],
+  "faces": 2,
+  "portrait": [
+   499,
+   624
+  ],
+  "focal": [
+   0.5,
+   0.306
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 LucasBrittany.jpg"
+ },
+ "s30-eric-daniel": {
+  "id": "s30-eric-daniel",
+  "src": [
+   718,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   602,
+   752
+  ],
+  "focal": [
+   0.5,
+   0.25
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 EricDaniel.jpg"
+ },
+ "s30-trevor-chris": {
+  "id": "s30-trevor-chris",
+  "src": [
+   717,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   461,
+   576
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 TrevorChris.jpg"
+ },
+ "s30-joey-tim": {
+  "id": "s30-joey-tim",
+  "src": [
+   721,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   499,
+   624
+  ],
+  "focal": [
+   0.5,
+   0.299
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 JoeyTim.jpg"
+ },
+ "s30-cedric-shawn": {
+  "id": "s30-cedric-shawn",
+  "src": [
+   722,
+   1080
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.119,
+  "season": 30,
+  "file": "S30 CedricShawn.jpg"
+ },
+ "s30-april-sarah": {
+  "id": "s30-april-sarah",
+  "src": [
+   720,
+   1079
+  ],
+  "faces": 2,
+  "portrait": [
+   440,
+   550
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.118,
+  "season": 30,
+  "file": "S30 AprilSarah.jpg"
+ },
+ "s30-dessie-kayla": {
+  "id": "s30-dessie-kayla",
+  "src": [
+   721,
+   1079
+  ],
+  "faces": 2,
+  "portrait": [
+   464,
+   580
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 30,
+  "file": "S30 DessieKayla.jpg"
+ },
+ "s31-tyler-korey": {
+  "id": "s31-tyler-korey",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.236
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 TylerKorey.jpg"
+ },
+ "s31-leo-jamal": {
+  "id": "s31-leo-jamal",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   723,
+   904
+  ],
+  "focal": [
+   0.5,
+   0.243
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 LeoJamal.jpg"
+ },
+ "s31-nicole-victor": {
+  "id": "s31-nicole-victor",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   659,
+   824
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 NicoleVictor.jpg"
+ },
+ "s31-becca-floyd": {
+  "id": "s31-becca-floyd",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   717,
+   896
+  ],
+  "focal": [
+   0.487,
+   0.28
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 BeccaFloyd.jpg"
+ },
+ "s31-chris-bret": {
+  "id": "s31-chris-bret",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   662,
+   828
+  ],
+  "focal": [
+   0.5,
+   0.199
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 ChrisBret.jpg"
+ },
+ "s31-rachel-elissa": {
+  "id": "s31-rachel-elissa",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   602,
+   752
+  ],
+  "focal": [
+   0.5,
+   0.257
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 RachelElissa.jpg"
+ },
+ "s31-janelle-britney": {
+  "id": "s31-janelle-britney",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.25
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 JanelleBritney.jpg"
+ },
+ "s31-corinne-eliza": {
+  "id": "s31-corinne-eliza",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.257
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 CorinneEliza.jpg"
+ },
+ "s31-rupert-laura": {
+  "id": "s31-rupert-laura",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   794,
+   992
+  ],
+  "focal": [
+   0.522,
+   0.29
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 RupertLaura.jpg"
+ },
+ "s31-art-jj": {
+  "id": "s31-art-jj",
+  "src": [
+   800,
+   1200
+  ],
+  "faces": 2,
+  "portrait": [
+   662,
+   828
+  ],
+  "focal": [
+   0.5,
+   0.203
+  ],
+  "faceFrac": 0.125,
+  "season": 31,
+  "file": "S31 ArtJJ.jpg"
+ },
+ "s32-hung-chee": {
+  "id": "s32-hung-chee",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   1000,
+   1250
+  ],
+  "focal": [
+   0.503,
+   0.33
+  ],
+  "faceFrac": 0.13,
+  "season": 32,
+  "file": "S32 HungChee.jpg"
+ },
+ "s32-riley-maddison": {
+  "id": "s32-riley-maddison",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   787,
+   984
+  ],
+  "focal": [
+   0.5,
+   0.24
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 RileyMaddison.jpg"
+ },
+ "s32-deangelo-gary": {
+  "id": "s32-deangelo-gary",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   864,
+   1080
+  ],
+  "focal": [
+   0.5,
+   0.292
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 DeAngeloGary.jpg"
+ },
+ "s32-eswar-aparna": {
+  "id": "s32-eswar-aparna",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   717,
+   896
+  ],
+  "focal": [
+   0.5,
+   0.328
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 EswarAparna.jpg"
+ },
+ "s32-kaylynn-haley": {
+  "id": "s32-kaylynn-haley",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   717,
+   896
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 KaylynnHaley.jpg"
+ },
+ "s32-leo-alana": {
+  "id": "s32-leo-alana",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   720,
+   900
+  ],
+  "focal": [
+   0.5,
+   0.326
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 LeoAlana.jpg"
+ },
+ "s32-michelle-victoria": {
+  "id": "s32-michelle-victoria",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   720,
+   900
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 MichelleVictoria.jpg"
+ },
+ "s32-jerry-frank": {
+  "id": "s32-jerry-frank",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   864,
+   1080
+  ],
+  "focal": [
+   0.5,
+   0.299
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 JerryFrank.jpg"
+ },
+ "s32-kellie-lavonne": {
+  "id": "s32-kellie-lavonne",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   602,
+   752
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 KellieLaVonne.jpg"
+ },
+ "s32-nathan-cody": {
+  "id": "s32-nathan-cody",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   659,
+   824
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 32,
+  "file": "S32 NathanCody.jpg"
+ },
+ "s33-raquel-cayla": {
+  "id": "s33-raquel-cayla",
+  "src": [
+   1200,
+   1800
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.5,
+   0.176
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 RaquelCayla.jpg"
+ },
+ "s33-ryan-dusty": {
+  "id": "s33-ryan-dusty",
+  "src": [
+   1200,
+   1800
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.487,
+   0.19
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 RyanDusty.jpg"
+ },
+ "s33-arun-natalia": {
+  "id": "s33-arun-natalia",
+  "src": [
+   1200,
+   1800
+  ],
+  "faces": 2,
+  "portrait": [
+   832,
+   1040
+  ],
+  "focal": [
+   0.5,
+   0.272
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 ArunNatalia.jpg"
+ },
+ "s33-lulu-lala": {
+  "id": "s33-lulu-lala",
+  "src": [
+   1400,
+   1772
+  ],
+  "faces": 2,
+  "portrait": [
+   999,
+   1249
+  ],
+  "focal": [
+   0.5,
+   0.176
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 LuluLala.jpg"
+ },
+ "s33-akbar-sheri": {
+  "id": "s33-akbar-sheri",
+  "src": [
+   1400,
+   1974
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.23
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 AkbarSheri.jpg"
+ },
+ "s33-michael-moe": {
+  "id": "s33-michael-moe",
+  "src": [
+   1200,
+   1800
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.587,
+   0.26
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 MichaelMoe.jpg"
+ },
+ "s33-anthony-spencer": {
+  "id": "s33-anthony-spencer",
+  "src": [
+   1200,
+   1727
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.5,
+   0.183
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 AnthonySpencer.jpg"
+ },
+ "s33-connie-sam": {
+  "id": "s33-connie-sam",
+  "src": [
+   1200,
+   1818
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.545,
+   0.238
+  ],
+  "faceFrac": 0.125,
+  "season": 33,
+  "file": "S33 ConnieSam.jpg"
+ },
+ "s33-caro-ray": {
+  "id": "s33-caro-ray",
+  "src": [
+   1399,
+   1983
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.44,
+   0.213
+  ],
+  "faceFrac": 0.13,
+  "season": 33,
+  "file": "S33 CaroRay.jpg"
+ },
+ "s33-taylor-isaiah": {
+  "id": "s33-taylor-isaiah",
+  "src": [
+   1399,
+   1983
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.655,
+   0.157
+  ],
+  "faceFrac": 0.141,
+  "season": 33,
+  "file": "S33 TaylorIsaiah.jpg"
+ },
+ "s34-emily-molly": {
+  "id": "s34-emily-molly",
+  "src": [
+   1372,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.163
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 EmilyMolly.jpg"
+ },
+ "s34-luis-michelle": {
+  "id": "s34-luis-michelle",
+  "src": [
+   1428,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.5,
+   0.252
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 LuisMichelle.jpg"
+ },
+ "s34-aubrey-david": {
+  "id": "s34-aubrey-david",
+  "src": [
+   1586,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   995,
+   1244
+  ],
+  "focal": [
+   0.5,
+   0.239
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 AubreyDavid.jpg"
+ },
+ "s34-marcus-michael": {
+  "id": "s34-marcus-michael",
+  "src": [
+   1430,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.558,
+   0.17
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 MarcusMichael.jpg"
+ },
+ "s34-quinton-mattie": {
+  "id": "s34-quinton-mattie",
+  "src": [
+   1367,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.538,
+   0.222
+  ],
+  "faceFrac": 0.157,
+  "season": 34,
+  "file": "S34 QuintonMattie.jpg"
+ },
+ "s34-glenda-lumumba": {
+  "id": "s34-glenda-lumumba",
+  "src": [
+   1448,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.204
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 GlendaLumumba.jpg"
+ },
+ "s34-abby-will": {
+  "id": "s34-abby-will",
+  "src": [
+   1395,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   995,
+   1244
+  ],
+  "focal": [
+   0.5,
+   0.218
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 AbbyWill.jpg"
+ },
+ "s34-linton-sharik": {
+  "id": "s34-linton-sharik",
+  "src": [
+   1436,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.526,
+   0.196
+  ],
+  "faceFrac": 0.137,
+  "season": 34,
+  "file": "S34 LintonSharik.jpg"
+ },
+ "s34-rich-dom": {
+  "id": "s34-rich-dom",
+  "src": [
+   1411,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.458,
+   0.222
+  ],
+  "faceFrac": 0.14,
+  "season": 34,
+  "file": "S34 RichDom.jpg"
+ },
+ "s34-tim-rex": {
+  "id": "s34-tim-rex",
+  "src": [
+   1578,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   995,
+   1244
+  ],
+  "focal": [
+   0.5,
+   0.197
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 TimRex.jpg"
+ },
+ "s34-aastha-nina": {
+  "id": "s34-aastha-nina",
+  "src": [
+   1419,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.187
+  ],
+  "faceFrac": 0.125,
+  "season": 34,
+  "file": "S34 AasthaNina.jpg"
+ },
+ "s35-joel-garrett": {
+  "id": "s35-joel-garrett",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.172
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 JoelGarrett.jpg"
+ },
+ "s35-rob-corey": {
+  "id": "s35-rob-corey",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.498,
+   0.192
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 RobCorey.jpg"
+ },
+ "s35-steve-anna-leigh": {
+  "id": "s35-steve-anna-leigh",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.5,
+   0.293
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 SteveAnnaLeigh.jpg"
+ },
+ "s35-todd-ashlie": {
+  "id": "s35-todd-ashlie",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.501,
+   0.246
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 ToddAshlie.jpg"
+ },
+ "s35-robbin-chelsea": {
+  "id": "s35-robbin-chelsea",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.469,
+   0.227
+  ],
+  "faceFrac": 0.134,
+  "season": 35,
+  "file": "S35 RobbinChelsea.jpg"
+ },
+ "s35-morgan-lena": {
+  "id": "s35-morgan-lena",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.135
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 MorganLena.jpg"
+ },
+ "s35-andrea-malaina": {
+  "id": "s35-andrea-malaina",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.195
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 AndreaMalaina.jpg"
+ },
+ "s35-liam-yeremi": {
+  "id": "s35-liam-yeremi",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   995,
+   1244
+  ],
+  "focal": [
+   0.5,
+   0.232
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 LiamYeremi.jpg"
+ },
+ "s35-joe-ian": {
+  "id": "s35-joe-ian",
+  "src": [
+   1334,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.515,
+   0.182
+  ],
+  "faceFrac": 0.134,
+  "season": 35,
+  "file": "S35 JoeIan.jpg"
+ },
+ "s35-jocelyn-victor": {
+  "id": "s35-jocelyn-victor",
+  "src": [
+   1334,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.447,
+   0.26
+  ],
+  "faceFrac": 0.148,
+  "season": 35,
+  "file": "S35 JocelynVictor.jpg"
+ },
+ "s35-elizabeth-iliana": {
+  "id": "s35-elizabeth-iliana",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.236
+  ],
+  "faceFrac": 0.125,
+  "season": 35,
+  "file": "S35 ElizabethIliana.jpg"
+ },
+ "s35-alexandra-sheridan": {
+  "id": "s35-alexandra-sheridan",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.515,
+   0.212
+  ],
+  "faceFrac": 0.134,
+  "season": 35,
+  "file": "S35 AlexandraSheridan.jpg"
+ },
+ "s36-juan-shane": {
+  "id": "s36-juan-shane",
+  "src": [
+   900,
+   1360
+  ],
+  "faces": 2,
+  "portrait": [
+   723,
+   904
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 JuanShane.jpg"
+ },
+ "s36-rod-leticia": {
+  "id": "s36-rod-leticia",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   599,
+   749
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 RodLeticia.jpg"
+ },
+ "s36-amber-vinny": {
+  "id": "s36-amber-vinny",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   1000,
+   1250
+  ],
+  "focal": [
+   0.502,
+   0.309
+  ],
+  "faceFrac": 0.142,
+  "season": 36,
+  "file": "S36 AmberVinny.jpg"
+ },
+ "s36-yvonne-melissa": {
+  "id": "s36-yvonne-melissa",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   723,
+   904
+  ],
+  "focal": [
+   0.5,
+   0.277
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 YvonneMelissa.jpg"
+ },
+ "s36-angie-danny": {
+  "id": "s36-angie-danny",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   720,
+   900
+  ],
+  "focal": [
+   0.5,
+   0.32
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 AngieDanny.jpg"
+ },
+ "s36-sunny-bizzy": {
+  "id": "s36-sunny-bizzy",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   1000,
+   1250
+  ],
+  "focal": [
+   0.485,
+   0.31
+  ],
+  "faceFrac": 0.13,
+  "season": 36,
+  "file": "S36 SunnyBizzy.jpg"
+ },
+ "s36-derek-shelisa": {
+  "id": "s36-derek-shelisa",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   1000,
+   1250
+  ],
+  "focal": [
+   0.566,
+   0.33
+  ],
+  "faceFrac": 0.129,
+  "season": 36,
+  "file": "S36 DerekShelisa.jpg"
+ },
+ "s36-kishori-karishma": {
+  "id": "s36-kishori-karishma",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   601,
+   751
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 KishoriKarishma.jpg"
+ },
+ "s36-michelle-sean": {
+  "id": "s36-michelle-sean",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   717,
+   896
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 MichelleSean.jpg"
+ },
+ "s36-anthony-bailey": {
+  "id": "s36-anthony-bailey",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   951,
+   1189
+  ],
+  "focal": [
+   0.5,
+   0.255
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 AnthonyBailey.jpg"
+ },
+ "s36-chris-mary": {
+  "id": "s36-chris-mary",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   662,
+   828
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 ChrisMary.jpg"
+ },
+ "s36-maya-rohan": {
+  "id": "s36-maya-rohan",
+  "src": [
+   1000,
+   1500
+  ],
+  "faces": 2,
+  "portrait": [
+   857,
+   1071
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 36,
+  "file": "S36 MayaRohan.jpg"
+ },
+ "s37-han-holden": {
+  "id": "s37-han-holden",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 HanHolden.jpg"
+ },
+ "s37-jonathan-ana": {
+  "id": "s37-jonathan-ana",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1014,
+   1268
+  ],
+  "focal": [
+   0.5,
+   0.234
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 JonathanAna.jpg"
+ },
+ "s37-alyssa-josiah": {
+  "id": "s37-alyssa-josiah",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.515,
+   0.259
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 AlyssaJosiah.jpg"
+ },
+ "s37-brett-mark": {
+  "id": "s37-brett-mark",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   915,
+   1144
+  ],
+  "focal": [
+   0.5,
+   0.279
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 BrettMark.jpg"
+ },
+ "s37-melinda-erika": {
+  "id": "s37-melinda-erika",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   992,
+   1240
+  ],
+  "focal": [
+   0.5,
+   0.26
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 MelindaErika.jpg"
+ },
+ "s37-nick-mike": {
+  "id": "s37-nick-mike",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.555,
+   0.262
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 NickMike.jpg"
+ },
+ "s37-pops-jeff": {
+  "id": "s37-pops-jeff",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   998,
+   1248
+  ],
+  "focal": [
+   0.5,
+   0.258
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 PopsJeff.jpg"
+ },
+ "s37-scott-lori": {
+  "id": "s37-scott-lori",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   832,
+   1040
+  ],
+  "focal": [
+   0.5,
+   0.313
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 ScottLori.jpg"
+ },
+ "s37-bernie-carrigain": {
+  "id": "s37-bernie-carrigain",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   912,
+   1140
+  ],
+  "focal": [
+   0.5,
+   0.33
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 BernieCarrigain.jpg"
+ },
+ "s37-courtney-jasmin": {
+  "id": "s37-courtney-jasmin",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.488,
+   0.205
+  ],
+  "faceFrac": 0.134,
+  "season": 37,
+  "file": "S37 CourtneyJasmin.jpg"
+ },
+ "s37-ernest-bridget": {
+  "id": "s37-ernest-bridget",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.323
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 ErnestBridget.jpg"
+ },
+ "s37-mark-larry": {
+  "id": "s37-mark-larry",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.5,
+   0.197
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 MarkLarry.jpg"
+ },
+ "s37-jackye-lauren": {
+  "id": "s37-jackye-lauren",
+  "src": [
+   1333,
+   2000
+  ],
+  "faces": 2,
+  "portrait": [
+   1080,
+   1350
+  ],
+  "focal": [
+   0.542,
+   0.272
+  ],
+  "faceFrac": 0.125,
+  "season": 37,
+  "file": "S37 JackyeLauren.jpg"
  }
 }

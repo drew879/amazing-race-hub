@@ -1,0 +1,124 @@
+{
+ "season": 12,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.084,
+  "lon": -118.435,
+  "venue": "Playboy Mansion",
+  "wiki": "Los Angeles, California",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Clifden",
+   "country": "Ireland",
+   "lat": 53.489,
+   "lon": -10.018,
+   "venue": "Connemara Heritage and History Centre",
+   "wiki": "Clifden",
+   "note": "Venue is just outside Clifden; coordinates are town centre."
+  },
+  {
+   "leg": 2,
+   "place": "Durgerdam",
+   "country": "Netherlands",
+   "lat": 52.389,
+   "lon": 5.0,
+   "venue": "Durgerdam Yacht Club",
+   "wiki": "Durgerdam",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Bingo",
+   "country": "Burkina Faso",
+   "lat": 12.3,
+   "lon": -1.82,
+   "venue": "Village Outskirts",
+   "wiki": "Bingo, Boulkiemdé",
+   "note": "Village in Boulkiemdé province near Koudougou; coordinates approximate and not verified."
+  },
+  {
+   "leg": 4,
+   "place": "Ouagadougou",
+   "country": "Burkina Faso",
+   "lat": 12.371,
+   "lon": -1.519,
+   "venue": "Hôtel de Ville",
+   "wiki": "Ouagadougou",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Rumšiškės",
+   "country": "Lithuania",
+   "lat": 54.867,
+   "lon": 24.2,
+   "venue": "Lithuanian Open Air Museum – Aukštaitija Windmill",
+   "wiki": "Rumšiškės",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Dubrovnik",
+   "country": "Croatia",
+   "lat": 42.65,
+   "lon": 18.11,
+   "venue": "Fort Imperial – Stone Cross",
+   "wiki": "Srđ",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Florence",
+   "country": "Italy",
+   "lat": 43.762,
+   "lon": 11.248,
+   "venue": "Boboli Gardens",
+   "wiki": "Florence",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Mumbai",
+   "country": "India",
+   "lat": 19.042,
+   "lon": 72.819,
+   "venue": "Bandra Fort",
+   "wiki": "Bandra",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Osaka",
+   "country": "Japan",
+   "lat": 34.654,
+   "lon": 135.43,
+   "venue": "Tempozan Park",
+   "wiki": "Mount Tenpō",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Taipei",
+   "country": "Taiwan",
+   "lat": 25.036,
+   "lon": 121.52,
+   "venue": "Chiang Kai-shek Memorial Hall",
+   "wiki": "Chiang Kai-shek Memorial Hall",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Girdwood, Alaska",
+   "country": "United States",
+   "lat": 60.966,
+   "lon": -149.125,
+   "venue": "Girdwood Airport",
+   "wiki": "Girdwood, Alaska",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "season": 26,
+ "start": {
+  "place": "Castaic, California",
+  "country": "United States",
+  "lat": 34.52,
+  "lon": -118.61,
+  "venue": "Castaic Lake",
+  "wiki": "Castaic, California"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Tokyo",
+   "country": "Japan",
+   "lat": 35.7,
+   "lon": 139.773,
+   "venue": "Akihabara UDX Building",
+   "wiki": "Akihabara",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Nagano",
+   "country": "Japan",
+   "lat": 36.652,
+   "lon": 138.188,
+   "venue": "Patio Daimon",
+   "wiki": "Nagano (city)",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Phuket",
+   "country": "Thailand",
+   "lat": 7.806,
+   "lon": 98.414,
+   "venue": "Sri Panwa Phuket – Baba Nest Rooftop Bar",
+   "wiki": "Sri Panwa Phuket",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.752,
+   "lon": 100.504,
+   "venue": "Wat Ratchanatdaram – Maha Chetsadabodin Pavilion Court",
+   "wiki": "Wat Ratchanatdaram",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Schliersee",
+   "country": "Germany",
+   "lat": 47.675,
+   "lon": 11.88,
+   "venue": "Lake Spitzingsee",
+   "wiki": "Schliersee",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Saint-Jean-Cap-Ferrat",
+   "country": "France",
+   "lat": 43.69,
+   "lon": 7.33,
+   "venue": "Plage de Passable",
+   "wiki": "Saint-Jean-Cap-Ferrat",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Spitzkoppe",
+   "country": "Namibia",
+   "lat": -21.826,
+   "lon": 15.195,
+   "venue": "Spitzkoppe",
+   "wiki": "Spitzkoppe",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Goanikontes",
+   "country": "Namibia",
+   "lat": -22.62,
+   "lon": 14.97,
+   "venue": "Moon Valley Landscape – Goanikontes Oasis",
+   "wiki": "Erongo Region",
+   "note": "Coordinates are approximate for Goanikontes Oasis, near Swakopmund (Erongo Region)."
+  },
+  {
+   "leg": 9,
+   "place": "Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.357,
+   "lon": 4.881,
+   "venue": "Museumplein Ice Skating Rink",
+   "wiki": "Museumplein",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Otuzco",
+   "country": "Peru",
+   "lat": -7.9,
+   "lon": -78.57,
+   "venue": "Plaza de Armas",
+   "wiki": "Otuzco",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Huanchaco",
+   "country": "Peru",
+   "lat": -8.08,
+   "lon": -79.12,
+   "venue": "Church of the Virgen del Socorro",
+   "wiki": "Huanchaco",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Dallas, Texas",
+   "country": "United States",
+   "lat": 32.779,
+   "lon": -96.813,
+   "venue": "Continental Avenue Bridge",
+   "wiki": "Continental Avenue Bridge",
+   "note": ""
+  }
+ ]
+}

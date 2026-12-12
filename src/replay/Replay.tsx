@@ -87,11 +87,25 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
   const { leg: k, kind } = beat
   const legs = data.legs
   const after = (n: number) => legs[n - 1].order.filter((id) => !legs[n - 1].out.includes(id))
-  const delta = (n: number, id: string) => (n < 2 ? null : after(n - 1).indexOf(id) - legs[n - 1].order.indexOf(id))
+  /** The field as it sets off on leg n: the survivors of the leg before, less anyone who left, plus anyone brought back. */
+  const lineup = (n: number) => {
+    if (n === 1) return model.startOrder
+    const leg = legs[n - 1]
+    return [...after(n - 1).filter((id) => !leg.left?.includes(id)), ...(leg.back ?? [])]
+  }
+  const delta = (n: number, id: string) => {
+    if (n < 2 || legs[n - 1].back?.includes(id)) return null
+    return lineup(n).indexOf(id) - legs[n - 1].order.indexOf(id)
+  }
 
-  const outs: { id: string; leg: number }[] = []
+  // Teams no longer racing. One brought back later drops off this list again.
+  const shown = kind === 'intro' ? 0 : k
+  let outs: { id: string; leg: number }[] = []
   legs.forEach((l, i) => {
-    if (i + 1 < k || (i + 1 === k && kind === 'rest')) for (const id of l.out) outs.push({ id, leg: i + 1 })
+    if (i + 1 > shown) return
+    outs = outs.filter((o) => !l.back?.includes(o.id))
+    for (const id of l.left ?? []) outs.push({ id, leg: i + 1 })
+    if (i + 1 < k || kind === 'rest') for (const id of l.out) outs.push({ id, leg: i + 1 })
   })
 
   let ids: string[]
@@ -101,19 +115,19 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
     ids = model.startOrder
     ranked = false
   } else if (kind === 'travel') {
-    ids = after(k - 1)
+    ids = lineup(k)
     from = k - 1
   } else if (kind === 'rest') ids = after(k)
   else ids = legs[k - 1].order
 
   // During the board beat each row travels from where it stood before the leg.
-  const before = kind === 'board' ? (k === 1 ? model.startOrder : after(k - 1)) : null
+  const before = kind === 'board' ? lineup(k) : null
 
   const rows: Row[] = ids.map((id, i) => ({
     id,
     from: before ? before.indexOf(id) : null,
     place: ranked ? i + 1 : null,
-    delta: ranked ? delta(from, id) : null,
+    delta: ranked && legs[from - 1].order.includes(id) ? delta(from, id) : null,
     status:
       kind === 'out' && legs[k - 1].out.includes(id)
         ? 'out'
@@ -137,8 +151,14 @@ function captionAt(model: Model, data: ReplayData, beat: Beat, n: number) {
   const eyebrow = kind === 'finish' ? 'Finish line' : `Leg ${k} of ${model.total}`
   const title = leg.to.place
   let sub = leg.to.country
-  if (kind === 'travel') sub = `On the way to ${leg.to.country}`
-  else if (kind === 'board') sub = `${leg.to.country} · ${names([leg.order[0]])} check in first`
+  // A leg where the field changed before the start (teams gone, teams brought back) says so while it plays.
+  const changes = [
+    leg.left?.length ? `${leg.left.length} ${leg.left.length === 1 ? 'team has' : 'teams have'} left the race` : '',
+    leg.back?.length ? `${names(leg.back)} return` : '',
+  ].filter(Boolean)
+  if (kind === 'travel') sub = changes.length ? changes.join(' · ') : `On the way to ${leg.to.country}`
+  else if (kind === 'board')
+    sub = changes.length ? changes.join(' · ') : `${leg.to.country} · ${names([leg.order[0]])} check in first`
   else if (kind === 'out' || (kind === 'rest' && leg.out.length)) sub = `${names(leg.out)} have been eliminated`
   else if (kind === 'saved' || (kind === 'rest' && leg.saved.length))
     sub = `Non-elimination leg. ${names(leg.saved)} keep racing`

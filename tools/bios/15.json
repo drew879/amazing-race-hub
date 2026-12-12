@@ -1,0 +1,221 @@
+{
+ "season": 15,
+ "teams": [
+  {
+   "id": "s15-meghan-cheyne",
+   "members": [
+    {
+     "name": "Meghan",
+     "agePublished": 23,
+     "hometown": "San Diego, California",
+     "occupation": "Account executive"
+    },
+    {
+     "name": "Cheyne",
+     "agePublished": 23,
+     "hometown": "San Diego, California",
+     "occupation": "Brand manager"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-sam-dan",
+   "members": [
+    {
+     "name": "Sam",
+     "agePublished": 23,
+     "hometown": "Liberty, Missouri",
+     "occupation": "Student"
+    },
+    {
+     "name": "Dan",
+     "agePublished": 21,
+     "hometown": "Liberty, Missouri",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-brian-ericka",
+   "members": [
+    {
+     "name": "Brian",
+     "agePublished": 27,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Marketing tour manager"
+    },
+    {
+     "name": "Ericka",
+     "agePublished": 27,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Entertainer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-flight-time-big-easy",
+   "members": [
+    {
+     "name": "Flight Time",
+     "agePublished": 32,
+     "hometown": "Brinkley, Arkansas",
+     "occupation": "Harlem Globetrotter"
+    },
+    {
+     "name": "Big Easy",
+     "agePublished": 28,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Harlem Globetrotter"
+    }
+   ],
+   "note": "Profile gives real names Herbert (32) and Nathaniel (28); mapped to Flight Time and Big Easy respectively."
+  },
+  {
+   "id": "s15-gary-matt",
+   "members": [
+    {
+     "name": "Gary",
+     "agePublished": 47,
+     "hometown": "Laurel, Montana",
+     "occupation": "Construction manager and mortgage broker"
+    },
+    {
+     "name": "Matt",
+     "agePublished": 22,
+     "hometown": "Bozeman, Montana",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-maria-tiffany",
+   "members": [
+    {
+     "name": "Maria",
+     "agePublished": 26,
+     "hometown": "Arcadia, California",
+     "occupation": "Professional poker player"
+    },
+    {
+     "name": "Tiffany",
+     "agePublished": 25,
+     "hometown": "Los Angeles, California",
+     "occupation": "Professional poker player"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-mika-canaan",
+   "members": [
+    {
+     "name": "Mika",
+     "agePublished": 22,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Aspiring singer"
+    },
+    {
+     "name": "Canaan",
+     "agePublished": 26,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Songwriter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-lance-keri",
+   "members": [
+    {
+     "name": "Lance",
+     "agePublished": 41,
+     "hometown": "Salem, Massachusetts",
+     "occupation": "Lawyer"
+    },
+    {
+     "name": "Keri",
+     "agePublished": 33,
+     "hometown": "Peabody, Massachusetts",
+     "occupation": "Finance manager"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-zev-justin",
+   "members": [
+    {
+     "name": "Zev",
+     "agePublished": 26,
+     "hometown": "Sherman Oaks, California",
+     "occupation": "Unemployed"
+    },
+    {
+     "name": "Justin",
+     "agePublished": 30,
+     "hometown": "Los Angeles, California",
+     "occupation": "VP of production and development"
+    }
+   ],
+   "note": "Zev: infobox says Actor, profile says Unemployed; used profile."
+  },
+  {
+   "id": "s15-marcy-ron",
+   "members": [
+    {
+     "name": "Marcy",
+     "agePublished": 60,
+     "hometown": "San Francisco, California",
+     "occupation": "Advertising photographer"
+    },
+    {
+     "name": "Ron",
+     "agePublished": 59,
+     "hometown": "San Francisco, California",
+     "occupation": "Stock trader and math tutor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-garrett-jessica",
+   "members": [
+    {
+     "name": "Garrett",
+     "agePublished": 28,
+     "hometown": "Santa Cruz, California",
+     "occupation": "Engineer"
+    },
+    {
+     "name": "Jessica",
+     "agePublished": 27,
+     "hometown": "San Francisco, California",
+     "occupation": "Editor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s15-eric-lisa",
+   "members": [
+    {
+     "name": "Eric",
+     "agePublished": 41,
+     "hometown": "Encino, California",
+     "occupation": "Yoga studio owner"
+    },
+    {
+     "name": "Lisa",
+     "agePublished": 43,
+     "hometown": "Encino, California",
+     "occupation": "Yoga studio owner"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

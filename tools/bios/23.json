@@ -1,0 +1,203 @@
+{
+ "season": 23,
+ "teams": [
+  {
+   "id": "s23-jason-amy",
+   "members": [
+    {
+     "name": "Jason",
+     "agePublished": null,
+     "hometown": "Attleboro, Massachusetts",
+     "occupation": "Snowplow company owner"
+    },
+    {
+     "name": "Amy",
+     "agePublished": null,
+     "hometown": "Providence, Rhode Island",
+     "occupation": "Social media manager"
+    }
+   ],
+   "note": "No profile text for this season: ages are null; hometowns and occupations are from the infobox only."
+  },
+  {
+   "id": "s23-tim-marie",
+   "members": [
+    {
+     "name": "Tim",
+     "agePublished": 32,
+     "hometown": "Morristown, New Jersey",
+     "occupation": "Sports marketing"
+    },
+    {
+     "name": "Marie",
+     "agePublished": 29,
+     "hometown": "Morristown, New Jersey",
+     "occupation": "Fitness trainer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-nicole-travis",
+   "members": [
+    {
+     "name": "Nicole",
+     "agePublished": 39,
+     "hometown": "Atlanta, Georgia",
+     "occupation": "ER physician"
+    },
+    {
+     "name": "Travis",
+     "agePublished": 43,
+     "hometown": "Atlanta, Georgia",
+     "occupation": "ER physician"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-leo-jamal",
+   "members": [
+    {
+     "name": "Leo",
+     "agePublished": 26,
+     "hometown": "Los Angeles, California",
+     "occupation": "Restaurateur"
+    },
+    {
+     "name": "Jamal",
+     "agePublished": 26,
+     "hometown": "Los Angeles, California",
+     "occupation": "Investment group CEO"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-ally-ashley",
+   "members": [
+    {
+     "name": "Ally",
+     "agePublished": 22,
+     "hometown": "Los Angeles, California",
+     "occupation": "Ice crew member"
+    },
+    {
+     "name": "Ashley",
+     "agePublished": 25,
+     "hometown": "Los Angeles, California",
+     "occupation": "Ice crew member"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-nicky-kim",
+   "members": [
+    {
+     "name": "Nicky",
+     "agePublished": 27,
+     "hometown": "Kansas City, Missouri",
+     "occupation": "Baseball wife"
+    },
+    {
+     "name": "Kim",
+     "agePublished": 32,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Baseball wife"
+    }
+   ],
+   "note": "Nicky's hometown is stated as splitting time between Kansas City, Missouri and Troy, Michigan; picked Kansas City, Missouri (first listed) - needs a human look."
+  },
+  {
+   "id": "s23-tim-danny",
+   "members": [
+    {
+     "name": "Tim",
+     "agePublished": null,
+     "hometown": "Cordell, Oklahoma",
+     "occupation": "Oilfield operator"
+    },
+    {
+     "name": "Danny",
+     "agePublished": null,
+     "hometown": "Cordell, Oklahoma",
+     "occupation": "Oilfield operator"
+    }
+   ],
+   "note": "No profile text for this season: ages are null; hometown and occupation are from the infobox only."
+  },
+  {
+   "id": "s23-brandon-adam",
+   "members": [
+    {
+     "name": "Brandon",
+     "agePublished": 34,
+     "hometown": "Chico, California",
+     "occupation": "Contractor"
+    },
+    {
+     "name": "Adam",
+     "agePublished": 34,
+     "hometown": "Chico, California",
+     "occupation": "Eco-friendly farmer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-chester-ephraim",
+   "members": [
+    {
+     "name": "Chester",
+     "agePublished": 33,
+     "hometown": "Missouri City, Texas",
+     "occupation": "Sports anchor and analyst"
+    },
+    {
+     "name": "Ephraim",
+     "agePublished": 36,
+     "hometown": "Studio City, California",
+     "occupation": "Sports show co-host"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-rowan-shane",
+   "members": [
+    {
+     "name": "Rowan",
+     "agePublished": 56,
+     "hometown": "Charlotte, North Carolina",
+     "occupation": "Actor and producer"
+    },
+    {
+     "name": "Shane",
+     "agePublished": 47,
+     "hometown": "Charlotte, North Carolina",
+     "occupation": "Actor and producer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s23-hoskote-naina",
+   "members": [
+    {
+     "name": "Hoskote",
+     "agePublished": 60,
+     "hometown": "Laguna Niguel, California",
+     "occupation": "ER doctor"
+    },
+    {
+     "name": "Naina",
+     "agePublished": 27,
+     "hometown": "Laguna Niguel, California",
+     "occupation": "Fitness instructor"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

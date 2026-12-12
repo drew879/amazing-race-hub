@@ -1,0 +1,203 @@
+{
+ "season": 24,
+ "teams": [
+  {
+   "id": "s24-dave-connor",
+   "members": [
+    {
+     "name": "Dave",
+     "agePublished": 59,
+     "hometown": "Salt Lake City, Utah",
+     "occupation": "Real estate investor"
+    },
+    {
+     "name": "Connor",
+     "agePublished": 22,
+     "hometown": "Salt Lake City, Utah",
+     "occupation": "Student and professional cyclist"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-caroline-jennifer",
+   "members": [
+    {
+     "name": "Caroline",
+     "agePublished": 30,
+     "hometown": "Waco, Texas",
+     "occupation": "Catalog coordinator"
+    },
+    {
+     "name": "Jennifer",
+     "agePublished": 31,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Songwriter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-brendon-rachel",
+   "members": [
+    {
+     "name": "Brendon",
+     "agePublished": 33,
+     "hometown": "Los Angeles, California",
+     "occupation": "PhD student"
+    },
+    {
+     "name": "Rachel",
+     "agePublished": 30,
+     "hometown": "Los Angeles, California",
+     "occupation": "Actress"
+    }
+   ],
+   "note": "Rachel's profile lists several jobs (actress, reality TV personality, journalist, business owner); kept the first."
+  },
+  {
+   "id": "s24-leo-jamal",
+   "members": [
+    {
+     "name": "Leo",
+     "agePublished": 27,
+     "hometown": "Torrance, California",
+     "occupation": "Restaurateur"
+    },
+    {
+     "name": "Jamal",
+     "agePublished": 26,
+     "hometown": "Irvine, California",
+     "occupation": "Investment group owner"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-jet-cord",
+   "members": [
+    {
+     "name": "Jet",
+     "agePublished": 34,
+     "hometown": "Ada, Oklahoma",
+     "occupation": "Rancher"
+    },
+    {
+     "name": "Cord",
+     "agePublished": 33,
+     "hometown": "Tupelo, Oklahoma",
+     "occupation": "Cowboy"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-flight-time-big-easy",
+   "members": [
+    {
+     "name": "Flight Time",
+     "agePublished": 37,
+     "hometown": "Brinkley, Arkansas",
+     "occupation": "Harlem Globetrotter"
+    },
+    {
+     "name": "Big Easy",
+     "agePublished": 33,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Harlem Globetrotter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-jessica-john",
+   "members": [
+    {
+     "name": "Jessica",
+     "agePublished": 27,
+     "hometown": "Eden Prairie, Minnesota",
+     "occupation": "Sales"
+    },
+    {
+     "name": "John",
+     "agePublished": 28,
+     "hometown": "Mora, Minnesota",
+     "occupation": "iOS developer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-margie-luke",
+   "members": [
+    {
+     "name": "Margie",
+     "agePublished": 56,
+     "hometown": "Colorado Springs, Colorado",
+     "occupation": "Clinical research associate"
+    },
+    {
+     "name": "Luke",
+     "agePublished": 28,
+     "hometown": "Philadelphia, Pennsylvania",
+     "occupation": "Advancement associate"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-joey-meghan",
+   "members": [
+    {
+     "name": "Joey",
+     "agePublished": 22,
+     "hometown": "Los Angeles, California",
+     "occupation": "YouTube host"
+    },
+    {
+     "name": "Meghan",
+     "agePublished": 26,
+     "hometown": "Los Angeles, California",
+     "occupation": "YouTube host"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s24-mark-mallory",
+   "members": [
+    {
+     "name": "Mark",
+     "agePublished": 47,
+     "hometown": "Manchester, Kentucky",
+     "occupation": "Unemployed"
+    },
+    {
+     "name": "Mallory",
+     "agePublished": 28,
+     "hometown": "Nashville, Tennessee",
+     "occupation": "Entertainer"
+    }
+   ],
+   "note": "Mark's profile name is Mark Jackson; occupation stated as 'Unemployed'."
+  },
+  {
+   "id": "s24-natalie-nadiya",
+   "members": [
+    {
+     "name": "Natalie",
+     "agePublished": 27,
+     "hometown": "Edgewater, New Jersey",
+     "occupation": "Student"
+    },
+    {
+     "name": "Nadiya",
+     "agePublished": 27,
+     "hometown": "Edgewater, New Jersey",
+     "occupation": "CrossFit gym founder"
+    }
+   ],
+   "note": "Nadiya's profile says she is planning/getting ready to open the first CrossFit box in Sri Lanka; occupation label is an interpretation, needs a human look."
+  }
+ ]
+}

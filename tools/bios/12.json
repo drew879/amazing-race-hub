@@ -1,0 +1,203 @@
+{
+ "season": 12,
+ "teams": [
+  {
+   "id": "s12-tk-rachel",
+   "members": [
+    {
+     "name": "TK",
+     "agePublished": null,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Substitute teacher"
+    },
+    {
+     "name": "Rachel",
+     "agePublished": null,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Florist and shop owner"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-ron-christina",
+   "members": [
+    {
+     "name": "Ron",
+     "agePublished": null,
+     "hometown": "Seattle, Washington",
+     "occupation": "Vice president of sales"
+    },
+    {
+     "name": "Christina",
+     "agePublished": null,
+     "hometown": "Washington, District of Columbia",
+     "occupation": "Policy analyst and consultant"
+    }
+   ],
+   "note": "Profile calls him Ronald. Christina's occupation from infobox only."
+  },
+  {
+   "id": "s12-nicolas-donald",
+   "members": [
+    {
+     "name": "Nicolas",
+     "agePublished": null,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Pilot"
+    },
+    {
+     "name": "Donald",
+     "agePublished": null,
+     "hometown": "Elkhorn, Wisconsin",
+     "occupation": "Retired"
+    }
+   ],
+   "note": "Nicolas: profile says airline pilot based out of San Juan; infobox hometown Chicago used."
+  },
+  {
+   "id": "s12-nathan-jennifer",
+   "members": [
+    {
+     "name": "Nathan",
+     "agePublished": null,
+     "hometown": "Fountain Valley, California",
+     "occupation": "Volleyball coach"
+    },
+    {
+     "name": "Jennifer",
+     "agePublished": null,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-kynt-vyxsin",
+   "members": [
+    {
+     "name": "Kynt",
+     "agePublished": 31,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Waiter and receptionist"
+    },
+    {
+     "name": "Vyxsin",
+     "agePublished": 29,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Waiter and receptionist"
+    }
+   ],
+   "note": "Kynt is spelled Kent in the infobox birthdate (name differs between seasons)."
+  },
+  {
+   "id": "s12-azaria-hendekea",
+   "members": [
+    {
+     "name": "Azaria",
+     "agePublished": null,
+     "hometown": "New Orleans, Louisiana",
+     "occupation": "Facilities engineer"
+    },
+    {
+     "name": "Hendekea",
+     "agePublished": null,
+     "hometown": "Torrance, California",
+     "occupation": "Aerospace engineer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-shana-jennifer",
+   "members": [
+    {
+     "name": "Shana",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Actress"
+    },
+    {
+     "name": "Jennifer",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Legal assistant"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-lorena-jason",
+   "members": [
+    {
+     "name": "Lorena",
+     "agePublished": null,
+     "hometown": "Sherman Oaks, California",
+     "occupation": "Waitress and actress"
+    },
+    {
+     "name": "Jason",
+     "agePublished": null,
+     "hometown": "Sherman Oaks, California",
+     "occupation": "Wedding videographer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-marianna-julia",
+   "members": [
+    {
+     "name": "Marianna",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Art gallery manager"
+    },
+    {
+     "name": "Julia",
+     "agePublished": null,
+     "hometown": "Miami, Florida",
+     "occupation": "Production assistant"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-kate-pat",
+   "members": [
+    {
+     "name": "Kate",
+     "agePublished": null,
+     "hometown": "Thousand Oaks, California",
+     "occupation": "Episcopal priest"
+    },
+    {
+     "name": "Pat",
+     "agePublished": null,
+     "hometown": "Thousand Oaks, California",
+     "occupation": "Vocational deacon"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s12-ari-staella",
+   "members": [
+    {
+     "name": "Ari",
+     "agePublished": null,
+     "hometown": "Long Beach, California",
+     "occupation": "Waiter"
+    },
+    {
+     "name": "Staella",
+     "agePublished": null,
+     "hometown": "Fountain Valley, California",
+     "occupation": "Restaurant manager"
+    }
+   ],
+   "note": "Profile says Ari currently lives with Staella's family; infobox hometown Long Beach used."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "season": 22,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.119,
+  "lon": -118.3,
+  "venue": "Griffith Observatory",
+  "wiki": "Griffith Observatory"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Motu Piti A'au, Bora Bora",
+   "country": "French Polynesia",
+   "lat": -16.51,
+   "lon": -151.71,
+   "venue": "Motu Cafe",
+   "wiki": "Piti Aau",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Motu Tapu, Bora Bora",
+   "country": "French Polynesia",
+   "lat": -16.46,
+   "lon": -151.76,
+   "venue": "Motu Tapu",
+   "wiki": "Motu Tapu (Bora Bora)",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Windwhistle",
+   "country": "New Zealand",
+   "lat": -43.45,
+   "lon": 171.78,
+   "venue": "Terrace Downs",
+   "wiki": "Windwhistle",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Uluwatu, Bali",
+   "country": "Indonesia",
+   "lat": -8.83,
+   "lon": 115.085,
+   "venue": "Pura Luhur Uluwatu cliff",
+   "wiki": "Uluwatu Temple",
+   "note": "Wikipedia lists Pecatu; Pit Stop at Uluwatu temple."
+  },
+  {
+   "leg": 5,
+   "place": "Hanoi",
+   "country": "Vietnam",
+   "lat": 21.0,
+   "lon": 105.84,
+   "venue": "National Museum of Vietnamese History",
+   "wiki": "Hanoi",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Makgadikgadi Pans",
+   "country": "Botswana",
+   "lat": -20.4,
+   "lon": 24.6,
+   "venue": "Meno A Kwena Safari Camp",
+   "wiki": "Makgadikgadi Pan",
+   "note": "Camp is on the Boteti River near Makgadikgadi Pans NP; coordinates approximate."
+  },
+  {
+   "leg": 7,
+   "place": "Maun",
+   "country": "Botswana",
+   "lat": -19.98,
+   "lon": 23.42,
+   "venue": "Royal Tree Lodge Game Preserve",
+   "wiki": "Maun, Botswana",
+   "note": "Exact lodge location approximate; city-level."
+  },
+  {
+   "leg": 8,
+   "place": "Grindelwald",
+   "country": "Switzerland",
+   "lat": 46.624,
+   "lon": 8.04,
+   "venue": "Bodmi Snowboard and Ski School",
+   "wiki": "Grindelwald",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Berlin",
+   "country": "Germany",
+   "lat": 52.503,
+   "lon": 13.33,
+   "venue": "Kurfurstendamm - Joachimsthaler Platz",
+   "wiki": "Kurfürstendamm",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Edinburgh",
+   "country": "Scotland",
+   "lat": 55.949,
+   "lon": -3.19,
+   "venue": "Old Town - Niddry Street South",
+   "wiki": "Old Town, Edinburgh",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Belfast",
+   "country": "Northern Ireland",
+   "lat": 54.595,
+   "lon": -5.93,
+   "venue": "Ulster Hall",
+   "wiki": "Ulster Hall",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Mount Vernon, Virginia",
+   "country": "United States",
+   "lat": 38.708,
+   "lon": -77.086,
+   "venue": "Mount Vernon",
+   "wiki": "Mount Vernon",
+   "note": ""
+  }
+ ]
+}

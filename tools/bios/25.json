@@ -1,0 +1,38 @@
+{
+  "season": 25,
+  "teams": [
+    {"id": "s25-amy-maya", "members": [
+      {"name": "Amy", "agePublished": 24, "hometown": "Madison, Wisconsin", "occupation": "PhD student"},
+      {"name": "Maya", "agePublished": 29, "hometown": "Madison, Wisconsin", "occupation": "PhD student"}], "note": ""},
+    {"id": "s25-misti-jim", "members": [
+      {"name": "Misti", "agePublished": 36, "hometown": "Columbia, South Carolina", "occupation": "Cosmetic dentist"},
+      {"name": "Jim", "agePublished": 37, "hometown": "Columbia, South Carolina", "occupation": "Orthodontist"}], "note": ""},
+    {"id": "s25-adam-bethany", "members": [
+      {"name": "Adam", "agePublished": 26, "hometown": "Princeville, Hawaii", "occupation": "Professional husband"},
+      {"name": "Bethany", "agePublished": 24, "hometown": "Princeville, Hawaii", "occupation": "Pro surfer and motivational speaker"}], "note": ""},
+    {"id": "s25-brooke-robbie", "members": [
+      {"name": "Brooke", "agePublished": 29, "hometown": "Houston, Texas", "occupation": "Professional wrestler"},
+      {"name": "Robbie", "agePublished": 30, "hometown": "Woodbridge, New Jersey", "occupation": "Professional wrestler"}], "note": ""},
+    {"id": "s25-kym-alli", "members": [
+      {"name": "Kym", "agePublished": 30, "hometown": "Brooklyn, New York", "occupation": "Soulcycle master instructor"},
+      {"name": "Alli", "agePublished": 26, "hometown": "New York, New York", "occupation": "Personal trainer"}], "note": ""},
+    {"id": "s25-tim-te-jay", "members": [
+      {"name": "Tim", "agePublished": 23, "hometown": "South Pasadena, California", "occupation": "Flight attendant"},
+      {"name": "Te Jay", "agePublished": 24, "hometown": "Pasadena, California", "occupation": "Server and female impersonator"}], "note": ""},
+    {"id": "s25-shelley-nici", "members": [
+      {"name": "Shelley", "agePublished": 42, "hometown": "Detroit, Michigan", "occupation": "Flight attendant"},
+      {"name": "Nici", "agePublished": 24, "hometown": "Detroit, Michigan", "occupation": "Flight attendant"}], "note": ""},
+    {"id": "s25-keith-whitney", "members": [
+      {"name": "Keith", "agePublished": 29, "hometown": "Nashville, Tennessee", "occupation": "Energy advisor"},
+      {"name": "Whitney", "agePublished": 29, "hometown": "Nashville, Tennessee", "occupation": "Singer/songwriter"}], "note": ""},
+    {"id": "s25-michael-scott", "members": [
+      {"name": "Michael", "agePublished": 40, "hometown": "Boston, Massachusetts", "occupation": "Firefighter/EMT"},
+      {"name": "Scott", "agePublished": 39, "hometown": "Chelsea, Massachusetts", "occupation": "Firefighter/paramedic"}], "note": ""},
+    {"id": "s25-dennis-isabelle", "members": [
+      {"name": "Dennis", "agePublished": 30, "hometown": "Tustin, California", "occupation": "Financial accountant"},
+      {"name": "Isabelle", "agePublished": 28, "hometown": "Tustin, California", "occupation": "Model"}], "note": ""},
+    {"id": "s25-lisa-michelle", "members": [
+      {"name": "Lisa", "agePublished": 28, "hometown": "Miami Beach, Florida", "occupation": "Real estate agent"},
+      {"name": "Michelle", "agePublished": 22, "hometown": "Miami, Florida", "occupation": "Realtor"}], "note": ""}
+  ]
+}

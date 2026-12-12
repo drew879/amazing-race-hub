@@ -1,0 +1,203 @@
+{
+ "season": 19,
+ "teams": [
+  {
+   "id": "s19-ernie-cindy",
+   "members": [
+    {
+     "name": "Ernie",
+     "agePublished": 29,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Project manager"
+    },
+    {
+     "name": "Cindy",
+     "agePublished": 30,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Brand manager"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-jeremy-sandy",
+   "members": [
+    {
+     "name": "Jeremy",
+     "agePublished": 35,
+     "hometown": "Alamo, California",
+     "occupation": "Commercial real estate broker"
+    },
+    {
+     "name": "Sandy",
+     "agePublished": 33,
+     "hometown": "Dublin, California",
+     "occupation": "Nurse practitioner"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-amani-marcus",
+   "members": [
+    {
+     "name": "Amani",
+     "agePublished": 36,
+     "hometown": "Pine Mountain, Georgia",
+     "occupation": "Business owner"
+    },
+    {
+     "name": "Marcus",
+     "agePublished": 39,
+     "hometown": "Pine Mountain, Georgia",
+     "occupation": "Retired football player"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-andy-tommy",
+   "members": [
+    {
+     "name": "Andy",
+     "agePublished": 30,
+     "hometown": "Truckee, California",
+     "occupation": "Professional snowboarder"
+    },
+    {
+     "name": "Tommy",
+     "agePublished": 32,
+     "hometown": "Crowley Lake, California",
+     "occupation": "Professional snowboarder"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-bill-cathi",
+   "members": [
+    {
+     "name": "Bill",
+     "agePublished": 63,
+     "hometown": "Albany, Oregon",
+     "occupation": "Farmer and rancher"
+    },
+    {
+     "name": "Cathi",
+     "agePublished": 62,
+     "hometown": "Albany, Oregon",
+     "occupation": "College instructor"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-laurence-zac",
+   "members": [
+    {
+     "name": "Laurence",
+     "agePublished": 48,
+     "hometown": "Thousand Oaks, California",
+     "occupation": "Yacht manager"
+    },
+    {
+     "name": "Zac",
+     "agePublished": 19,
+     "hometown": "Thousand Oaks, California",
+     "occupation": "Boat captain"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-justin-jennifer",
+   "members": [
+    {
+     "name": "Justin",
+     "agePublished": 31,
+     "hometown": "Stone Mountain, Georgia",
+     "occupation": "Doctor"
+    },
+    {
+     "name": "Jennifer",
+     "agePublished": 26,
+     "hometown": "Stone Mountain, Georgia",
+     "occupation": "Special education teacher"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-liz-marie",
+   "members": [
+    {
+     "name": "Liz",
+     "agePublished": 24,
+     "hometown": "Deerfield, Illinois",
+     "occupation": "Marketing assistant"
+    },
+    {
+     "name": "Marie",
+     "agePublished": 24,
+     "hometown": "Deerfield, Illinois",
+     "occupation": "Soul searching"
+    }
+   ],
+   "note": "Marie's stated occupation is literally 'Soul searching'; kept as published."
+  },
+  {
+   "id": "s19-kaylani-lisa",
+   "members": [
+    {
+     "name": "Kaylani",
+     "agePublished": 33,
+     "hometown": "Las Vegas, Nevada",
+     "occupation": "Cocktail waitress"
+    },
+    {
+     "name": "Lisa",
+     "agePublished": 32,
+     "hometown": "Las Vegas, Nevada",
+     "occupation": "Cocktail waitress"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-ethan-jenna",
+   "members": [
+    {
+     "name": "Ethan",
+     "agePublished": 37,
+     "hometown": "New York, New York",
+     "occupation": "Change maker"
+    },
+    {
+     "name": "Jenna",
+     "agePublished": 30,
+     "hometown": "New York, New York",
+     "occupation": "TV host and student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s19-ron-bill",
+   "members": [
+    {
+     "name": "Ron",
+     "agePublished": 44,
+     "hometown": "Laguna Niguel, California",
+     "occupation": "Flight attendant"
+    },
+    {
+     "name": "Bill",
+     "agePublished": 49,
+     "hometown": "Laguna Niguel, California",
+     "occupation": "Flight attendant"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "season": 37,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.063,
+  "lon": -118.36,
+  "venue": "Academy Museum of Motion Pictures",
+  "wiki": "Academy Museum of Motion Pictures"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Hong Kong",
+   "country": "China",
+   "lat": 22.301,
+   "lon": 114.159,
+   "venue": "West Kowloon Cultural District - Art Park Terrace",
+   "wiki": "West Kowloon Cultural District",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Minoh",
+   "country": "Japan",
+   "lat": 34.862,
+   "lon": 135.468,
+   "venue": "Katsuō-ji Tahōtō",
+   "wiki": "Minoh",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Kyoto",
+   "country": "Japan",
+   "lat": 35.014,
+   "lon": 135.789,
+   "venue": "Konkaikōmyō-ji",
+   "wiki": "Konkaikōmyō-ji",
+   "note": "Temple coordinates approximate."
+  },
+  {
+   "leg": 4,
+   "place": "Kubu, Bali",
+   "country": "Indonesia",
+   "lat": -8.422,
+   "lon": 115.357,
+   "venue": "Pura Dalem Pelapuan",
+   "wiki": "Penglipuran",
+   "note": "Kubu is in Bangli Regency; Penglipuran village coordinates used, temple not exactly located."
+  },
+  {
+   "leg": 5,
+   "place": "Nusa Dua",
+   "country": "Indonesia",
+   "lat": -8.797,
+   "lon": 115.221,
+   "venue": "Peninsula Island - Taksu Art Stage",
+   "wiki": "Nusa Dua",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Dubai",
+   "country": "United Arab Emirates",
+   "lat": 25.219,
+   "lon": 55.282,
+   "venue": "Museum of the Future",
+   "wiki": "Museum of the Future",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Elin Pelin",
+   "country": "Bulgaria",
+   "lat": 42.664,
+   "lon": 23.603,
+   "venue": "Village Square",
+   "wiki": "Elin Pelin (town)",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Sofia",
+   "country": "Bulgaria",
+   "lat": 42.696,
+   "lon": 23.333,
+   "venue": "Saint Alexander Nevsky Cathedral",
+   "wiki": "Saint Alexander Nevsky Cathedral, Sofia",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Naples",
+   "country": "Italy",
+   "lat": 40.838,
+   "lon": 14.253,
+   "venue": "Castel Nuovo",
+   "wiki": "Castel Nuovo",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Scherwiller",
+   "country": "France",
+   "lat": 48.278,
+   "lon": 7.399,
+   "venue": "Table d'Orientation",
+   "wiki": "Scherwiller",
+   "note": "Hilltop viewpoint coordinates approximate (village centre used)."
+  },
+  {
+   "leg": 11,
+   "place": "Vila Nova de Gaia",
+   "country": "Portugal",
+   "lat": 41.137,
+   "lon": -8.613,
+   "venue": "Douro River - Cais de Gaia",
+   "wiki": "Vila Nova de Gaia",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Miami, Florida",
+   "country": "United States",
+   "lat": 25.778,
+   "lon": -80.22,
+   "venue": "LoanDepot Park",
+   "wiki": "LoanDepot Park",
+   "note": ""
+  }
+ ]
+}

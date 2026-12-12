@@ -1,0 +1,221 @@
+{
+ "season": 3,
+ "teams": [
+  {
+   "id": "s3-flo-zach",
+   "members": [
+    {
+     "name": "Flo",
+     "agePublished": 23,
+     "hometown": "New York City, New York",
+     "occupation": "Public relations associate"
+    },
+    {
+     "name": "Zach",
+     "agePublished": 23,
+     "hometown": "New York City, New York",
+     "occupation": "Production assistant"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s3-teri-ian",
+   "members": [
+    {
+     "name": "Teri",
+     "agePublished": 49,
+     "hometown": "Palm City, Florida",
+     "occupation": "Homemaker"
+    },
+    {
+     "name": "Ian",
+     "agePublished": 50,
+     "hometown": "Palm City, Florida",
+     "occupation": "Retired police commander"
+    }
+   ],
+   "note": "Profile: Ian is a retired police commander and private investigator."
+  },
+  {
+   "id": "s3-ken-gerard",
+   "members": [
+    {
+     "name": "Ken",
+     "agePublished": 40,
+     "hometown": "New York City, New York",
+     "occupation": "Freelance casting director"
+    },
+    {
+     "name": "Gerard",
+     "agePublished": null,
+     "hometown": "Denville, New Jersey",
+     "occupation": "Financial consultant"
+    }
+   ],
+   "note": "Gerard's age not stated; Ken 'Now 40' from profile."
+  },
+  {
+   "id": "s3-derek-drew",
+   "members": [
+    {
+     "name": "Derek",
+     "agePublished": 32,
+     "hometown": "Los Angeles, California",
+     "occupation": "Actor and model"
+    },
+    {
+     "name": "Drew",
+     "agePublished": 32,
+     "hometown": "Los Angeles, California",
+     "occupation": "Photographer"
+    }
+   ],
+   "note": "Twins; profile says 'thirty-two-year-old twins'."
+  },
+  {
+   "id": "s3-john-vito-jill",
+   "members": [
+    {
+     "name": "John Vito",
+     "agePublished": 28,
+     "hometown": "Staten Island, New York",
+     "occupation": "Bond trader"
+    },
+    {
+     "name": "Jill",
+     "agePublished": 24,
+     "hometown": "New York City, New York",
+     "occupation": "Business consultant"
+    }
+   ],
+   "note": "Profile: both originally from Staten Island; John Vito still lives there, Jill resides in Manhattan (infobox says NYC for both)."
+  },
+  {
+   "id": "s3-andre-damon",
+   "members": [
+    {
+     "name": "Andre",
+     "agePublished": 32,
+     "hometown": "Los Angeles, California",
+     "occupation": "Police officer"
+    },
+    {
+     "name": "Damon",
+     "agePublished": 33,
+     "hometown": "Long Beach, California",
+     "occupation": "Firefighter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s3-aaron-arianne",
+   "members": [
+    {
+     "name": "Aaron",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Pre-school teacher"
+    },
+    {
+     "name": "Arianne",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Waitress"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s3-michael-kathy",
+   "members": [
+    {
+     "name": "Michael",
+     "agePublished": null,
+     "hometown": "San Diego, California",
+     "occupation": "Network administrator"
+    },
+    {
+     "name": "Kathy",
+     "agePublished": null,
+     "hometown": "Birmingham, Michigan",
+     "occupation": "Sales"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s3-heather-eve",
+   "members": [
+    {
+     "name": "Heather",
+     "agePublished": 25,
+     "hometown": "Boston, Massachusetts",
+     "occupation": "Law school graduate"
+    },
+    {
+     "name": "Eve",
+     "agePublished": 25,
+     "hometown": "New York City, New York",
+     "occupation": "Law school graduate"
+    }
+   ],
+   "note": "Heather: profile says she resides in Boston, infobox says Poughkeepsie, New York; used profile."
+  },
+  {
+   "id": "s3-dennis-andrew",
+   "members": [
+    {
+     "name": "Dennis",
+     "agePublished": 48,
+     "hometown": "Lexington, Kentucky",
+     "occupation": "Family entertainment center manager"
+    },
+    {
+     "name": "Andrew",
+     "agePublished": 21,
+     "hometown": "Lexington, Kentucky",
+     "occupation": "College student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s3-tramel-talicia",
+   "members": [
+    {
+     "name": "Tramel",
+     "agePublished": 22,
+     "hometown": "Gary, Indiana",
+     "occupation": "College student"
+    },
+    {
+     "name": "Talicia",
+     "agePublished": 29,
+     "hometown": "Los Angeles, California",
+     "occupation": "Sports agent's assistant"
+    }
+   ],
+   "note": "Tramel: Gary, Indiana from infobox/'originally from'; profile says he is a senior at Indiana University."
+  },
+  {
+   "id": "s3-gina-sylvia",
+   "members": [
+    {
+     "name": "Gina",
+     "agePublished": null,
+     "hometown": "Hilton Head Island, South Carolina",
+     "occupation": "Homemaker"
+    },
+    {
+     "name": "Sylvia",
+     "agePublished": null,
+     "hometown": "Hilton Head Island, South Carolina",
+     "occupation": "Homemaker"
+    }
+   ],
+   "note": "Profile says only 'two 30-something' moms; no exact ages."
+  }
+ ]
+}

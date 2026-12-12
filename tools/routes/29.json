@@ -1,0 +1,133 @@
+{
+ "season": 29,
+ "start": {
+  "place": "Los Angeles, California",
+  "country": "United States",
+  "lat": 34.044,
+  "lon": -118.261,
+  "venue": "Grand Hope Park",
+  "wiki": "Los Angeles"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Panama City",
+   "country": "Panama",
+   "lat": 8.968,
+   "lon": -79.525,
+   "venue": "Cinta Costera III",
+   "wiki": "Cinta Costera",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "São Paulo",
+   "country": "Brazil",
+   "lat": -23.565,
+   "lon": -46.65,
+   "venue": "Trianon Park",
+   "wiki": "Trianon Park",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Zanzibar City",
+   "country": "Tanzania",
+   "lat": -6.163,
+   "lon": 39.188,
+   "venue": "Stone Town – Emerson on Hurumzi Rooftop Tea House",
+   "wiki": "Stone Town",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Dar es Salaam",
+   "country": "Tanzania",
+   "lat": -6.753,
+   "lon": 39.277,
+   "venue": "Msasani – Coco Beach",
+   "wiki": "Msasani",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Ålesund",
+   "country": "Norway",
+   "lat": 62.473,
+   "lon": 6.164,
+   "venue": "Mount Aksla",
+   "wiki": "Ålesund",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Tremezzo",
+   "country": "Italy",
+   "lat": 45.985,
+   "lon": 9.225,
+   "venue": "Teresio Olivelli Park",
+   "wiki": "Tremezzo",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Venice",
+   "country": "Italy",
+   "lat": 45.431,
+   "lon": 12.328,
+   "venue": "Campo San Vio",
+   "wiki": "Venice",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Athens",
+   "country": "Greece",
+   "lat": 37.972,
+   "lon": 23.723,
+   "venue": "Areopagus",
+   "wiki": "Areopagus",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Hanoi",
+   "country": "Vietnam",
+   "lat": 21.019,
+   "lon": 105.843,
+   "venue": "Thống Nhất Park",
+   "wiki": "Hanoi",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Hoa Lư",
+   "country": "Vietnam",
+   "lat": 20.215,
+   "lon": 105.936,
+   "venue": "Tam Cốc – Hang Múa Peak",
+   "wiki": "Hoa Lư district",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Seoul",
+   "country": "South Korea",
+   "lat": 37.511,
+   "lon": 126.996,
+   "venue": "Sebitseom – Gavit Some Roof Garden",
+   "wiki": "Sebitseom",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Chicago, Illinois",
+   "country": "United States",
+   "lat": 41.892,
+   "lon": -87.612,
+   "venue": "Milton Lee Olive Park",
+   "wiki": "Milton Lee Olive Park",
+   "note": ""
+  }
+ ]
+}

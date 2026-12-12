@@ -1,0 +1,134 @@
+{
+ "season": 10,
+ "start": {
+  "place": "Seattle, Washington",
+  "country": "United States",
+  "lat": 47.646,
+  "lon": -122.334,
+  "venue": "Gas Works Park",
+  "wiki": "Seattle, Washington",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Juyongguan, Beijing",
+   "country": "China",
+   "lat": 40.285,
+   "lon": 116.07,
+   "venue": "Great Wall of China – Juyongguan",
+   "wiki": "Juyongguan",
+   "note": "Leg 1 had a mid-leg stop at the Forbidden City, Beijing; final Pit Stop at Juyongguan."
+  },
+  {
+   "leg": 2,
+   "place": "Ulaanbaatar",
+   "country": "Mongolia",
+   "lat": 47.918,
+   "lon": 106.917,
+   "venue": "Hotel Mongolia",
+   "wiki": "Ulaanbaatar",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Phố Vác",
+   "country": "Vietnam",
+   "lat": 20.74,
+   "lon": 105.9,
+   "venue": "Canh Dong Dia",
+   "wiki": "Phố Vác",
+   "note": "Village near Hanoi; coordinates approximate and not verified."
+  },
+  {
+   "leg": 4,
+   "place": "Hạ Long Bay",
+   "country": "Vietnam",
+   "lat": 20.84,
+   "lon": 107.07,
+   "venue": "Soi Sim Island",
+   "wiki": "Hạ Long Bay",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Chennai",
+   "country": "India",
+   "lat": 13.083,
+   "lon": 80.27,
+   "venue": "Chettinad House",
+   "wiki": "Chennai",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Kuwait City",
+   "country": "Kuwait",
+   "lat": 29.372,
+   "lon": 47.994,
+   "venue": "Al-Sadiq Water Towers (Kuwait Water Towers)",
+   "wiki": "Kuwait Water Towers",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Bel Ombre",
+   "country": "Mauritius",
+   "lat": -20.5,
+   "lon": 57.42,
+   "venue": "Château Bel Ombre",
+   "wiki": "Bel-Ombre, Mauritius",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Antananarivo",
+   "country": "Madagascar",
+   "lat": -18.91,
+   "lon": 47.525,
+   "venue": "Cathedral Andohalo",
+   "wiki": "Immaculate Conception Cathedral, Antananarivo",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Kyiv",
+   "country": "Ukraine",
+   "lat": 50.427,
+   "lon": 30.563,
+   "venue": "Great Patriotic War Museum – The Motherland Monument",
+   "wiki": "Kyiv",
+   "note": "Teams did a Helsinki (Finland) task mid-leg but told to keep racing; Pit Stop is Kyiv."
+  },
+  {
+   "leg": 10,
+   "place": "Atlas Mountains",
+   "country": "Morocco",
+   "lat": 31.3,
+   "lon": -7.2,
+   "venue": "Nomadic Berber Camp",
+   "wiki": "Atlas Mountains",
+   "note": "Camp on road from Ouarzazate toward Marrakesh (~25 mi out); exact location unknown, coordinates approximate."
+  },
+  {
+   "leg": 11,
+   "place": "Barcelona",
+   "country": "Spain",
+   "lat": 41.368,
+   "lon": 2.153,
+   "venue": "Palau Nacional de Montjuïc",
+   "wiki": "Palau Nacional",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Garrison, New York",
+   "country": "United States",
+   "lat": 41.382,
+   "lon": -73.947,
+   "venue": "Saint Basil Academy",
+   "wiki": "Garrison, New York",
+   "note": ""
+  }
+ ]
+}

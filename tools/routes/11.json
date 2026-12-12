@@ -1,0 +1,144 @@
+{
+ "season": 11,
+ "start": {
+  "place": "Palmetto Bay, Florida",
+  "country": "United States",
+  "lat": 25.614,
+  "lon": -80.307,
+  "venue": "Charles Deering Estate",
+  "wiki": "Palmetto Bay, Florida",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Cotopaxi National Park",
+   "country": "Ecuador",
+   "lat": -0.683,
+   "lon": -78.437,
+   "venue": "Mirador Cotopaxi",
+   "wiki": "Cotopaxi National Park",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "San Pedro de Atacama",
+   "country": "Chile",
+   "lat": -22.92,
+   "lon": -68.2,
+   "venue": "Valley of the Dead",
+   "wiki": "San Pedro de Atacama",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Petrohué",
+   "country": "Chile",
+   "lat": -41.125,
+   "lon": -72.43,
+   "venue": "Playa Petrohué, Vicente Pérez Rosales National Park",
+   "wiki": "Vicente Pérez Rosales National Park",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Isla Redonda, Ushuaia",
+   "country": "Argentina",
+   "lat": -54.84,
+   "lon": -68.57,
+   "venue": "Mástil de Crucero ARA General Belgrano",
+   "wiki": "Ushuaia",
+   "note": "Isla Redonda is in the Lapataia Bay area of Tierra del Fuego National Park near Ushuaia; coordinates approximate."
+  },
+  {
+   "leg": 5,
+   "place": "Maputo",
+   "country": "Mozambique",
+   "lat": -25.969,
+   "lon": 32.568,
+   "venue": "Fortaleza de Maputo",
+   "wiki": "Maputo",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Zanzibar City",
+   "country": "Tanzania",
+   "lat": -6.162,
+   "lon": 39.189,
+   "venue": "Stone Town – Old Fort of Zanzibar",
+   "wiki": "Old Fort of Zanzibar",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Warsaw",
+   "country": "Poland",
+   "lat": 52.215,
+   "lon": 21.035,
+   "venue": "Łazienki Palace (Palace on the Isle)",
+   "wiki": "Palace on the Isle",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Sułoszowa",
+   "country": "Poland",
+   "lat": 50.246,
+   "lon": 19.783,
+   "venue": "Pieskowa Skała",
+   "wiki": "Sułoszowa",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Kuala Lumpur",
+   "country": "Malaysia",
+   "lat": 3.145,
+   "lon": 101.69,
+   "venue": "Carcosa Seri Negara",
+   "wiki": "Carcosa Seri Negara",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Hong Kong",
+   "country": "China",
+   "lat": 22.27,
+   "lon": 114.183,
+   "venue": "Hong Kong Jockey Club & Happy Valley Racecourse",
+   "wiki": "Happy Valley Racecourse",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Taipa, Macau",
+   "country": "China",
+   "lat": 22.155,
+   "lon": 113.555,
+   "venue": "Trilho da Taipa Pequena 2000 Park",
+   "wiki": "Taipa",
+   "note": "Park location on Taipa Pequena hill is approximate."
+  },
+  {
+   "leg": 12,
+   "place": "Humåtak",
+   "country": "Guam",
+   "lat": 13.29,
+   "lon": 144.74,
+   "venue": "Fort Soledad",
+   "wiki": "Humåtak",
+   "note": ""
+  },
+  {
+   "leg": 13,
+   "place": "San Francisco, California",
+   "country": "United States",
+   "lat": 37.768,
+   "lon": -122.47,
+   "venue": "San Francisco Botanical Garden",
+   "wiki": "San Francisco Botanical Garden",
+   "note": ""
+  }
+ ]
+}

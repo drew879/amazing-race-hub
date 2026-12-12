@@ -1,0 +1,133 @@
+{
+ "season": 19,
+ "start": {
+  "place": "Hacienda Heights, California",
+  "country": "United States",
+  "lat": 33.99,
+  "lon": -117.95,
+  "venue": "Hsi Lai Temple",
+  "wiki": "Hacienda Heights, California"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Taipei",
+   "country": "Taiwan",
+   "lat": 25.07,
+   "lon": 121.52,
+   "venue": "National Revolutionary Martyrs' Shrine",
+   "wiki": "Taipei",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Yogyakarta",
+   "country": "Indonesia",
+   "lat": -7.805,
+   "lon": 110.364,
+   "venue": "Kraton Ngayogyakarta Hadiningrat",
+   "wiki": "Yogyakarta",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Borobudur, Magelang",
+   "country": "Indonesia",
+   "lat": -7.608,
+   "lon": 110.204,
+   "venue": "Borobudur",
+   "wiki": "Borobudur",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Koh Panyi",
+   "country": "Thailand",
+   "lat": 8.33,
+   "lon": 98.5,
+   "venue": "Koh Panyi soccer field",
+   "wiki": "Koh Panyi",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Bangkok",
+   "country": "Thailand",
+   "lat": 13.77,
+   "lon": 100.49,
+   "venue": "M.R. Kukrit Heritage House",
+   "wiki": "Bangkok",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Lilongwe",
+   "country": "Malawi",
+   "lat": -13.98,
+   "lon": 33.78,
+   "venue": "Kumbali Village",
+   "wiki": "Lilongwe",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Senga Bay",
+   "country": "Malawi",
+   "lat": -13.72,
+   "lon": 34.63,
+   "venue": "Sunbird Livingstonia Beach",
+   "wiki": "Salima, Malawi",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Copenhagen",
+   "country": "Denmark",
+   "lat": 55.69,
+   "lon": 12.59,
+   "venue": "Larsens Plads - Havet sailing ship",
+   "wiki": "Copenhagen",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Brussels",
+   "country": "Belgium",
+   "lat": 50.85,
+   "lon": 4.35,
+   "venue": "Parc Elisabeth",
+   "wiki": "Brussels",
+   "note": "No rest at this Pit Stop; teams told to keep racing. Parc Elisabeth is in Koekelberg, Brussels; coordinates approximate city-level."
+  },
+  {
+   "leg": 10,
+   "place": "Brussels",
+   "country": "Belgium",
+   "lat": 50.894,
+   "lon": 4.341,
+   "venue": "Atomium",
+   "wiki": "Atomium",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Panama City",
+   "country": "Panama",
+   "lat": 8.99,
+   "lon": -79.49,
+   "venue": "Panama Viejo",
+   "wiki": "Panamá Viejo",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Atlanta, Georgia",
+   "country": "United States",
+   "lat": 33.82,
+   "lon": -84.38,
+   "venue": "Swan House",
+   "wiki": "Swan House (Atlanta)",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "season": 25,
+ "start": {
+  "place": "New York City, New York",
+  "country": "United States",
+  "lat": 40.758,
+  "lon": -73.986,
+  "venue": "Times Square – Duffy Square",
+  "wiki": "New York City"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Charlotte Amalie",
+   "country": "U.S. Virgin Islands",
+   "lat": 18.342,
+   "lon": -64.931,
+   "venue": "Fort Christian",
+   "wiki": "Charlotte Amalie, U.S. Virgin Islands",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Woodstock, Oxfordshire",
+   "country": "England",
+   "lat": 51.841,
+   "lon": -1.361,
+   "venue": "Blenheim Palace",
+   "wiki": "Woodstock, Oxfordshire",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "St Ninian's Isle",
+   "country": "Scotland",
+   "lat": 59.971,
+   "lon": -1.34,
+   "venue": "Tombolo",
+   "wiki": "St Ninian's Isle",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Copenhagen",
+   "country": "Denmark",
+   "lat": 55.627,
+   "lon": 12.556,
+   "venue": "VM Houses",
+   "wiki": "Copenhagen",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Marrakesh",
+   "country": "Morocco",
+   "lat": 31.63,
+   "lon": -7.99,
+   "venue": "Al Matjar Carpet Shop",
+   "wiki": "Marrakesh",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Hajar",
+   "country": "Morocco",
+   "lat": 31.36,
+   "lon": -7.96,
+   "venue": "Casbah d'If",
+   "wiki": "Marrakesh",
+   "note": "UNSURE of exact spot: Wikipedia lists 'Hajar (Casbah d'If)', in the Atlas foothills after Tahannaout; coordinates are approximate (near Tahannaout), not verified."
+  },
+  {
+   "leg": 7,
+   "place": "Palermo",
+   "country": "Italy",
+   "lat": 38.13,
+   "lon": 13.347,
+   "venue": "Villa Niscemi",
+   "wiki": "Palermo",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Gżira",
+   "country": "Malta",
+   "lat": 35.904,
+   "lon": 14.495,
+   "venue": "Manoel Island – Fort Manoel",
+   "wiki": "Gżira",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Singapore",
+   "country": "Singapore",
+   "lat": 1.287,
+   "lon": 103.853,
+   "venue": "The Fullerton Pavilion",
+   "wiki": "Singapore",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Naic",
+   "country": "Philippines",
+   "lat": 14.318,
+   "lon": 120.767,
+   "venue": "Sitio Maname – Rice Fields",
+   "wiki": "Naic",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Manila",
+   "country": "Philippines",
+   "lat": 14.589,
+   "lon": 120.97,
+   "venue": "Intramuros – Baluarte de San Diego",
+   "wiki": "Intramuros",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Rancho Palos Verdes, California",
+   "country": "United States",
+   "lat": 33.742,
+   "lon": -118.41,
+   "venue": "Point Vicente Lighthouse",
+   "wiki": "Point Vicente Lighthouse",
+   "note": ""
+  }
+ ]
+}

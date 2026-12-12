@@ -1,0 +1,203 @@
+{
+ "season": 7,
+ "teams": [
+  {
+   "id": "s7-uchenna-joyce",
+   "members": [
+    {
+     "name": "Uchenna",
+     "agePublished": null,
+     "hometown": "Houston, Texas",
+     "occupation": "Energy broker"
+    },
+    {
+     "name": "Joyce",
+     "agePublished": null,
+     "hometown": "Houston, Texas",
+     "occupation": "Sales manager"
+    }
+   ],
+   "note": "Joyce: infobox says Sales manager; profile says only 'works in sales'."
+  },
+  {
+   "id": "s7-rob-amber",
+   "members": [
+    {
+     "name": "Rob",
+     "agePublished": null,
+     "hometown": "Canton, Massachusetts",
+     "occupation": "Construction foreman"
+    },
+    {
+     "name": "Amber",
+     "agePublished": null,
+     "hometown": "Beaver, Pennsylvania",
+     "occupation": "Administrative assistant"
+    }
+   ],
+   "note": "Infobox also lists 'TV personality' for both; profile says construction foreman/administrative assistant were their jobs before Survivor, so current occupation is ambiguous."
+  },
+  {
+   "id": "s7-ron-kelly",
+   "members": [
+    {
+     "name": "Ron",
+     "agePublished": null,
+     "hometown": "Villa Rica, Georgia",
+     "occupation": "Student and motivational speaker"
+    },
+    {
+     "name": "Kelly",
+     "agePublished": null,
+     "hometown": "Greenville, South Carolina",
+     "occupation": "Legislative correspondent"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-meredith-gretchen",
+   "members": [
+    {
+     "name": "Meredith",
+     "agePublished": null,
+     "hometown": "Easton, Maryland",
+     "occupation": "Retired executive"
+    },
+    {
+     "name": "Gretchen",
+     "agePublished": null,
+     "hometown": "Easton, Maryland",
+     "occupation": "Retired flight attendant/nurse"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-lynn-alex",
+   "members": [
+    {
+     "name": "Lynn",
+     "agePublished": null,
+     "hometown": "West Hollywood, California",
+     "occupation": "Executive assistant"
+    },
+    {
+     "name": "Alex",
+     "agePublished": null,
+     "hometown": "West Hollywood, California",
+     "occupation": "Executive assistant"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-brian-greg",
+   "members": [
+    {
+     "name": "Brian",
+     "agePublished": null,
+     "hometown": "Santa Monica, California",
+     "occupation": "Actor and bartender"
+    },
+    {
+     "name": "Greg",
+     "agePublished": null,
+     "hometown": "Santa Monica, California",
+     "occupation": "Bouncer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-ray-deana",
+   "members": [
+    {
+     "name": "Ray",
+     "agePublished": null,
+     "hometown": "Canfield, Ohio",
+     "occupation": "Stockbroker"
+    },
+    {
+     "name": "Deana",
+     "agePublished": null,
+     "hometown": "Youngstown, Ohio",
+     "occupation": "Marketing executive"
+    }
+   ],
+   "note": "Profile only says Ray is 16 years older than Deana; no ages."
+  },
+  {
+   "id": "s7-susan-patrick",
+   "members": [
+    {
+     "name": "Susan",
+     "agePublished": null,
+     "hometown": "Hamilton, Ohio",
+     "occupation": "Director for judicial affairs"
+    },
+    {
+     "name": "Patrick",
+     "agePublished": null,
+     "hometown": "Hollywood, California",
+     "occupation": "Writer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-debbie-bianca",
+   "members": [
+    {
+     "name": "Debbie",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Photographer"
+    },
+    {
+     "name": "Bianca",
+     "agePublished": null,
+     "hometown": "Woodbridge, Virginia",
+     "occupation": "High school teacher"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-megan-heidi",
+   "members": [
+    {
+     "name": "Megan",
+     "agePublished": null,
+     "hometown": "Oak Park, California",
+     "occupation": "Fashion designer"
+    },
+    {
+     "name": "Heidi",
+     "agePublished": null,
+     "hometown": "Oak Park, California",
+     "occupation": "Stay-at-home mom"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s7-ryan-chuck",
+   "members": [
+    {
+     "name": "Ryan",
+     "agePublished": null,
+     "hometown": "Landrum, South Carolina",
+     "occupation": "General contractor"
+    },
+    {
+     "name": "Chuck",
+     "agePublished": null,
+     "hometown": "Inman, South Carolina",
+     "occupation": "Boiler tube sales"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

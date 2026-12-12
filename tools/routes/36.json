@@ -1,0 +1,124 @@
+{
+ "season": 36,
+ "start": {
+  "place": "Puerto Vallarta",
+  "country": "Mexico",
+  "lat": 20.655,
+  "lon": -105.24,
+  "venue": "The Westin Resort & Spa - Playa El Salado",
+  "wiki": "Puerto Vallarta",
+  "note": "Coordinates approximate."
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Puerto Vallarta",
+   "country": "Mexico",
+   "lat": 20.607,
+   "lon": -105.235,
+   "venue": "Plaza de Los Arcos del Malecón",
+   "wiki": "Los Arcos (Puerto Vallarta)",
+   "note": "Pit Stop had no rest period; last team eliminated but all remaining teams told to keep racing into leg 2."
+  },
+  {
+   "leg": 2,
+   "place": "Puerto Vallarta",
+   "country": "Mexico",
+   "lat": 20.603,
+   "lon": -105.231,
+   "venue": "Casa Kimberly",
+   "wiki": "Casa Kimberly",
+   "note": "Venue coordinates approximate."
+  },
+  {
+   "leg": 3,
+   "place": "El Peñol",
+   "country": "Colombia",
+   "lat": 6.22,
+   "lon": -75.19,
+   "venue": "Casa Loma - Finca Cafetera",
+   "wiki": "El Peñol, Antioquia",
+   "note": "Venue coordinates approximate (near Guatapé / El Peñón)."
+  },
+  {
+   "leg": 4,
+   "place": "Medellín",
+   "country": "Colombia",
+   "lat": 6.246,
+   "lon": -75.575,
+   "venue": "Parques del Río Medellín",
+   "wiki": "Medellín",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Santiago",
+   "country": "Chile",
+   "lat": -33.432,
+   "lon": -70.652,
+   "venue": "Estación Mapocho",
+   "wiki": "Estación Mapocho",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Córdoba",
+   "country": "Argentina",
+   "lat": -31.417,
+   "lon": -64.183,
+   "venue": "Plaza San Martín",
+   "wiki": "Córdoba, Argentina",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Montevideo",
+   "country": "Uruguay",
+   "lat": -34.887,
+   "lon": -56.108,
+   "venue": "Playa Malvín",
+   "wiki": "Malvín",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Hastings, Christ Church",
+   "country": "Barbados",
+   "lat": 13.075,
+   "lon": -59.598,
+   "venue": "Hastings Rocks",
+   "wiki": "Hastings, Barbados",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Puerto Plata",
+   "country": "Dominican Republic",
+   "lat": 19.797,
+   "lon": -70.69,
+   "venue": "Anfiteatro de Puerto Plata",
+   "wiki": "Puerto Plata",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "La Boca",
+   "country": "Dominican Republic",
+   "lat": 19.765,
+   "lon": -70.41,
+   "venue": "Wilson's Bar",
+   "wiki": "Cabarete",
+   "note": "UNSURE: La Boca location (near Cabarete, north coast) from memory; coordinates approximate to within a few km."
+  },
+  {
+   "leg": 11,
+   "place": "Philadelphia, Pennsylvania",
+   "country": "United States",
+   "lat": 40.05,
+   "lon": -74.983,
+   "venue": "Glen Foerd Estate",
+   "wiki": "Glen Foerd on the Delaware",
+   "note": ""
+  }
+ ]
+}

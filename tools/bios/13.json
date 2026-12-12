@@ -1,0 +1,203 @@
+{
+ "season": 13,
+ "teams": [
+  {
+   "id": "s13-nick-starr",
+   "members": [
+    {
+     "name": "Nick",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Actor"
+    },
+    {
+     "name": "Starr",
+     "agePublished": null,
+     "hometown": "Fort Worth, Texas",
+     "occupation": "NFL cheerleader"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13-ken-tina",
+   "members": [
+    {
+     "name": "Ken",
+     "agePublished": null,
+     "hometown": "Tampa, Florida",
+     "occupation": "Home builder"
+    },
+    {
+     "name": "Tina",
+     "agePublished": null,
+     "hometown": "Tampa, Florida",
+     "occupation": "CEO"
+    }
+   ],
+   "note": "Tina: infobox says President of BioPharmMed; profile says business owner and CEO."
+  },
+  {
+   "id": "s13-andrew-dan",
+   "members": [
+    {
+     "name": "Andrew",
+     "agePublished": null,
+     "hometown": "Tucson, Arizona",
+     "occupation": "Student"
+    },
+    {
+     "name": "Dan",
+     "agePublished": null,
+     "hometown": "Wilmington, Delaware",
+     "occupation": "College graduate"
+    }
+   ],
+   "note": "Infobox lists both as students; profile says Dan graduated last December."
+  },
+  {
+   "id": "s13-toni-dallas",
+   "members": [
+    {
+     "name": "Toni",
+     "agePublished": null,
+     "hometown": "Woodside, California",
+     "occupation": "Accounting consultant"
+    },
+    {
+     "name": "Dallas",
+     "agePublished": null,
+     "hometown": "Woodside, California",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13-terence-sarah",
+   "members": [
+    {
+     "name": "Terence",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Running coach"
+    },
+    {
+     "name": "Sarah",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Finance professional"
+    }
+   ],
+   "note": "Terence: profile says he sells real estate to pay the bills and coaches runners as his passion. Sarah: infobox 'Wall Street financialist', profile Wall Street worker with Wharton MBA."
+  },
+  {
+   "id": "s13-kelly-christy",
+   "members": [
+    {
+     "name": "Kelly",
+     "agePublished": null,
+     "hometown": "Houston, Texas",
+     "occupation": "Pharmaceutical sales rep"
+    },
+    {
+     "name": "Christy",
+     "agePublished": null,
+     "hometown": "Austin, Texas",
+     "occupation": "Business development rep"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13-aja-ty",
+   "members": [
+    {
+     "name": "Aja",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Makeup artist"
+    },
+    {
+     "name": "Ty",
+     "agePublished": null,
+     "hometown": "West Bloomfield, Michigan",
+     "occupation": "Banker"
+    }
+   ],
+   "note": "Profile says Ty works as a banker out of Detroit; infobox hometown West Bloomfield used."
+  },
+  {
+   "id": "s13-marisa-brooke",
+   "members": [
+    {
+     "name": "Marisa",
+     "agePublished": null,
+     "hometown": "Spartanburg, South Carolina",
+     "occupation": "Student"
+    },
+    {
+     "name": "Brooke",
+     "agePublished": null,
+     "hometown": "Columbia, South Carolina",
+     "occupation": "Graphic designer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13-mark-bill",
+   "members": [
+    {
+     "name": "Mark",
+     "agePublished": null,
+     "hometown": "San Diego, California",
+     "occupation": "Comic-Con CFO"
+    },
+    {
+     "name": "Bill",
+     "agePublished": null,
+     "hometown": "San Diego, California",
+     "occupation": "College aid administrator"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13-anthony-stephanie",
+   "members": [
+    {
+     "name": "Anthony",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Mortgage broker"
+    },
+    {
+     "name": "Stephanie",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Financial sales"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s13-anita-arthur",
+   "members": [
+    {
+     "name": "Anita",
+     "agePublished": null,
+     "hometown": "Eugene, Oregon",
+     "occupation": "Retired paralegal"
+    },
+    {
+     "name": "Arthur",
+     "agePublished": null,
+     "hometown": "Eugene, Oregon",
+     "occupation": "Playground maintenance"
+    }
+   ],
+   "note": "Occupations from infobox only; profile describes them as beekeepers/farmers."
+  }
+ ]
+}

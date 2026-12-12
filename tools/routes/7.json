@@ -1,0 +1,134 @@
+{
+ "season": 7,
+ "start": {
+  "place": "Long Beach, California",
+  "country": "United States",
+  "lat": 33.76,
+  "lon": -118.19,
+  "venue": "Shoreline Aquatic Park",
+  "wiki": "Long Beach Shoreline Marina",
+  "note": ""
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Cusco",
+   "country": "Peru",
+   "lat": -13.52,
+   "lon": -71.97,
+   "venue": "Convento de La Merced",
+   "wiki": "Cusco",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Santiago",
+   "country": "Chile",
+   "lat": -33.44,
+   "lon": -70.644,
+   "venue": "Cerro Santa Lucía - Neptune Fountain",
+   "wiki": "Cerro Santa Lucía",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Las Heras, Mendoza",
+   "country": "Argentina",
+   "lat": -32.85,
+   "lon": -68.83,
+   "venue": "Estancia San Isidro",
+   "wiki": "Las Heras Department",
+   "note": "Estancia San Isidro location approximate (Las Heras Department, Mendoza)."
+  },
+  {
+   "leg": 4,
+   "place": "Vicente Casares",
+   "country": "Argentina",
+   "lat": -35.0,
+   "lon": -58.78,
+   "venue": "La Martina Polo Ranch",
+   "wiki": "Vicente Casares",
+   "note": "Coordinates approximate (Vicente Casares, Cañuelas Partido, Buenos Aires Province)."
+  },
+  {
+   "leg": 5,
+   "place": "Soweto",
+   "country": "South Africa",
+   "lat": -26.27,
+   "lon": 27.86,
+   "venue": "Ngakane Street - Soweto Overlook",
+   "wiki": "Soweto",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Makgadikgadi Pans",
+   "country": "Botswana",
+   "lat": -20.7,
+   "lon": 25.5,
+   "venue": "Makgadikgadi Pans",
+   "wiki": "Makgadikgadi Pans National Park",
+   "note": "Coordinates approximate (middle of the pans)."
+  },
+  {
+   "leg": 7,
+   "place": "Khwai",
+   "country": "Botswana",
+   "lat": -19.15,
+   "lon": 23.78,
+   "venue": "Khwai River Lodge",
+   "wiki": "Khwai",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Jodhpur",
+   "country": "India",
+   "lat": 26.3,
+   "lon": 73.02,
+   "venue": "Jaswant Thada",
+   "wiki": "Jaswant Thada",
+   "note": "Leg 8 was a double leg (Khwai to Lucknow midpoint, then Jodhpur). Only one stop for the whole leg: the Jodhpur Pit Stop. Midpoint Lucknow (26.85, 80.95) not used."
+  },
+  {
+   "leg": 9,
+   "place": "Istanbul",
+   "country": "Turkey",
+   "lat": 41.085,
+   "lon": 29.057,
+   "venue": "Rumeli Hisarı",
+   "wiki": "Rumelihisarı",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "London",
+   "country": "England",
+   "lat": 51.504,
+   "lon": -0.078,
+   "venue": "Potters Fields Park",
+   "wiki": "Potters Fields Park",
+   "note": ""
+  },
+  {
+   "leg": 11,
+   "place": "Hopewell, Hanover",
+   "country": "Jamaica",
+   "lat": 18.45,
+   "lon": -77.95,
+   "venue": "Round Hill Hotel and Villas",
+   "wiki": "Hopewell, Hanover",
+   "note": "Coordinates approximate (Round Hill, Hanover Parish)."
+  },
+  {
+   "leg": 12,
+   "place": "Fort Lauderdale, Florida",
+   "country": "United States",
+   "lat": 26.1,
+   "lon": -80.1,
+   "venue": "Bonnet House",
+   "wiki": "Bonnet House",
+   "note": ""
+  }
+ ]
+}

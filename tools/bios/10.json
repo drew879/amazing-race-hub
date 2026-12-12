@@ -1,0 +1,221 @@
+{
+ "season": 10,
+ "teams": [
+  {
+   "id": "s10-tyler-james",
+   "members": [
+    {
+     "name": "Tyler",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Model"
+    },
+    {
+     "name": "James",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Model"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-rob-kimberly",
+   "members": [
+    {
+     "name": "Rob",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Bartender and real estate student"
+    },
+    {
+     "name": "Kimberly",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Public relations"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-lyn-karlyn",
+   "members": [
+    {
+     "name": "Lyn",
+     "agePublished": null,
+     "hometown": "Birmingham, Alabama",
+     "occupation": "Teacher"
+    },
+    {
+     "name": "Karlyn",
+     "agePublished": null,
+     "hometown": "Helena, Alabama",
+     "occupation": "Program analyst"
+    }
+   ],
+   "note": "Lyn: infobox says 4th grade teacher, profile says high school teacher; used 'Teacher'."
+  },
+  {
+   "id": "s10-dustin-kandice",
+   "members": [
+    {
+     "name": "Dustin",
+     "agePublished": null,
+     "hometown": "Seattle, Washington",
+     "occupation": "Graduate student"
+    },
+    {
+     "name": "Kandice",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Rockette"
+    }
+   ],
+   "note": "Dustin: profile says currently living in Seattle (infobox lists Riverside, California for season 10, Seattle for All-Stars); used profile. Occupation from profile (graduate student); infobox says Miss California 2005/Marketing director."
+  },
+  {
+   "id": "s10-erwin-godwin",
+   "members": [
+    {
+     "name": "Erwin",
+     "agePublished": null,
+     "hometown": "San Francisco, California",
+     "occupation": "Insurance company manager"
+    },
+    {
+     "name": "Godwin",
+     "agePublished": null,
+     "hometown": "San Francisco, California",
+     "occupation": "Financial analyst"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-david-mary",
+   "members": [
+    {
+     "name": "David",
+     "agePublished": null,
+     "hometown": "Stone, Kentucky",
+     "occupation": "Coal miner"
+    },
+    {
+     "name": "Mary",
+     "agePublished": null,
+     "hometown": "Stone, Kentucky",
+     "occupation": "Homemaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-peter-sarah",
+   "members": [
+    {
+     "name": "Peter",
+     "agePublished": null,
+     "hometown": "Laguna Beach, California",
+     "occupation": "Clinical prosthetist"
+    },
+    {
+     "name": "Sarah",
+     "agePublished": null,
+     "hometown": "Mission Viejo, California",
+     "occupation": "Motivational speaker"
+    }
+   ],
+   "note": "Sarah: profile says Mission Viejo, infobox says Trabuco Canyon; used profile."
+  },
+  {
+   "id": "s10-tom-terry",
+   "members": [
+    {
+     "name": "Tom",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "College admissions director"
+    },
+    {
+     "name": "Terry",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Special events director"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-duke-lauren",
+   "members": [
+    {
+     "name": "Duke",
+     "agePublished": null,
+     "hometown": "Warwick, Rhode Island",
+     "occupation": "Miniatures company owner"
+    },
+    {
+     "name": "Lauren",
+     "agePublished": null,
+     "hometown": "Warwick, Rhode Island",
+     "occupation": "Speech and language pathologist"
+    }
+   ],
+   "note": "Duke: infobox says tour company owner; profile says he owns My Little Town (miniature porcelain). Used profile-based label."
+  },
+  {
+   "id": "s10-kellie-jamie",
+   "members": [
+    {
+     "name": "Kellie",
+     "agePublished": null,
+     "hometown": "Columbia, South Carolina",
+     "occupation": "Student"
+    },
+    {
+     "name": "Jamie",
+     "agePublished": null,
+     "hometown": "Columbia, South Carolina",
+     "occupation": "Film production"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-vipul-arti",
+   "members": [
+    {
+     "name": "Vipul",
+     "agePublished": null,
+     "hometown": "Windermere, Florida",
+     "occupation": "Sales"
+    },
+    {
+     "name": "Arti",
+     "agePublished": null,
+     "hometown": "Windermere, Florida",
+     "occupation": "Nutritional educator"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s10-bilal-sa-eed",
+   "members": [
+    {
+     "name": "Bilal",
+     "agePublished": null,
+     "hometown": "Cleveland, Ohio",
+     "occupation": "Medical supply technician"
+    },
+    {
+     "name": "Sa'eed",
+     "agePublished": null,
+     "hometown": "Cleveland, Ohio",
+     "occupation": "Power lineman"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

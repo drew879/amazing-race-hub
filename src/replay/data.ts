@@ -11,6 +11,10 @@ export type ReplayLeg = {
   out: string[]
   /** Teams that came last on a non-elimination leg and kept racing. */
   saved: string[]
+  /** Teams that left the race before this leg without being eliminated. */
+  left?: string[]
+  /** Eliminated teams that were brought back for this leg. */
+  back?: string[]
 }
 
 export type ReplayData = { start: Stop; legs: ReplayLeg[] }

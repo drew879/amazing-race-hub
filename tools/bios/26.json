@@ -1,0 +1,38 @@
+{
+  "season": 26,
+  "teams": [
+    {"id": "s26-laura-tyler", "members": [
+      {"name": "Laura", "agePublished": 29, "hometown": "Los Angeles, California", "occupation": "Talent booker"},
+      {"name": "Tyler", "agePublished": 26, "hometown": "Santa Monica, California", "occupation": "Co-founder of HORSE"}], "note": ""},
+    {"id": "s26-jelani-jenny", "members": [
+      {"name": "Jelani", "agePublished": 32, "hometown": "New York, New York", "occupation": "Lawyer"},
+      {"name": "Jenny", "agePublished": 32, "hometown": "Los Angeles, California", "occupation": "Blogger and lawyer"}], "note": ""},
+    {"id": "s26-hayley-blair", "members": [
+      {"name": "Hayley", "agePublished": 28, "hometown": "St. Petersburg, Florida", "occupation": "Registered nurse"},
+      {"name": "Blair", "agePublished": 31, "hometown": "Amelia Island, Florida", "occupation": "Physician"}], "note": ""},
+    {"id": "s26-mike-rochelle", "members": [
+      {"name": "Mike", "agePublished": 26, "hometown": "Traverse City, Michigan", "occupation": "Pro wrestling promoter"},
+      {"name": "Rochelle", "agePublished": 29, "hometown": "Kalkaska, Michigan", "occupation": "Contract engineer"}], "note": ""},
+    {"id": "s26-matt-ashley", "members": [
+      {"name": "Matt", "agePublished": 30, "hometown": "Scarsdale, New York", "occupation": "Master hairstylist"},
+      {"name": "Ashley", "agePublished": 28, "hometown": "Scarsdale, New York", "occupation": "Hairstylist"}], "note": ""},
+    {"id": "s26-aly-steve", "members": [
+      {"name": "Aly", "agePublished": 24, "hometown": "Milwaukee, Wisconsin", "occupation": "Athlete and spokeswoman"},
+      {"name": "Steve", "agePublished": 31, "hometown": "Boston, Massachusetts", "occupation": "Olympic athlete"}], "note": ""},
+    {"id": "s26-jeff-jackie", "members": [
+      {"name": "Jeff", "agePublished": 26, "hometown": "Tampa, Florida", "occupation": "Account executive"},
+      {"name": "Jackie", "agePublished": 27, "hometown": "Las Vegas, Nevada", "occupation": "Professional dancer"}], "note": ""},
+    {"id": "s26-bergen-kurt", "members": [
+      {"name": "Bergen", "agePublished": 23, "hometown": "Sunnyvale, California", "occupation": "HR project manager"},
+      {"name": "Kurt", "agePublished": 24, "hometown": "Butler, Kentucky", "occupation": "Pageant consultant"}], "note": ""},
+    {"id": "s26-harley-jonathan", "members": [
+      {"name": "Harley", "agePublished": 41, "hometown": "New York, New York", "occupation": "Group fitness trainer"},
+      {"name": "Jonathan", "agePublished": 46, "hometown": "New York, New York", "occupation": "Entertainer"}], "note": ""},
+    {"id": "s26-libby-cj", "members": [
+      {"name": "Libby", "agePublished": 25, "hometown": "Tuskegee, Alabama", "occupation": "Medical support assistant"},
+      {"name": "CJ", "agePublished": 26, "hometown": "Tuskegee, Alabama", "occupation": "IT specialist"}], "note": ""},
+    {"id": "s26-jeff-lyda", "members": [
+      {"name": "Jeff", "agePublished": 57, "hometown": "McCall, Idaho", "occupation": "Airline pilot"},
+      {"name": "Lyda", "agePublished": 49, "hometown": "Scottsdale, Arizona", "occupation": "Flight attendant"}], "note": ""}
+  ]
+}

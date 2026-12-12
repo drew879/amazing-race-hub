@@ -1,0 +1,38 @@
+{
+  "season": 29,
+  "teams": [
+    {"id": "s29-brooke-scott", "members": [
+      {"name": "Brooke", "agePublished": 36, "hometown": "Lynbrook, New York", "occupation": "Business development director and attorney"},
+      {"name": "Scott", "agePublished": 34, "hometown": "Charlotte, North Carolina", "occupation": "University recruiting manager"}], "note": ""},
+    {"id": "s29-tara-joey", "members": [
+      {"name": "Tara", "agePublished": 38, "hometown": "Alexandria, Virginia", "occupation": "Army officer"},
+      {"name": "Joey", "agePublished": 46, "hometown": "Boston, Massachusetts", "occupation": "Police sergeant"}], "note": "Tara: profile hometown is 'Where the Army sends me', originally New Milford, Connecticut; currently resides in Alexandria, Virginia (used that)."},
+    {"id": "s29-london-logan", "members": [
+      {"name": "London", "agePublished": 27, "hometown": "New York, New York", "occupation": "Street artist"},
+      {"name": "Logan", "agePublished": 27, "hometown": "Navarre, Florida", "occupation": "Orthopedic device representative"}], "note": ""},
+    {"id": "s29-matt-redmond", "members": [
+      {"name": "Matt", "agePublished": 25, "hometown": "Steamboat Springs, Colorado", "occupation": "Professional snowboarder"},
+      {"name": "Redmond", "agePublished": 28, "hometown": "Fremont, California", "occupation": "Motivational speaker"}], "note": ""},
+    {"id": "s29-becca-floyd", "members": [
+      {"name": "Becca", "agePublished": 26, "hometown": "Pittsburgh, Pennsylvania", "occupation": "Rock climbing instructor"},
+      {"name": "Floyd", "agePublished": 21, "hometown": "Highlands Ranch, Colorado", "occupation": "College student"}], "note": "Floyd: profile and infobox spell the hometown 'Highland Ranch'; written as Highlands Ranch (actual city name)."},
+    {"id": "s29-liz-michael", "members": [
+      {"name": "Liz", "agePublished": 24, "hometown": "Maryville, Missouri", "occupation": "Auctioneer"},
+      {"name": "Michael", "agePublished": 37, "hometown": "Pittsburgh, Pennsylvania", "occupation": "Butcher"}], "note": ""},
+    {"id": "s29-vanck-ashton", "members": [
+      {"name": "Vanck", "agePublished": 28, "hometown": "St. Paul, Minnesota", "occupation": "Investment research analyst"},
+      {"name": "Ashton", "agePublished": 25, "hometown": "Fort Worth, Texas", "occupation": "Real estate agent"}], "note": ""},
+    {"id": "s29-shamir-sara", "members": [
+      {"name": "Shamir", "agePublished": 28, "hometown": "Bronx, New York", "occupation": "Banking associate"},
+      {"name": "Sara", "agePublished": 27, "hometown": "Baltimore, Maryland", "occupation": "Luxury real estate agent"}], "note": "Sara: profile says she moved to the Virgin Islands and Baltimore is her hometown; used Baltimore as stated Hometown."},
+    {"id": "s29-seth-olive", "members": [
+      {"name": "Seth", "agePublished": 37, "hometown": "Seattle, Washington", "occupation": "Police officer"},
+      {"name": "Olive", "agePublished": 24, "hometown": "Providence, Rhode Island", "occupation": "Firefighter"}], "note": ""},
+    {"id": "s29-jessie-francesca", "members": [
+      {"name": "Jessie", "agePublished": 28, "hometown": "Howland, Ohio", "occupation": "K-9 police officer"},
+      {"name": "Francesca", "agePublished": 33, "hometown": "Banning, California", "occupation": "Army soldier"}], "note": ""},
+    {"id": "s29-kevin-jenn", "members": [
+      {"name": "Kevin", "agePublished": 31, "hometown": "San Diego, California", "occupation": "Certified athletic trainer"},
+      {"name": "Jenn", "agePublished": 25, "hometown": "Palos Verdes, California", "occupation": "Professional model"}], "note": "Jenn: infobox spells 'Palos Verde'; profile says Palos Verdes (used)."}
+  ]
+}

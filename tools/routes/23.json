@@ -1,0 +1,133 @@
+{
+ "season": 23,
+ "start": {
+  "place": "Santa Clarita, California",
+  "country": "United States",
+  "lat": 34.38,
+  "lon": -118.53,
+  "venue": "Melody Ranch Motion Picture Studio",
+  "wiki": "Santa Clarita, California"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Iquique",
+   "country": "Chile",
+   "lat": -20.214,
+   "lon": -70.152,
+   "venue": "Teatro Municipal de Iquique",
+   "wiki": "Iquique",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "San José de Maipo",
+   "country": "Chile",
+   "lat": -33.64,
+   "lon": -70.35,
+   "venue": "Cascada de las Animas",
+   "wiki": "San José de Maipo",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Sintra",
+   "country": "Portugal",
+   "lat": 38.79,
+   "lon": -9.39,
+   "venue": "Castelo dos Mouros",
+   "wiki": "Castle of the Moors",
+   "note": ""
+  },
+  {
+   "leg": 4,
+   "place": "Vestvågøy",
+   "country": "Norway",
+   "lat": 68.26,
+   "lon": 13.83,
+   "venue": "Lofotr Viking Museum (Viking Longhouse)",
+   "wiki": "Lofotr Viking Museum",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Sopot",
+   "country": "Poland",
+   "lat": 54.446,
+   "lon": 18.57,
+   "venue": "Sopot Pier",
+   "wiki": "Sopot",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Vienna",
+   "country": "Austria",
+   "lat": 48.18,
+   "lon": 16.31,
+   "venue": "Schonbrunn Palace - Gloriette",
+   "wiki": "Schönbrunn Palace",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Yas Island, Abu Dhabi",
+   "country": "United Arab Emirates",
+   "lat": 24.47,
+   "lon": 54.6,
+   "venue": "Yas Marina Circuit - Champions' Podium",
+   "wiki": "Yas Marina Circuit",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Al Ain",
+   "country": "United Arab Emirates",
+   "lat": 24.06,
+   "lon": 55.78,
+   "venue": "Jebel Hafeet - Mercure Grand Hotel",
+   "wiki": "Jebel Hafeet",
+   "note": ""
+  },
+  {
+   "leg": 9,
+   "place": "Lembang",
+   "country": "Indonesia",
+   "lat": -6.825,
+   "lon": 107.616,
+   "venue": "Bosscha Observatory",
+   "wiki": "Bosscha Observatory",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Cisarua",
+   "country": "Indonesia",
+   "lat": -6.8,
+   "lon": 107.55,
+   "venue": "Curug Cimahi",
+   "wiki": "Cisarua, West Bandung",
+   "note": "Waterfall coordinates approximate."
+  },
+  {
+   "leg": 11,
+   "place": "Tokyo",
+   "country": "Japan",
+   "lat": 35.66,
+   "lon": 139.7,
+   "venue": "Konno Hachimangu Shrine",
+   "wiki": "Konno Hachimangu",
+   "note": ""
+  },
+  {
+   "leg": 12,
+   "place": "Juneau, Alaska",
+   "country": "United States",
+   "lat": 58.35,
+   "lon": -134.66,
+   "venue": "Outer Point Trail, North Douglas Highway",
+   "wiki": "Juneau, Alaska",
+   "note": ""
+  }
+ ]
+}

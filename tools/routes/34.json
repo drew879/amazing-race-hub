@@ -1,0 +1,113 @@
+{
+ "season": 34,
+ "start": {
+  "place": "Munich",
+  "country": "Germany",
+  "lat": 48.158,
+  "lon": 11.503,
+  "venue": "Nymphenburg Palace",
+  "wiki": "Nymphenburg Palace"
+ },
+ "stops": [
+  {
+   "leg": 1,
+   "place": "Munich",
+   "country": "Germany",
+   "lat": 48.145,
+   "lon": 11.601,
+   "venue": "Friedensengel",
+   "wiki": "Angel of Peace",
+   "note": ""
+  },
+  {
+   "leg": 2,
+   "place": "Innsbruck",
+   "country": "Austria",
+   "lat": 47.268,
+   "lon": 11.397,
+   "venue": "Hofburg Imperial Palace",
+   "wiki": "Hofburg, Innsbruck",
+   "note": ""
+  },
+  {
+   "leg": 3,
+   "place": "Florence",
+   "country": "Italy",
+   "lat": 43.772,
+   "lon": 11.245,
+   "venue": "Piazza Ognissanti",
+   "wiki": "Florence",
+   "note": "Mega Leg: began at Sanctuary of Madonna di San Luca, Bologna, and ended in Florence over two episodes; Wikipedia counts it as one leg and the column count (10) matches. Parser flagged column 3 and 8 as possibly split/combined; I could not verify how the fan wiki maps them."
+  },
+  {
+   "leg": 4,
+   "place": "Petra",
+   "country": "Jordan",
+   "lat": 30.328,
+   "lon": 35.443,
+   "venue": "Great Temple",
+   "wiki": "Great Temple (Petra)",
+   "note": ""
+  },
+  {
+   "leg": 5,
+   "place": "Amman",
+   "country": "Jordan",
+   "lat": 31.951,
+   "lon": 35.934,
+   "venue": "Nymphaeum",
+   "wiki": "Amman",
+   "note": ""
+  },
+  {
+   "leg": 6,
+   "place": "Domme",
+   "country": "France",
+   "lat": 44.798,
+   "lon": 1.226,
+   "venue": "Panorama",
+   "wiki": "Domme, Dordogne",
+   "note": ""
+  },
+  {
+   "leg": 7,
+   "place": "Toulouse",
+   "country": "France",
+   "lat": 43.597,
+   "lon": 1.431,
+   "venue": "Canal de Brienne - Pays d'Oc",
+   "wiki": "Toulouse",
+   "note": ""
+  },
+  {
+   "leg": 8,
+   "place": "Ronda",
+   "country": "Spain",
+   "lat": 36.742,
+   "lon": -5.167,
+   "venue": "Mirador de Ronda",
+   "wiki": "Ronda",
+   "note": "See season note: parser flagged column 8 as possibly split/combined."
+  },
+  {
+   "leg": 9,
+   "place": "Gullfoss",
+   "country": "Iceland",
+   "lat": 64.327,
+   "lon": -20.121,
+   "venue": "Gullfoss",
+   "wiki": "Gullfoss",
+   "note": ""
+  },
+  {
+   "leg": 10,
+   "place": "Nashville, Tennessee",
+   "country": "United States",
+   "lat": 36.161,
+   "lon": -86.778,
+   "venue": "Ryman Auditorium",
+   "wiki": "Ryman Auditorium",
+   "note": ""
+  }
+ ]
+}

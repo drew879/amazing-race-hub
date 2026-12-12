@@ -1,0 +1,203 @@
+{
+ "season": 20,
+ "teams": [
+  {
+   "id": "s20-rachel-dave",
+   "members": [
+    {
+     "name": "Rachel",
+     "agePublished": 30,
+     "hometown": "Madison, Wisconsin",
+     "occupation": "Project manager"
+    },
+    {
+     "name": "Dave",
+     "agePublished": 33,
+     "hometown": "Madison, Wisconsin",
+     "occupation": "U.S. Army officer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-art-jj",
+   "members": [
+    {
+     "name": "Art",
+     "agePublished": 43,
+     "hometown": "Temecula, California",
+     "occupation": "Border Patrol agent"
+    },
+    {
+     "name": "JJ",
+     "agePublished": 42,
+     "hometown": "Carlsbad, California",
+     "occupation": "Border Patrol agent"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-brendon-rachel",
+   "members": [
+    {
+     "name": "Brendon",
+     "agePublished": 31,
+     "hometown": "Westwood, California",
+     "occupation": "PhD student"
+    },
+    {
+     "name": "Rachel",
+     "agePublished": 27,
+     "hometown": "Westwood, California",
+     "occupation": "Event hostess"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-vanessa-ralph",
+   "members": [
+    {
+     "name": "Vanessa",
+     "agePublished": 31,
+     "hometown": "San Antonio, Texas",
+     "occupation": "Freelance writer"
+    },
+    {
+     "name": "Ralph",
+     "agePublished": 36,
+     "hometown": "San Antonio, Texas",
+     "occupation": "Bar owner"
+    }
+   ],
+   "note": "Profile hometown is San Antonio, Texas for both; infobox says Dallas (Vanessa) and Fort Worth (Ralph). Used profile."
+  },
+  {
+   "id": "s20-bopper-mark",
+   "members": [
+    {
+     "name": "Bopper",
+     "agePublished": 41,
+     "hometown": "Manchester, Kentucky",
+     "occupation": "Motorcycle mechanic"
+    },
+    {
+     "name": "Mark",
+     "agePublished": 45,
+     "hometown": "Manchester, Kentucky",
+     "occupation": "Former state inspector"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-nary-jamie",
+   "members": [
+    {
+     "name": "Nary",
+     "agePublished": 32,
+     "hometown": "Los Angeles, California",
+     "occupation": "Federal agent"
+    },
+    {
+     "name": "Jamie",
+     "agePublished": 33,
+     "hometown": "Los Angeles, California",
+     "occupation": "Federal agent"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-joey-danny",
+   "members": [
+    {
+     "name": "Joey",
+     "agePublished": 29,
+     "hometown": "Whitestone, New York",
+     "occupation": "Trainer"
+    },
+    {
+     "name": "Danny",
+     "agePublished": 27,
+     "hometown": "Holbrook, New York",
+     "occupation": "Nightclub promoter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-kerri-stacy",
+   "members": [
+    {
+     "name": "Kerri",
+     "agePublished": 30,
+     "hometown": "Gulfport, Mississippi",
+     "occupation": "Program coordinator"
+    },
+    {
+     "name": "Stacy",
+     "agePublished": 30,
+     "hometown": "Gulfport, Mississippi",
+     "occupation": "Self-employed"
+    }
+   ],
+   "note": "Stacy's stated occupation is 'Self Employed/\"Basketball\" Wife'; kept 'Self-employed'."
+  },
+  {
+   "id": "s20-elliot-andrew",
+   "members": [
+    {
+     "name": "Elliot",
+     "agePublished": 28,
+     "hometown": "Scottsdale, Arizona",
+     "occupation": "Musician"
+    },
+    {
+     "name": "Andrew",
+     "agePublished": 28,
+     "hometown": "Menlo Park, California",
+     "occupation": "MLS goalkeeper"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-dave-cherie",
+   "members": [
+    {
+     "name": "Dave",
+     "agePublished": 44,
+     "hometown": "New Port Richey, Florida",
+     "occupation": "Ambassador of laughter"
+    },
+    {
+     "name": "Cherie",
+     "agePublished": 44,
+     "hometown": "New Port Richey, Florida",
+     "occupation": "Ambassador of laughter"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s20-misa-maiya",
+   "members": [
+    {
+     "name": "Misa",
+     "agePublished": 27,
+     "hometown": "San Diego, California",
+     "occupation": "Car buyer"
+    },
+    {
+     "name": "Maiya",
+     "agePublished": 25,
+     "hometown": "San Diego, California",
+     "occupation": "Professional golfer"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

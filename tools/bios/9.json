@@ -1,0 +1,203 @@
+{
+ "season": 9,
+ "teams": [
+  {
+   "id": "s9-bj-tyler",
+   "members": [
+    {
+     "name": "BJ",
+     "agePublished": null,
+     "hometown": "Los Angeles, California",
+     "occupation": "Online tutor"
+    },
+    {
+     "name": "Tyler",
+     "agePublished": null,
+     "hometown": "San Francisco, California",
+     "occupation": "Filmmaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-eric-jeremy",
+   "members": [
+    {
+     "name": "Eric",
+     "agePublished": null,
+     "hometown": "Deerfield Beach, Florida",
+     "occupation": "Waiter and bartender"
+    },
+    {
+     "name": "Jeremy",
+     "agePublished": null,
+     "hometown": "Pompano Beach, Florida",
+     "occupation": "Valet"
+    }
+   ],
+   "note": "Profile says the pair are from Fort Lauderdale, Florida; hometowns taken from infobox."
+  },
+  {
+   "id": "s9-ray-yolanda",
+   "members": [
+    {
+     "name": "Ray",
+     "agePublished": null,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Attorney"
+    },
+    {
+     "name": "Yolanda",
+     "agePublished": null,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Science teacher"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-joseph-monica",
+   "members": [
+    {
+     "name": "Joseph",
+     "agePublished": null,
+     "hometown": "Fort Smith, Arkansas",
+     "occupation": "Homebuilder"
+    },
+    {
+     "name": "Monica",
+     "agePublished": null,
+     "hometown": "Fort Smith, Arkansas",
+     "occupation": "Student"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-fran-barry",
+   "members": [
+    {
+     "name": "Fran",
+     "agePublished": 61,
+     "hometown": "Silverthorne, Colorado",
+     "occupation": "Retired accountant"
+    },
+    {
+     "name": "Barry",
+     "agePublished": 63,
+     "hometown": "Silverthorne, Colorado",
+     "occupation": "Retired physician"
+    }
+   ],
+   "note": "Infobox spells town 'Silverthorn'; profile says Summit County, Colorado. Used Silverthorne."
+  },
+  {
+   "id": "s9-lake-michelle",
+   "members": [
+    {
+     "name": "Lake",
+     "agePublished": null,
+     "hometown": "Hattiesburg, Mississippi",
+     "occupation": "Dentist"
+    },
+    {
+     "name": "Michelle",
+     "agePublished": null,
+     "hometown": "Hattiesburg, Mississippi",
+     "occupation": "Homemaker"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-dave-lori",
+   "members": [
+    {
+     "name": "Dave",
+     "agePublished": null,
+     "hometown": "Manhattan, Kansas",
+     "occupation": "Musician"
+    },
+    {
+     "name": "Lori",
+     "agePublished": null,
+     "hometown": "Manhattan, Kansas",
+     "occupation": "Assistant manager"
+    }
+   ],
+   "note": "Profile calls him David."
+  },
+  {
+   "id": "s9-danielle-dani",
+   "members": [
+    {
+     "name": "Danielle",
+     "agePublished": null,
+     "hometown": "Staten Island, New York",
+     "occupation": "College graduate"
+    },
+    {
+     "name": "Dani",
+     "agePublished": null,
+     "hometown": "Staten Island, New York",
+     "occupation": "College graduate"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-wanda-desiree",
+   "members": [
+    {
+     "name": "Wanda",
+     "agePublished": null,
+     "hometown": "Smyrna, Georgia",
+     "occupation": "Corporate trainer"
+    },
+    {
+     "name": "Desiree",
+     "agePublished": null,
+     "hometown": "New York City, New York",
+     "occupation": "Writer"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-lisa-joni",
+   "members": [
+    {
+     "name": "Lisa",
+     "agePublished": null,
+     "hometown": "Santa Rosa Beach, Florida",
+     "occupation": "Children's minister"
+    },
+    {
+     "name": "Joni",
+     "agePublished": null,
+     "hometown": "Katy, Texas",
+     "occupation": "Realtor and artist"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "s9-john-scott",
+   "members": [
+    {
+     "name": "John",
+     "agePublished": null,
+     "hometown": "Boston, Massachusetts",
+     "occupation": "Wealth manager and artist"
+    },
+    {
+     "name": "Scott",
+     "agePublished": null,
+     "hometown": "West Harwich, Massachusetts",
+     "occupation": "Sales"
+    }
+   ],
+   "note": "Profile: John lives in Boston (infobox Dorchester); Scott on Cape Cod (infobox West Harwich, used)."
+  }
+ ]
+}
