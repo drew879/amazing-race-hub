@@ -421,8 +421,8 @@
    "name": "Amy & Maya",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 26,
@@ -438,8 +438,8 @@
    "name": "Laura & Tyler",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 27,
@@ -455,8 +455,8 @@
    "name": "Kelsey & Joey",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 28,
@@ -472,8 +472,8 @@
    "name": "Dana & Matt",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 29,
@@ -489,8 +489,8 @@
    "name": "Brooke & Scott",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 30,
@@ -506,8 +506,8 @@
    "name": "Cody & Jessica",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 31,
@@ -523,8 +523,8 @@
    "name": "Colin & Christie",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 32,

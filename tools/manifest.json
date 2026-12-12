@@ -3558,16 +3558,16 @@
    417,
    626
   ],
-  "faces": 1,
+  "faces": 2,
   "portrait": [
    417,
    521
   ],
   "focal": [
-   0.523,
-   0.201
+   0.543,
+   0.313
   ],
-  "faceFrac": 0.18,
+  "faceFrac": 0.17,
   "season": 14,
   "file": "S14 SteveLinda.jpg"
  },
@@ -6161,16 +6161,16 @@
    800,
    1045
   ],
-  "faces": 1,
+  "faces": 2,
   "portrait": [
    800,
    1000
   ],
   "focal": [
-   0.654,
-   0.345
+   0.542,
+   0.268
   ],
-  "faceFrac": 0.134,
+  "faceFrac": 0.149,
   "season": 29,
   "file": "S29 LizMichael.jpg"
  },

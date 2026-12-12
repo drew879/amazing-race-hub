@@ -60,6 +60,11 @@ function buildModel(data: ReplayData, teams: Team[]) {
     beats.push({ leg: k, kind: 'travel', dur: flight * LEAD, fly: [0, flight] })
     beats.push({ leg: k, kind: 'board', dur: MOVE + HOLD, fly: [flight * LEAD, flight] })
     if (k === total) {
+      // A few finales start with four teams and cut one on the way to the finish line.
+      if (leg.out.length) {
+        beats.push({ leg: k, kind: 'out', dur: 3 })
+        for (const id of leg.out) fxOf.set(id, FX[gags++ % FX.length])
+      }
       settled[k] = beats.length
       beats.push({ leg: k, kind: 'finish', dur: Infinity })
       return
@@ -105,7 +110,7 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
     if (i + 1 > shown) return
     outs = outs.filter((o) => !l.back?.includes(o.id))
     for (const id of l.left ?? []) outs.push({ id, leg: i + 1 })
-    if (i + 1 < k || kind === 'rest') for (const id of l.out) outs.push({ id, leg: i + 1 })
+    if (i + 1 < k || kind === 'rest' || kind === 'finish') for (const id of l.out) outs.push({ id, leg: i + 1 })
   })
 
   let ids: string[]
@@ -117,7 +122,7 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
   } else if (kind === 'travel') {
     ids = lineup(k)
     from = k - 1
-  } else if (kind === 'rest') ids = after(k)
+  } else if (kind === 'rest' || kind === 'finish') ids = after(k)
   else ids = legs[k - 1].order
 
   // During the board beat each row travels from where it stood before the leg.

@@ -25,7 +25,13 @@ def fetch(fname):
         open(dst,'wb').write(urllib.request.urlopen(req,timeout=60).read())
     return dst
 
+# Photos where the detector misses someone: face boxes set by hand (x, y, width, height), left to right.
+MANUAL={'S14_SteveLinda.jpg':[(174,68,82,81),(190,170,96,96)],
+        'S29_LizMichael.jpg':[(262,66,161,162),(457,321,136,136)]}
+
 def faces(path, n):
+    if os.path.basename(path) in MANUAL:
+        im=cv2.imread(path, cv2.IMREAD_COLOR); return MANUAL[os.path.basename(path)], (im.shape[1], im.shape[0])
     img=cv2.imread(path, cv2.IMREAD_COLOR)
     rgb=cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
     h,w=rgb.shape[:2]
@@ -74,7 +80,8 @@ def process(fname, team_id, n=2, heads_only=False, winner=True):
     rec['focal']=[round((cx-x0)/cw,3), round((cy-y0)/ch,3)]
     rec['faceFrac']=round(F/ch,3)
     # square team thumb around all faces
-    side=max((right-left)+0.9*F, 2.3*F); side=min(side,W,H)
+    bottom=max(f[1]+f[3] for f in fs)
+    side=max((right-left)+0.9*F, (bottom-top)+1.1*F, 2.3*F); side=min(side,W,H)   # also tall enough when one head sits well above the other
     sx=clamp(cx-side/2,0,W-side); sy=clamp(cy-side*0.46,0,H-side)
     im.crop(tuple(int(round(v)) for v in (sx,sy,sx+side,sy+side))).resize((192,192),Image.LANCZOS).save(f'{OUT}/t/{team_id}.webp',quality=82,method=6)
     return heads(im, fs, team_id, rec, W, H) if winner else rec
