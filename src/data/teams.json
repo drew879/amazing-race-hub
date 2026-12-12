@@ -98,7 +98,7 @@
     0.5,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 12
   },
   {
    "id": "s5-kami-karli",
@@ -123,7 +123,7 @@
     0.5,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 10
   },
   {
    "id": "s5-charla-mirna",
@@ -148,7 +148,7 @@
     0.5,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 7
   },
   {
    "id": "s5-marshall-lance",
@@ -173,7 +173,7 @@
     0.553,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 6
   },
   {
    "id": "s5-bob-joyce",
@@ -198,7 +198,7 @@
     0.518,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 4
   },
   {
    "id": "s5-jim-marsha",
@@ -223,7 +223,7 @@
     0.511,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 3
   },
   {
    "id": "s5-alison-donny",
@@ -248,7 +248,7 @@
     0.497,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 2
   },
   {
    "id": "s5-dennis-erika",
@@ -273,7 +273,7 @@
     0.531,
     0.33
    ],
-   "outLeg": null
+   "outLeg": 1
   }
  ],
  "17": [

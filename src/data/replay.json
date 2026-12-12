@@ -1,4 +1,291 @@
 {
+ "5": {
+  "start": {
+   "place": "Santa Monica, California",
+   "country": "United States",
+   "lat": 34.01,
+   "lon": -118.5
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Punta Ballena",
+     "country": "Uruguay",
+     "lat": -34.91,
+     "lon": -55.04
+    },
+    "order": [
+     "s5-alison-donny",
+     "s5-marshall-lance",
+     "s5-linda-karen",
+     "s5-bob-joyce",
+     "s5-charla-mirna",
+     "s5-brandon-nicole",
+     "s5-colin-christie",
+     "s5-chip-kim",
+     "s5-kami-karli",
+     "s5-jim-marsha",
+     "s5-dennis-erika"
+    ],
+    "out": [
+     "s5-dennis-erika"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "San Antonio de Areco",
+     "country": "Argentina",
+     "lat": -34.25,
+     "lon": -59.47
+    },
+    "order": [
+     "s5-brandon-nicole",
+     "s5-charla-mirna",
+     "s5-jim-marsha",
+     "s5-linda-karen",
+     "s5-bob-joyce",
+     "s5-colin-christie",
+     "s5-marshall-lance",
+     "s5-chip-kim",
+     "s5-kami-karli",
+     "s5-alison-donny"
+    ],
+    "out": [
+     "s5-alison-donny"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Bariloche",
+     "country": "Argentina",
+     "lat": -41.09,
+     "lon": -71.56
+    },
+    "order": [
+     "s5-colin-christie",
+     "s5-charla-mirna",
+     "s5-brandon-nicole",
+     "s5-bob-joyce",
+     "s5-kami-karli",
+     "s5-linda-karen",
+     "s5-chip-kim",
+     "s5-marshall-lance",
+     "s5-jim-marsha"
+    ],
+    "out": [
+     "s5-jim-marsha"
+    ],
+    "saved": []
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Pushkin",
+     "country": "Russia",
+     "lat": 59.72,
+     "lon": 30.4
+    },
+    "order": [
+     "s5-chip-kim",
+     "s5-colin-christie",
+     "s5-marshall-lance",
+     "s5-charla-mirna",
+     "s5-brandon-nicole",
+     "s5-linda-karen",
+     "s5-kami-karli",
+     "s5-bob-joyce"
+    ],
+    "out": [
+     "s5-bob-joyce"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Giza",
+     "country": "Egypt",
+     "lat": 29.975,
+     "lon": 31.14
+    },
+    "order": [
+     "s5-colin-christie",
+     "s5-charla-mirna",
+     "s5-brandon-nicole",
+     "s5-chip-kim",
+     "s5-marshall-lance",
+     "s5-kami-karli",
+     "s5-linda-karen"
+    ],
+    "out": [],
+    "saved": [
+     "s5-linda-karen"
+    ]
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Luxor",
+     "country": "Egypt",
+     "lat": 25.67,
+     "lon": 32.63
+    },
+    "order": [
+     "s5-colin-christie",
+     "s5-chip-kim",
+     "s5-kami-karli",
+     "s5-brandon-nicole",
+     "s5-charla-mirna",
+     "s5-linda-karen",
+     "s5-marshall-lance"
+    ],
+    "out": [
+     "s5-marshall-lance"
+    ],
+    "saved": []
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Lake Manyara",
+     "country": "Tanzania",
+     "lat": -3.37,
+     "lon": 35.83
+    },
+    "order": [
+     "s5-chip-kim",
+     "s5-colin-christie",
+     "s5-linda-karen",
+     "s5-brandon-nicole",
+     "s5-kami-karli",
+     "s5-charla-mirna"
+    ],
+    "out": [
+     "s5-charla-mirna"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Dubai desert",
+     "country": "United Arab Emirates",
+     "lat": 24.99,
+     "lon": 55.62
+    },
+    "order": [
+     "s5-colin-christie",
+     "s5-brandon-nicole",
+     "s5-chip-kim",
+     "s5-linda-karen",
+     "s5-kami-karli"
+    ],
+    "out": [],
+    "saved": [
+     "s5-kami-karli"
+    ]
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Kolkata",
+     "country": "India",
+     "lat": 22.545,
+     "lon": 88.34
+    },
+    "order": [
+     "s5-colin-christie",
+     "s5-chip-kim",
+     "s5-linda-karen",
+     "s5-kami-karli",
+     "s5-brandon-nicole"
+    ],
+    "out": [],
+    "saved": [
+     "s5-brandon-nicole"
+    ]
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Rotorua",
+     "country": "New Zealand",
+     "lat": -38.14,
+     "lon": 176.25
+    },
+    "order": [
+     "s5-colin-christie",
+     "s5-linda-karen",
+     "s5-brandon-nicole",
+     "s5-chip-kim",
+     "s5-kami-karli"
+    ],
+    "out": [
+     "s5-kami-karli"
+    ],
+    "saved": []
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Manila",
+     "country": "Philippines",
+     "lat": 14.555,
+     "lon": 120.98
+    },
+    "order": [
+     "s5-chip-kim",
+     "s5-linda-karen",
+     "s5-brandon-nicole",
+     "s5-colin-christie"
+    ],
+    "out": [],
+    "saved": [
+     "s5-colin-christie"
+    ]
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "El Nido",
+     "country": "Philippines",
+     "lat": 11.08,
+     "lon": 119.39
+    },
+    "order": [
+     "s5-brandon-nicole",
+     "s5-chip-kim",
+     "s5-colin-christie",
+     "s5-linda-karen"
+    ],
+    "out": [
+     "s5-linda-karen"
+    ],
+    "saved": []
+   },
+   {
+    "n": 13,
+    "to": {
+     "place": "Dallas, Texas",
+     "country": "United States",
+     "lat": 32.79,
+     "lon": -96.83
+    },
+    "order": [
+     "s5-chip-kim",
+     "s5-colin-christie",
+     "s5-brandon-nicole"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ },
  "17": {
   "start": {
    "place": "Gloucester, Massachusetts",

@@ -1,6 +1,6 @@
 """Leg-by-leg replay data: placements from the wiki leaderboard, plus the pit stop of each leg."""
 import json, os, re, sys
-from wiki import wikitext
+from legs import leaderboard
 HERE=os.path.dirname(os.path.abspath(__file__))
 def slug(name): return re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
 
@@ -21,53 +21,43 @@ ROUTES={
       {'place':'Seoul','country':'South Korea','lat':37.565,'lon':126.98},
       {'place':'Beverly Hills, California','country':'United States','lat':34.09,'lon':-118.40},
      ]},
+ 5:{'start':{'place':'Santa Monica, California','country':'United States','lat':34.01,'lon':-118.50},
+     'stops':[
+      {'place':'Punta Ballena','country':'Uruguay','lat':-34.91,'lon':-55.04},
+      {'place':'San Antonio de Areco','country':'Argentina','lat':-34.25,'lon':-59.47},
+      {'place':'Bariloche','country':'Argentina','lat':-41.09,'lon':-71.56},
+      {'place':'Pushkin','country':'Russia','lat':59.72,'lon':30.40},
+      {'place':'Giza','country':'Egypt','lat':29.975,'lon':31.14},
+      {'place':'Luxor','country':'Egypt','lat':25.67,'lon':32.63},
+      {'place':'Lake Manyara','country':'Tanzania','lat':-3.37,'lon':35.83},
+      {'place':'Dubai desert','country':'United Arab Emirates','lat':24.99,'lon':55.62},
+      {'place':'Kolkata','country':'India','lat':22.545,'lon':88.34},
+      {'place':'Rotorua','country':'New Zealand','lat':-38.14,'lon':176.25},
+      {'place':'Manila','country':'Philippines','lat':14.555,'lon':120.98},
+      {'place':'El Nido','country':'Philippines','lat':11.08,'lon':119.39},
+      {'place':'Dallas, Texas','country':'United States','lat':32.79,'lon':-96.83},
+     ]},
 }
 
-def leaderboard(n):
-    wt=wikitext(f'The Amazing Race {n}')
-    sec=wt[wt.index('==Leaderboard=='):]
-    sec=sec[:sec.index("! colspan=\"2\"|Notes")]
-    rows=sec.split('\n|-')[1:]
-    teams=[]
-    for row in rows:
-        m=re.search(r"\[\[([^\]|]+)\]\]", row)
-        if not m: continue
-        cells=[c for c in row.split('\n') if c.startswith('|') and 'align="left"' not in c]
-        legs=[]
-        for c in cells:
-            if 'colspan' in c or 'background-color' in c: break   # greyed out after elimination
-            num=re.search(r'\|\s*(?:\{\{[^|}]+\|)?(\d+)', c)
-            if not num: break
-            kind='elim' if '{{Eliminated' in c else 'saved' if '{{Non-Elimination' in c else 'ok'
-            legs.append((int(num.group(1)),kind))
-        teams.append((m.group(1),legs))
-    return teams
-
 def build(n):
-    teams=leaderboard(n); route=ROUTES[n]
-    nlegs=max(len(l) for _,l in teams)
-    # the last two cells of a full row are the average and roadblock tally, not legs
-    nlegs=len(route['stops'])
-    legs=[]
+    nlegs, split, teams = leaderboard(n)
+    route = ROUTES[n]
+    assert len(route['stops']) == nlegs, (n, nlegs, len(route['stops']))
+    final = {name: i for i, (name, _) in enumerate(teams)}   # rows are in finishing order, which settles ties
+    legs = []
     for i in range(nlegs):
-        here=[(l[i][0],name,l[i][1]) for name,l in teams if len(l)>i and i<len(l)]
-        here=[h for h in here if True]
-        # teams still racing in this leg
-        racing=[(p,name,k) for p,name,k in here]
-        racing.sort()
-        places=[p for p,_,_ in racing]
-        assert places==list(range(1,len(places)+1)), (n,i+1,places)
-        out=[name for p,name,k in racing if k=='elim']
-        saved=[name for p,name,k in racing if k=='saved']
-        legs.append({'n':i+1,'to':route['stops'][i],'order':[f's{n}-{slug(name)}' for _,name,_ in racing],
-                     'out':[f's{n}-{slug(x)}' for x in out],'saved':[f's{n}-{slug(x)}' for x in saved]})
-    return {'start':route['start'],'legs':legs}
+        racing = sorted((cell[0], final[name], name, cell[1]) for name, row in teams if (cell := row[i]) and cell[0])
+        places = [p for p, *_ in racing]
+        assert places == list(range(1, len(places) + 1)), (n, i + 1, places)
+        tid = lambda name: f's{n}-{slug(name)}'
+        legs.append({'n': i + 1, 'to': route['stops'][i], 'order': [tid(x[2]) for x in racing],
+                     'out': [tid(x[2]) for x in racing if x[3] == 'elim'], 'saved': [tid(x[2]) for x in racing if x[3] == 'saved']})
+    return {'start': route['start'], 'legs': legs}
 
-if __name__=='__main__':
-    out={}
-    for n in ROUTES:
-        # leaderboard rows carry two trailing stat cells for teams that ran every leg; trim them
-        out[str(n)]=build(n)
+if __name__ == '__main__':
+    out = {}
+    for n in sorted(ROUTES):
+        out[str(n)] = build(n)
         for leg in out[str(n)]['legs']:
             print(n, leg['n'], leg['to']['place'], len(leg['order']), 'first', leg['order'][0], 'out', leg['out'], 'saved', leg['saved'])
-    json.dump(out, open(os.path.join(HERE,'..','src','data','replay.json'),'w'), indent=1, ensure_ascii=False)
+    json.dump(out, open(os.path.join(HERE, '..', 'src', 'data', 'replay.json'), 'w'), indent=1, ensure_ascii=False)

@@ -51,7 +51,13 @@ P={
  's5-dennis-erika':    ('Once Engaged',[('Dennis',age((1977,1,30),S5),'West Nyack, New York','Mortgage broker'),('Erika',age((1978,9,18),S5),'Piermont, New York','Wedding planner')]),
 }
 # leg in which each team left the race (from the wiki leaderboards); None = reached the final leg
-OUT_LEG={'s17-ron-tony':1,'s17-andie-jenna':2,'s17-connor-jonathan':4,'s17-katie-rachel':5,'s17-michael-kevin':7,'s17-gary-mallory':8,'s17-chad-stephanie':9,'s17-nick-vicki':11}
+# The leg each team left the race in, from the leaderboard (tools/legs.py writes legs_all.json)
+_legs=json.load(open('legs_all.json'))
+OUT_LEG={}
+for _n,_info in _legs.items():
+    for _label,_row in _info['teams'].items():
+        _last=max(i for i,c in enumerate(_row) if c)
+        if _row[_last][1] in ('elim','withdrew'): OUT_LEG[f's{_n}-{slug(_label)}']=_last+1
 teams={}
 for n in sorted(PILOT):
     lst=[]
