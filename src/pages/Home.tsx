@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { AlertDialog, Badge, Box, Button, Checkbox, Flex, Heading, Progress, Switch, Text } from '@radix-ui/themes'
+import { AlertDialog, Box, Button, Checkbox, Flex, Heading, Progress, Switch, Text } from '@radix-ui/themes'
 import { ArrowDownIcon, ArrowUpIcon, ChevronRightIcon, Link2Icon, LockClosedIcon, MobileIcon } from '@radix-ui/react-icons'
 import { motion } from 'motion/react'
 import { headUrl, seasons, type Season } from '../data'
@@ -154,18 +154,14 @@ function SortButton(props: { label: string; active: boolean; dir: 1 | -1; onClic
   )
 }
 
-/** While seasons are still being added, the ones with team pages are marked. Once all have them, nothing is. */
-const rollingOut = !seasons.every((s) => s.hasTeams)
-
 function SeasonRow({ season: s, seen, onToggle }: { season: Season; seen: boolean; onToggle: () => void }) {
-  const ready = rollingOut && s.hasTeams
   return (
     <motion.li
       layout="position"
       transition={{ type: 'spring', stiffness: 420, damping: 38 }}
       className="season"
       data-seen={seen}
-      data-sub={!!(s.subtitle || ready)}
+      data-sub={!!s.subtitle}
     >
       <button className="row season-main" onClick={() => goSeason(s.n)} aria-label={`Open Season ${s.n}`}>
         <span className="cell-season">
@@ -193,18 +189,11 @@ function SeasonRow({ season: s, seen, onToggle }: { season: Season; seen: boolea
       <label className="seen-hit">
         <Checkbox size="3" checked={seen} onCheckedChange={onToggle} aria-label={`Season ${s.n} seen`} />
       </label>
-      {(s.subtitle || ready) && (
+      {s.subtitle && (
         <span className="subtitle">
-          {s.subtitle && (
-            <Text size="1" color="gray">
-              {s.subtitle}
-            </Text>
-          )}
-          {ready && (
-            <Badge size="1" variant="soft" radius="full">
-              Teams ready
-            </Badge>
-          )}
+          <Text size="1" color="gray">
+            {s.subtitle}
+          </Text>
         </span>
       )}
       {seen && (
