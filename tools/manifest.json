@@ -349,8 +349,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.466,
@@ -358,7 +358,8 @@
   ],
   "faceFrac": 0.114,
   "season": 9,
-  "file": "S9 BJTyler.jpg"
+  "file": "S9 BJTyler.jpg",
+  "upscaled": "bytedance"
  },
  "s10-tyler-james": {
   "id": "s10-tyler-james",
@@ -483,8 +484,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.462,
@@ -492,7 +493,8 @@
   ],
   "faceFrac": 0.102,
   "season": 16,
-  "file": "S16 DanJordan.jpg"
+  "file": "S16 DanJordan.jpg",
+  "upscaled": "bytedance"
  },
  "s17-nat-kat": {
   "id": "s17-nat-kat",
@@ -844,8 +846,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.447,
@@ -853,7 +855,8 @@
   ],
   "faceFrac": 0.091,
   "season": 25,
-  "file": "S25 AmyMaya.jpg"
+  "file": "S25 AmyMaya.jpg",
+  "upscaled": "bytedance"
  },
  "s26-laura-tyler": {
   "id": "s26-laura-tyler",
@@ -2440,8 +2443,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.472,
@@ -2449,7 +2452,8 @@
   ],
   "faceFrac": 0.128,
   "season": 9,
-  "file": "S9 EricJeremy.jpg"
+  "file": "S9 EricJeremy.jpg",
+  "upscaled": "bytedance"
  },
  "s9-ray-yolanda": {
   "id": "s9-ray-yolanda",
@@ -2459,8 +2463,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.514,
@@ -2468,7 +2472,8 @@
   ],
   "faceFrac": 0.105,
   "season": 9,
-  "file": "S9 RayYolanda.jpg"
+  "file": "S9 RayYolanda.jpg",
+  "upscaled": "bytedance"
  },
  "s9-joseph-monica": {
   "id": "s9-joseph-monica",
@@ -2478,8 +2483,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.544,
@@ -2487,7 +2492,8 @@
   ],
   "faceFrac": 0.126,
   "season": 9,
-  "file": "S9 JosephMonica.jpg"
+  "file": "S9 JosephMonica.jpg",
+  "upscaled": "bytedance"
  },
  "s9-fran-barry": {
   "id": "s9-fran-barry",
@@ -2497,8 +2503,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.475,
@@ -2506,7 +2512,8 @@
   ],
   "faceFrac": 0.14,
   "season": 9,
-  "file": "S9 FranBarry.jpg"
+  "file": "S9 FranBarry.jpg",
+  "upscaled": "bytedance"
  },
  "s9-lake-michelle": {
   "id": "s9-lake-michelle",
@@ -2516,8 +2523,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.481,
@@ -2525,7 +2532,8 @@
   ],
   "faceFrac": 0.114,
   "season": 9,
-  "file": "S9 LakeMichelle.jpg"
+  "file": "S9 LakeMichelle.jpg",
+  "upscaled": "bytedance"
  },
  "s9-dave-lori": {
   "id": "s9-dave-lori",
@@ -2535,8 +2543,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.541,
@@ -2544,7 +2552,8 @@
   ],
   "faceFrac": 0.138,
   "season": 9,
-  "file": "S9 DaveLori.jpg"
+  "file": "S9 DaveLori.jpg",
+  "upscaled": "bytedance"
  },
  "s9-danielle-dani": {
   "id": "s9-danielle-dani",
@@ -2554,8 +2563,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.525,
@@ -2563,7 +2572,8 @@
   ],
   "faceFrac": 0.126,
   "season": 9,
-  "file": "S9 DanielleDani.jpg"
+  "file": "S9 DanielleDani.jpg",
+  "upscaled": "bytedance"
  },
  "s9-wanda-desiree": {
   "id": "s9-wanda-desiree",
@@ -2573,8 +2583,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.474,
@@ -2582,7 +2592,8 @@
   ],
   "faceFrac": 0.116,
   "season": 9,
-  "file": "S9 WandaDesiree.jpg"
+  "file": "S9 WandaDesiree.jpg",
+  "upscaled": "bytedance"
  },
  "s9-lisa-joni": {
   "id": "s9-lisa-joni",
@@ -2592,8 +2603,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.505,
@@ -2601,7 +2612,8 @@
   ],
   "faceFrac": 0.114,
   "season": 9,
-  "file": "S9 LisaJoni.jpg"
+  "file": "S9 LisaJoni.jpg",
+  "upscaled": "bytedance"
  },
  "s9-john-scott": {
   "id": "s9-john-scott",
@@ -2611,8 +2623,8 @@
   ],
   "faces": 2,
   "portrait": [
-   266,
-   332
+   1080,
+   1350
   ],
   "focal": [
    0.477,
@@ -2620,7 +2632,8 @@
   ],
   "faceFrac": 0.128,
   "season": 9,
-  "file": "S9 JohnScott.jpg"
+  "file": "S9 JohnScott.jpg",
+  "upscaled": "bytedance"
  },
  "s10-rob-kimberly": {
   "id": "s10-rob-kimberly",
@@ -3818,8 +3831,8 @@
   ],
   "faces": 2,
   "portrait": [
-   461,
-   576
+   1080,
+   1350
   ],
   "focal": [
    0.5,
@@ -3827,7 +3840,8 @@
   ],
   "faceFrac": 0.125,
   "season": 16,
-  "file": "S16 JetCord.jpg"
+  "file": "S16 JetCord.jpg",
+  "upscaled": "bytedance"
  },
  "s16-brent-caite": {
   "id": "s16-brent-caite",
@@ -3837,8 +3851,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.486,
@@ -3846,7 +3860,8 @@
   ],
   "faceFrac": 0.157,
   "season": 16,
-  "file": "S16 BrentCaite.jpg"
+  "file": "S16 BrentCaite.jpg",
+  "upscaled": "bytedance"
  },
  "s16-louie-michael": {
   "id": "s16-louie-michael",
@@ -3856,8 +3871,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.447,
@@ -3865,7 +3880,8 @@
   ],
   "faceFrac": 0.091,
   "season": 16,
-  "file": "S16 LouieMichael.jpg"
+  "file": "S16 LouieMichael.jpg",
+  "upscaled": "bytedance"
  },
  "s16-carol-brandy": {
   "id": "s16-carol-brandy",
@@ -3875,8 +3891,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.497,
@@ -3884,7 +3900,8 @@
   ],
   "faceFrac": 0.094,
   "season": 16,
-  "file": "S16 CarolBrandy.jpg"
+  "file": "S16 CarolBrandy.jpg",
+  "upscaled": "bytedance"
  },
  "s16-steve-allie": {
   "id": "s16-steve-allie",
@@ -3894,8 +3911,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.515,
@@ -3903,7 +3920,8 @@
   ],
   "faceFrac": 0.091,
   "season": 16,
-  "file": "S16 SteveAllie.jpg"
+  "file": "S16 SteveAllie.jpg",
+  "upscaled": "bytedance"
  },
  "s16-jordan-jeff": {
   "id": "s16-jordan-jeff",
@@ -3913,8 +3931,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.398,
@@ -3922,7 +3940,8 @@
   ],
   "faceFrac": 0.091,
   "season": 16,
-  "file": "S16 JordanJeff.jpg"
+  "file": "S16 JordanJeff.jpg",
+  "upscaled": "bytedance"
  },
  "s16-joe-heidi": {
   "id": "s16-joe-heidi",
@@ -3932,8 +3951,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.421,
@@ -3941,7 +3960,8 @@
   ],
   "faceFrac": 0.112,
   "season": 16,
-  "file": "S16 JoeHeidi.jpg"
+  "file": "S16 JoeHeidi.jpg",
+  "upscaled": "bytedance"
  },
  "s16-monique-shawne": {
   "id": "s16-monique-shawne",
@@ -3951,8 +3971,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.493,
@@ -3960,7 +3980,8 @@
   ],
   "faceFrac": 0.084,
   "season": 16,
-  "file": "S16 MoniqueShawne.jpg"
+  "file": "S16 MoniqueShawne.jpg",
+  "upscaled": "bytedance"
  },
  "s16-jody-shannon": {
   "id": "s16-jody-shannon",
@@ -3970,8 +3991,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.503,
@@ -3979,7 +4000,8 @@
   ],
   "faceFrac": 0.132,
   "season": 16,
-  "file": "S16 JodyShannon.jpg"
+  "file": "S16 JodyShannon.jpg",
+  "upscaled": "bytedance"
  },
  "s16-dana-adrian": {
   "id": "s16-dana-adrian",
@@ -3989,8 +4011,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.52,
@@ -3998,7 +4020,8 @@
   ],
   "faceFrac": 0.144,
   "season": 16,
-  "file": "S16 DanaAdrian.jpg"
+  "file": "S16 DanaAdrian.jpg",
+  "upscaled": "bytedance"
  },
  "s18-flight-time-big-easy": {
   "id": "s18-flight-time-big-easy",
@@ -5338,8 +5361,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.491,
@@ -5347,7 +5370,8 @@
   ],
   "faceFrac": 0.091,
   "season": 25,
-  "file": "S25 MistiJim.jpg"
+  "file": "S25 MistiJim.jpg",
+  "upscaled": "bytedance"
  },
  "s25-adam-bethany": {
   "id": "s25-adam-bethany",
@@ -5357,8 +5381,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.497,
@@ -5366,7 +5390,8 @@
   ],
   "faceFrac": 0.094,
   "season": 25,
-  "file": "S25 AdamBethany.jpg"
+  "file": "S25 AdamBethany.jpg",
+  "upscaled": "bytedance"
  },
  "s25-brooke-robbie": {
   "id": "s25-brooke-robbie",
@@ -5376,8 +5401,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.434,
@@ -5385,7 +5410,8 @@
   ],
   "faceFrac": 0.077,
   "season": 25,
-  "file": "S25 BrookeRobbie.jpg"
+  "file": "S25 BrookeRobbie.jpg",
+  "upscaled": "bytedance"
  },
  "s25-kym-alli": {
   "id": "s25-kym-alli",
@@ -5395,8 +5421,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.465,
@@ -5404,7 +5430,8 @@
   ],
   "faceFrac": 0.092,
   "season": 25,
-  "file": "S25 KymAlli.jpg"
+  "file": "S25 KymAlli.jpg",
+  "upscaled": "bytedance"
  },
  "s25-tim-te-jay": {
   "id": "s25-tim-te-jay",
@@ -5414,8 +5441,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.45,
@@ -5423,7 +5450,8 @@
   ],
   "faceFrac": 0.101,
   "season": 25,
-  "file": "S25 TimTeJay.jpg"
+  "file": "S25 TimTeJay.jpg",
+  "upscaled": "bytedance"
  },
  "s25-shelley-nici": {
   "id": "s25-shelley-nici",
@@ -5433,8 +5461,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.509,
@@ -5442,7 +5470,8 @@
   ],
   "faceFrac": 0.092,
   "season": 25,
-  "file": "S25 ShelleyNici.jpg"
+  "file": "S25 ShelleyNici.jpg",
+  "upscaled": "bytedance"
  },
  "s25-keith-whitney": {
   "id": "s25-keith-whitney",
@@ -5452,8 +5481,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.578,
@@ -5461,7 +5490,8 @@
   ],
   "faceFrac": 0.084,
   "season": 25,
-  "file": "S25 KeithWhitney.jpg"
+  "file": "S25 KeithWhitney.jpg",
+  "upscaled": "bytedance"
  },
  "s25-michael-scott": {
   "id": "s25-michael-scott",
@@ -5471,8 +5501,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.447,
@@ -5480,7 +5510,8 @@
   ],
   "faceFrac": 0.092,
   "season": 25,
-  "file": "S25 MichaelScott.jpg"
+  "file": "S25 MichaelScott.jpg",
+  "upscaled": "bytedance"
  },
  "s25-dennis-isabelle": {
   "id": "s25-dennis-isabelle",
@@ -5490,8 +5521,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.497,
@@ -5499,7 +5530,8 @@
   ],
   "faceFrac": 0.085,
   "season": 25,
-  "file": "S25 DennisIsabelle.jpg"
+  "file": "S25 DennisIsabelle.jpg",
+  "upscaled": "bytedance"
  },
  "s25-lisa-michelle": {
   "id": "s25-lisa-michelle",
@@ -5509,8 +5541,8 @@
   ],
   "faces": 2,
   "portrait": [
-   333,
-   416
+   1080,
+   1350
   ],
   "focal": [
    0.444,
@@ -5518,7 +5550,8 @@
   ],
   "faceFrac": 0.077,
   "season": 25,
-  "file": "S25 LisaMichelle.jpg"
+  "file": "S25 LisaMichelle.jpg",
+  "upscaled": "bytedance"
  },
  "s26-jelani-jenny": {
   "id": "s26-jelani-jenny",
