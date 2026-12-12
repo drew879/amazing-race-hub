@@ -302,8 +302,8 @@
    "name": "Kisha & Jen",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 19,
@@ -319,8 +319,8 @@
    "name": "Ernie & Cindy",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 20,
@@ -336,8 +336,8 @@
    "name": "Rachel & Dave",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 21,
@@ -353,8 +353,8 @@
    "name": "Josh & Brent",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 22,
@@ -370,8 +370,8 @@
    "name": "Bates & Anthony",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 23,
@@ -387,8 +387,8 @@
    "name": "Jason & Amy",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 24,
@@ -404,8 +404,8 @@
    "name": "Dave & Connor",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 25,
