@@ -406,8 +406,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.537,
@@ -415,7 +415,8 @@
   ],
   "faceFrac": 0.185,
   "season": 12,
-  "file": "S12 TKRachel.jpg"
+  "file": "S12 TKRachel.jpg",
+  "upscaled": "bytedance"
  },
  "s13-nick-starr": {
   "id": "s13-nick-starr",
@@ -3028,8 +3029,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.498,
@@ -3037,7 +3038,8 @@
   ],
   "faceFrac": 0.203,
   "season": 12,
-  "file": "S12 RonChristina.jpg"
+  "file": "S12 RonChristina.jpg",
+  "upscaled": "bytedance"
  },
  "s12-nicolas-donald": {
   "id": "s12-nicolas-donald",
@@ -3047,8 +3049,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.536,
@@ -3056,7 +3058,8 @@
   ],
   "faceFrac": 0.223,
   "season": 12,
-  "file": "S12 NicolasDonald.jpg"
+  "file": "S12 NicolasDonald.jpg",
+  "upscaled": "bytedance"
  },
  "s12-nathan-jennifer": {
   "id": "s12-nathan-jennifer",
@@ -3066,8 +3069,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.543,
@@ -3075,7 +3078,8 @@
   ],
   "faceFrac": 0.155,
   "season": 12,
-  "file": "S12 NathanJennifer.jpg"
+  "file": "S12 NathanJennifer.jpg",
+  "upscaled": "bytedance"
  },
  "s12-kynt-vyxsin": {
   "id": "s12-kynt-vyxsin",
@@ -3085,8 +3089,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.518,
@@ -3094,7 +3098,8 @@
   ],
   "faceFrac": 0.155,
   "season": 12,
-  "file": "S12 KyntVyxsin.jpg"
+  "file": "S12 KyntVyxsin.jpg",
+  "upscaled": "bytedance"
  },
  "s12-azaria-hendekea": {
   "id": "s12-azaria-hendekea",
@@ -3104,8 +3109,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.539,
@@ -3113,7 +3118,8 @@
   ],
   "faceFrac": 0.2,
   "season": 12,
-  "file": "S12 AzariaHendekea.jpg"
+  "file": "S12 AzariaHendekea.jpg",
+  "upscaled": "bytedance"
  },
  "s12-shana-jennifer": {
   "id": "s12-shana-jennifer",
@@ -3123,8 +3129,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.483,
@@ -3132,7 +3138,8 @@
   ],
   "faceFrac": 0.185,
   "season": 12,
-  "file": "S12 ShanaJennifer.jpg"
+  "file": "S12 ShanaJennifer.jpg",
+  "upscaled": "bytedance"
  },
  "s12-lorena-jason": {
   "id": "s12-lorena-jason",
@@ -3142,8 +3149,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.457,
@@ -3151,7 +3158,8 @@
   ],
   "faceFrac": 0.203,
   "season": 12,
-  "file": "S12 LorenaJason.jpg"
+  "file": "S12 LorenaJason.jpg",
+  "upscaled": "bytedance"
  },
  "s12-marianna-julia": {
   "id": "s12-marianna-julia",
@@ -3161,8 +3169,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.455,
@@ -3170,7 +3178,8 @@
   ],
   "faceFrac": 0.223,
   "season": 12,
-  "file": "S12 MariannaJulia.jpg"
+  "file": "S12 MariannaJulia.jpg",
+  "upscaled": "bytedance"
  },
  "s12-kate-pat": {
   "id": "s12-kate-pat",
@@ -3180,8 +3189,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.545,
@@ -3189,7 +3198,8 @@
   ],
   "faceFrac": 0.186,
   "season": 12,
-  "file": "S12 KatePat.jpg"
+  "file": "S12 KatePat.jpg",
+  "upscaled": "bytedance"
  },
  "s12-ari-staella": {
   "id": "s12-ari-staella",
@@ -3199,8 +3209,8 @@
   ],
   "faces": 2,
   "portrait": [
-   260,
-   325
+   1080,
+   1350
   ],
   "focal": [
    0.528,
@@ -3208,7 +3218,8 @@
   ],
   "faceFrac": 0.185,
   "season": 12,
-  "file": "S12 AriStaella.jpg"
+  "file": "S12 AriStaella.jpg",
+  "upscaled": "bytedance"
  },
  "s13-ken-tina": {
   "id": "s13-ken-tina",
