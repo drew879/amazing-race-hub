@@ -3,7 +3,8 @@ import { useSyncExternalStore } from 'react'
 export type Route = { name: 'home' } | { name: 'season'; n: number }
 
 function parse(hash: string): Route {
-  const m = hash.match(/^#\/season\/(\d+)/)
+  // Plain names only (#season-17), so links survive any host that rewrites fancier hashes.
+  const m = hash.match(/^#season-(\d+)$/)
   if (m) return { name: 'season', n: Number(m[1]) }
   return { name: 'home' }
 }
@@ -23,10 +24,12 @@ let navigated = false
 
 export function goSeason(n: number) {
   navigated = true
-  window.location.hash = `#/season/${n}`
+  window.location.hash = `#season-${n}`
 }
 
 export function goHome() {
-  if (navigated && window.history.length > 1) window.history.back()
-  else window.location.hash = '#/'
+  // Inside an embedded frame, stepping back could leave the page altogether.
+  const framed = window.self !== window.top
+  if (navigated && !framed && window.history.length > 1) window.history.back()
+  else window.location.hash = ''
 }

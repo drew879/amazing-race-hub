@@ -41,7 +41,7 @@ def faces(path, n):
 
 def clamp(v,lo,hi): return max(lo,min(hi,v))
 
-def process(fname, team_id, n=2):
+def process(fname, team_id, n=2, heads_only=False, winner=True):
     path=fetch(fname)
     fs,(W,H)=faces(path,n)
     im=Image.open(path).convert('RGB')
@@ -61,6 +61,8 @@ def process(fname, team_id, n=2):
     y0=min(y0, top-0.75*F)             # room for hair
     y0=clamp(y0,0,H-ch)
     box=tuple(int(round(v)) for v in (x0,y0,x0+cw,y0+ch))
+    if heads_only:
+        return heads(im, fs, team_id, rec, W, H)
     crop=im.crop(box)
     tw=min(1080,crop.width); th=round(tw/ASPECT)
     os.makedirs(f'{OUT}/p',exist_ok=True); os.makedirs(f'{OUT}/t',exist_ok=True); os.makedirs(f'{OUT}/h',exist_ok=True)
@@ -72,7 +74,11 @@ def process(fname, team_id, n=2):
     side=max((right-left)+0.9*F, 2.3*F); side=min(side,W,H)
     sx=clamp(cx-side/2,0,W-side); sy=clamp(cy-side*0.46,0,H-side)
     im.crop(tuple(int(round(v)) for v in (sx,sy,sx+side,sy+side))).resize((192,192),Image.LANCZOS).save(f'{OUT}/t/{team_id}.webp',quality=82,method=6)
+    return heads(im, fs, team_id, rec, W, H) if winner else rec
+
+def heads(im, fs, team_id, rec, W, H):
     # individual headshots, left to right
+    os.makedirs(f'{OUT}/h',exist_ok=True)
     for i,(x,y,ww,hh) in enumerate(fs):
         s=hh*1.9; hx=clamp(x+ww/2-s/2,0,W-s); hy=clamp(y+hh/2-s*0.52,0,H-s)
         im.crop(tuple(int(round(v)) for v in (hx,hy,hx+s,hy+s))).resize((160,160),Image.LANCZOS).save(f'{OUT}/h/{team_id}-{i+1}.webp',quality=82,method=6)
@@ -87,7 +93,7 @@ if __name__=='__main__':
             if s in pilot or status=='winner':
                 tid=f's{s}-{slug(label)}'
                 n=4 if s=='8' else 2
-                try: rec=process(fname,tid,n)
+                try: rec=process(fname,tid,n,heads_only=s not in pilot, winner=status=='winner')
                 except Exception as e: rec={'id':tid,'error':repr(e)}
                 rec['season']=int(s); rec['file']=fname
                 manifest[tid]=rec
