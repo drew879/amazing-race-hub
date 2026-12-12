@@ -198,7 +198,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
   useEffect(() => {
     const s = scene.current
     if (!s) return
-    s.setSpin(beat.kind === 'intro' || beat.kind === 'finish')
+    s.setMode(beat.kind === 'intro' ? 'intro' : beat.kind === 'finish' ? 'finish' : 'race')
     s.setPlayhead(beat.kind === 'travel' ? beat.leg - 1 + Math.min(1, elapsed.current / beat.dur) : beat.leg)
   }, [beat])
 
@@ -333,19 +333,10 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
                 </Heading>
               </motion.div>
             </AnimatePresence>
-            <AnimatePresence mode="wait" initial={false}>
-              <motion.div
-                key={caption.sub}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.2 }}
-              >
-                <Text as="div" size="2" className="rp-sub">
-                  {caption.sub}
-                </Text>
-              </motion.div>
-            </AnimatePresence>
+            {/* Keyed, so each new line fades in on its own the moment the news lands. */}
+            <Text as="div" size="2" className="rp-sub" key={caption.sub}>
+              {caption.sub}
+            </Text>
           </div>
 
           <AnimatePresence>

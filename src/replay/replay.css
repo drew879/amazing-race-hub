@@ -97,6 +97,13 @@
   opacity: 0.86;
   max-width: 30ch;
   text-wrap: balance;
+  animation: rp-sub 0.3s ease-out both;
+}
+@keyframes rp-sub {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
 }
 
 .rp-winner {
@@ -701,6 +708,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .rp-row *,
+  .rp-sub,
   .rp-canvas {
     animation: none !important;
   }

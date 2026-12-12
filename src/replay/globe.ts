@@ -24,6 +24,7 @@ import {
 import landUrl from './land.png'
 
 export type GlobePoint = { lat: number; lon: number }
+export type GlobeMode = 'intro' | 'race' | 'finish'
 
 export type GlobePalette = {
   sphere: string
@@ -70,6 +71,8 @@ const FOV = 30
 const ARC_SEGMENTS = 72
 const ARC_RADIAL = 6
 const HALF = Math.tan((FOV / 2) * RAD)
+/** Seconds the finish line stays centred before the globe starts to turn. */
+const FINISH_HOLD = 5
 
 /** Unit vector for a latitude and longitude. North is +y, and east sits to the right of longitude 0. */
 function toVec(lat: number, lon: number, out = new Vector3()) {
@@ -164,8 +167,9 @@ export class GlobeScene {
   private routePastColor = new Color()
 
   private playhead = 0
-  private spin = true
+  private mode: GlobeMode = 'intro'
   private spinAngle = 0
+  private modeTime = 0
   private calm = false
   private camDir = new Vector3(0, 0, 1)
   private camDist = 5
@@ -188,8 +192,8 @@ export class GlobeScene {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
 
     this.stops = points.map((p) => toVec(p.lat, p.lon))
-    // The camera sits a little south of each stop, so the stop lands just above the middle of the frame.
-    this.views = points.map((p) => toVec(Math.max(-70, Math.min(62, p.lat - 5)), p.lon))
+    // The camera looks straight down on each stop, so the city sits in the middle of the globe.
+    this.views = points.map((p) => toVec(Math.max(-72, Math.min(72, p.lat)), p.lon))
 
     const normalChunk = /* glsl */ `
       varying vec3 vN;
@@ -367,10 +371,16 @@ export class GlobeScene {
     if (!this.view.size) this.view = { ...this.target }
   }
 
-  /** A slow free spin, used before the race starts and after it ends. */
-  setSpin(on: boolean) {
-    if (on && !this.spin) this.spinAngle = 0
-    this.spin = on
+  /**
+   * 'intro' and 'finish' pull back to show the whole globe. Every mode keeps the current city in the
+   * middle. Only the finish turns the globe, and only after holding on the finish line for a moment.
+   */
+  setMode(mode: GlobeMode) {
+    if (mode === this.mode) return
+    this.mode = mode
+    this.modeTime = 0
+    // Any turn left over from the finish must not carry into the race, or every city sits off-centre.
+    this.spinAngle = 0
   }
 
   private onVisibility = () => {
@@ -409,14 +419,12 @@ export class GlobeScene {
 
     // How much of the canvas the globe fills: closer at a stop, pulled back mid-flight on long hops.
     let fill = 1.16 - (0.1 + 0.36 * Math.min(1, hop / 2)) * Math.sin(Math.PI * t)
-    if (this.spin) {
-      fill = 0.9
-      if (!this.calm) this.spinAngle += dt * 0.16
-    }
-    const sway = this.calm || this.spin ? 0 : Math.sin(this.time * 0.45) * 0.035
+    this.modeTime += dt
+    if (this.mode !== 'race') fill = this.mode === 'intro' ? 0.98 : 0.92
+    if (this.mode === 'finish' && !this.calm && this.modeTime > FINISH_HOLD) this.spinAngle += dt * 0.12
+    const sway = this.calm ? 0 : Math.sin(this.time * 0.45) * (this.mode === 'intro' ? 0.08 : 0.035)
     const yaw = this.spinAngle + sway
     if (yaw) desired.applyAxisAngle(Y, yaw)
-    if (this.spin) desired.setY(desired.y * 0.55 + 0.16).normalize()
 
     const k = this.started ? 1 - Math.exp(-dt * (this.calm ? 9 : 5.2)) : 1
     const kf = this.started ? 1 - Math.exp(-dt * 8) : 1
@@ -459,7 +467,7 @@ export class GlobeScene {
       const grow = s === 0 ? 1 : clamp01((p - (s - 0.06)) / 0.06)
       m.group.visible = grow > 0
       m.dot.scale.setScalar(grow * (s === settled ? 1.25 : 0.85))
-      if (s === settled && !this.spin) {
+      if (s === settled && !this.spinAngle) {
         const phase = (this.time * 0.75) % 1
         m.ring.visible = true
         m.ring.scale.setScalar(1 + phase * 2.4)
