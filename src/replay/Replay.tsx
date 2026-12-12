@@ -1,5 +1,5 @@
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import { AnimatePresence, animate, motion, useMotionValue, useReducedMotion, type MotionValue } from 'motion/react'
 import { Button, Heading, IconButton, Text, Tooltip } from '@radix-ui/themes'
 import {
   ChevronLeftIcon,
@@ -18,10 +18,16 @@ import { replays, type ReplayData } from './data'
 import './replay.css'
 
 type BeatKind = 'intro' | 'travel' | 'board' | 'out' | 'saved' | 'rest' | 'finish'
-type Beat = { leg: number; kind: BeatKind; dur: number }
+/** `fly` is [seconds already flown when the beat starts, length of the whole flight]. */
+type Beat = { leg: number; kind: BeatKind; dur: number; fly?: [number, number] }
+/** How long the standings take to reshuffle, and how long they then hold still. */
+const MOVE = 2.6
+const HOLD = 0.9
+/** Share of the flight that plays before the standings start to move. */
+const LEAD = 0.45
 type Fx = 'sword' | 'trap' | 'anvil' | 'smoke'
 type RowStatus = 'in' | 'out' | 'saved'
-type Row = { id: string; place: number | null; delta: number | null; status: RowStatus }
+type Row = { id: string; place: number | null; delta: number | null; status: RowStatus; from: number | null }
 
 /** Each elimination gets the next gag in this order, so a given team always goes out the same way. */
 const FX: Fx[] = ['sword', 'trap', 'anvil', 'smoke']
@@ -48,8 +54,11 @@ function buildModel(data: ReplayData, teams: Team[]) {
     const k = i + 1
     const angle = angleBetween(stops[i], stops[k])
     first[k] = beats.length
-    beats.push({ leg: k, kind: 'travel', dur: angle < 0.004 ? 1.2 : 1.7 + 1.5 * Math.min(1, angle / 1.4) })
-    beats.push({ leg: k, kind: 'board', dur: 2.1 })
+    // The standings start to reshuffle while the globe is still in flight, so a slow, readable
+    // reshuffle does not make the leg longer.
+    const flight = angle < 0.004 ? 1.2 : 1.7 + 1.5 * Math.min(1, angle / 1.4)
+    beats.push({ leg: k, kind: 'travel', dur: flight * LEAD, fly: [0, flight] })
+    beats.push({ leg: k, kind: 'board', dur: MOVE + HOLD, fly: [flight * LEAD, flight] })
     if (k === total) {
       settled[k] = beats.length
       beats.push({ leg: k, kind: 'finish', dur: Infinity })
@@ -67,6 +76,12 @@ function buildModel(data: ReplayData, teams: Team[]) {
   return { total, stops, beats, settled, first, fxOf, byId, startOrder }
 }
 type Model = ReturnType<typeof buildModel>
+
+/** Where the globe's playhead sits `elapsed` seconds into a beat. */
+function headOf(beat: Beat, elapsed: number) {
+  return beat.fly ? beat.leg - 1 + Math.min(1, (beat.fly[0] + elapsed) / beat.fly[1]) : beat.leg
+}
+const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 
 function boardAt(model: Model, data: ReplayData, beat: Beat) {
   const { leg: k, kind } = beat
@@ -91,8 +106,12 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
   } else if (kind === 'rest') ids = after(k)
   else ids = legs[k - 1].order
 
+  // During the board beat each row travels from where it stood before the leg.
+  const before = kind === 'board' ? (k === 1 ? model.startOrder : after(k - 1)) : null
+
   const rows: Row[] = ids.map((id, i) => ({
     id,
+    from: before ? before.indexOf(id) : null,
     place: ranked ? i + 1 : null,
     delta: ranked ? delta(from, id) : null,
     status:
@@ -146,6 +165,8 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
   const upperRef = useRef<HTMLDivElement>(null)
   const scene = useRef<GlobeScene | null>(null)
   const elapsed = useRef(0)
+  /** Progress of the standings reshuffle in the current board beat, 0 to 1. */
+  const shuffle = useMotionValue(0)
   const index = useRef(0)
   index.current = beatIndex
 
@@ -199,7 +220,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
     const s = scene.current
     if (!s) return
     s.setMode(beat.kind === 'intro' ? 'intro' : beat.kind === 'finish' ? 'finish' : 'race')
-    s.setPlayhead(beat.kind === 'travel' ? beat.leg - 1 + Math.min(1, elapsed.current / beat.dur) : beat.leg)
+    s.setPlayhead(headOf(beat, elapsed.current))
   }, [beat])
 
   // The clock. It only runs while playing, so pausing freezes the flight mid-air.
@@ -213,9 +234,11 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
       last = now
       const b = model.beats[index.current]
       elapsed.current += dt
-      if (b.kind === 'travel') scene.current?.setPlayhead(b.leg - 1 + Math.min(1, elapsed.current / b.dur))
+      if (b.fly) scene.current?.setPlayhead(headOf(b, elapsed.current))
+      if (b.kind === 'board') shuffle.set(Math.min(1, elapsed.current / MOVE))
       if (elapsed.current >= b.dur) {
         elapsed.current = 0
+        shuffle.set(0)
         index.current += 1
         setBeatIndex(index.current)
         if (model.beats[index.current].kind === 'finish') setPlaying(false)
@@ -223,14 +246,15 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
     }
     raf = requestAnimationFrame(loop)
     return () => cancelAnimationFrame(raf)
-  }, [playing, speed, model])
+  }, [playing, speed, model, shuffle])
 
   const jump = useCallback((to: number, play?: boolean) => {
     elapsed.current = 0
+    shuffle.set(0)
     index.current = to
     setBeatIndex(to)
     if (play !== undefined) setPlaying(play)
-  }, [])
+  }, [shuffle])
 
   const atEnd = beat.kind === 'finish'
   const toggle = useCallback(() => {
@@ -368,10 +392,14 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
 
         <ol className="rp-board" style={{ height: rows.length * pitch }} aria-label="Standings">
           <AnimatePresence initial={false}>
-            {rows.map((r) => (
+            {rows.map((r, i) => (
               <RowView
                 key={r.id}
                 row={r}
+                index={i}
+                pitch={pitch}
+                shuffle={shuffle}
+                lag={rows.length > 1 ? i / (rows.length - 1) : 0}
                 team={model.byId.get(r.id)!}
                 fx={model.fxOf.get(r.id)}
                 gold={atEnd && r.place === 1}
@@ -466,9 +494,42 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
   )
 }
 
-const RowView = memo(function RowView(props: { row: Row; team: Team; fx?: Fx; gold: boolean }) {
-  const { row, team, fx, gold } = props
+/** Rows lower down the board start their move a little later, so the eye can follow each one. */
+const STAGGER = 0.22
+
+const RowView = memo(function RowView(props: {
+  row: Row
+  team: Team
+  fx?: Fx
+  gold: boolean
+  index: number
+  pitch: number
+  shuffle: MotionValue<number>
+  lag: number
+}) {
+  const { row, team, fx, gold, index, pitch, shuffle, lag } = props
   const out = row.status === 'out'
+  const from = row.from
+  const y = useMotionValue((from ?? index) * pitch)
+  // True once this row has reached its new slot, which ends its "climbing" or "dropping" look.
+  const [arrived, setArrived] = useState(false)
+  useEffect(() => {
+    setArrived(false)
+    if (from === null) {
+      // Outside a reshuffle (a skip, a resize) the row simply springs to its slot.
+      const move = animate(y, index * pitch, { type: 'spring', stiffness: 260, damping: 30 })
+      return () => move.stop()
+    }
+    // During a reshuffle the replay clock moves the row, so pause and speed apply to it too.
+    const place = (v: number) => {
+      const t = Math.min(1, Math.max(0, v * (1 + STAGGER) - lag * STAGGER))
+      y.set((from + (index - from) * easeInOut(t)) * pitch)
+      if (t >= 1) setArrived(true)
+    }
+    place(shuffle.get())
+    return shuffle.on('change', place)
+  }, [from, index, pitch, lag, shuffle, y])
+  const moved = from !== null && !arrived && row.delta ? (row.delta > 0 ? 'up' : 'down') : undefined
   const body = (
     <div className="rp-body">
       <span className="rp-num">{row.place ?? ''}</span>
@@ -492,15 +553,15 @@ const RowView = memo(function RowView(props: { row: Row; team: Team; fx?: Fx; go
   )
   return (
     <motion.li
-      layout="position"
       className="rp-row"
+      style={{ y }}
       data-status={row.status}
+      data-move={moved}
       data-fx={out ? fx : undefined}
       data-gold={gold}
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.12 } }}
-      transition={{ layout: { type: 'spring', stiffness: 260, damping: 30 } }}
     >
       {out && fx === 'sword' ? (
         <>

@@ -30,6 +30,12 @@ const SPRING = { type: 'spring', stiffness: 210, damping: 28, mass: 1 } as const
 const TRAIL = 0.8
 const stackScale = (w: number, cw: number) => clamp((w * 0.58) / cw, 0.4, 0.62)
 const ZOOM_SPRING = { type: 'spring', stiffness: 260, damping: 30, mass: 1 } as const
+/** A short swipe on a full card pages straight to its neighbour, with this quicker spring. */
+const PAGE_SPRING = { type: 'spring', stiffness: 320, damping: 34, mass: 1 } as const
+/** Gap between full cards in the pager, in pixels. */
+const PAGE_GAP = 12
+/** A swipe shorter than this is a tap that wobbled. */
+const PAGE_MIN = 18
 
 export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
   { teams, loop, showResult, legs, onActive, onMode },
@@ -90,7 +96,7 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
         sOpacity = clamp(1 + (d + 0.35) * 1.6, 0, 1)
       }
       // Focus: a flat pager, one card per page.
-      const x = lerp(sx, d * (w + 12), z)
+      const x = lerp(sx, d * (w + PAGE_GAP), z)
       const y = lerp(sy, 0, z)
       const rot = lerp(-19, 0, z)
       const scale = lerp(sScale, 1, z)
@@ -156,11 +162,11 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
   }, [pos, loop, N, onActive])
 
   const moveTo = useCallback(
-    (target: number, velocity = 0) => {
+    (target: number, velocity = 0, spring: typeof SPRING | typeof PAGE_SPRING = SPRING) => {
       anims.current.pos?.stop()
       anims.current.pos = reduced
         ? animate(pos, target, { duration: 0.01 })
-        : animate(pos, target, { ...SPRING, velocity })
+        : animate(pos, target, { ...spring, velocity })
     },
     [pos, reduced],
   )
@@ -231,8 +237,12 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
     x: number
     y: number
     p0: number
+    /** The card that was in front when the finger went down. */
+    home: number
     moved: boolean
     startMode: StageMode
+    /** True while a swipe on a full card is still short enough to mean "the next team". */
+    paging: boolean
     samples: { t: number; x: number }[]
     target: HTMLElement | null
   } | null>(null)
@@ -240,6 +250,20 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
   const perCard = () => {
     // Finger travel that moves the stack along by one card.
     return size.current.w * 0.42
+  }
+  // A swipe on a full card longer than this opens the stack, for moving several teams at once.
+  const longSwipe = () => Math.min(size.current.w * 0.5, 230)
+  const stretch = (p: number) => {
+    // Stretch a little past either end, then spring back.
+    if (loop) return p
+    if (p < 0) return -Math.pow(-p, 0.7) * 0.35
+    if (p > N - 1) return N - 1 + Math.pow(p - (N - 1), 0.7) * 0.35
+    return p
+  }
+  const swipeSpeed = (samples: { t: number; x: number }[]) => {
+    const first = samples[0]
+    const last = samples[samples.length - 1]
+    return ((last.x - first.x) / Math.max(1, last.t - first.t)) * 1000 // px per second
   }
 
   const onPointerDown = (e: React.PointerEvent) => {
@@ -250,8 +274,10 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
       x: e.clientX,
       y: e.clientY,
       p0: pos.get(),
+      home: Math.round(pos.get()),
       moved: false,
       startMode: modeRef.current,
+      paging: false,
       samples: [{ t: e.timeStamp, x: e.clientX }],
       target: e.target as HTMLElement,
     }
@@ -266,36 +292,47 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
       if (Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(dy)) return
       g.moved = true
       stageRef.current?.setPointerCapture(e.pointerId)
-      // Swiping from a full card pulls back to the stack, like leaving an app on a phone.
-      if (modeRef.current === 'focus') setMode('stack')
+      // A swipe on a full card starts out as a page turn: the card follows the finger.
+      g.paging = modeRef.current === 'focus'
     }
     g.samples.push({ t: e.timeStamp, x: e.clientX })
     if (g.samples.length > 6) g.samples.shift()
-    let p = g.p0 - dx / perCard()
-    if (!loop) {
-      // Stretch a little past either end, then spring back.
-      if (p < 0) p = -Math.pow(-p, 0.7) * 0.35
-      if (p > N - 1) p = N - 1 + Math.pow(p - (N - 1), 0.7) * 0.35
+    if (g.paging) {
+      if (Math.abs(dx) <= longSwipe()) {
+        pos.set(stretch(g.p0 - dx / (size.current.w + PAGE_GAP)))
+        return
+      }
+      // A long swipe pulls back to the stack, and the drag carries on from where it is.
+      g.paging = false
+      g.x = e.clientX
+      g.p0 = pos.get()
+      setMode('stack')
+      return
     }
-    pos.set(p)
+    pos.set(stretch(g.p0 - dx / perCard()))
   }
 
   const onPointerUp = (e: React.PointerEvent) => {
     const g = drag.current
     if (!g || g.id !== e.pointerId) return
     drag.current = null
+    if (g.moved && g.paging) {
+      // A short swipe on a full card: straight to the neighbour, unless it was flicked back.
+      const dx = e.clientX - g.x
+      const v = swipeSpeed(g.samples)
+      const base = g.home
+      const flickedBack = v * dx < 0 && Math.abs(v) > 250
+      let target = Math.abs(dx) > PAGE_MIN && !flickedBack ? base + (dx < 0 ? 1 : -1) : base
+      if (!loop) target = clamp(target, 0, N - 1)
+      moveTo(target, -v / (size.current.w + PAGE_GAP), PAGE_SPRING)
+      return
+    }
     if (g.moved) {
-      const first = g.samples[0]
-      const last = g.samples[g.samples.length - 1]
-      const dt = Math.max(1, last.t - first.t)
-      const v = ((last.x - first.x) / dt) * 1000 // px per second
+      const v = swipeSpeed(g.samples)
       const vCards = -v / perCard()
       let target = Math.round(pos.get() + vCards * 0.22)
       // A swipe that began on a full card always moves at least one card.
-      if (g.startMode === 'focus' && target === Math.round(g.p0)) {
-        const dx = e.clientX - g.x
-        if (Math.abs(dx) > 24) target = Math.round(g.p0) + (dx < 0 ? 1 : -1)
-      }
+      if (g.startMode === 'focus' && target === g.home) target = g.home + (pos.get() > g.home ? 1 : -1)
       if (!loop) target = clamp(target, 0, N - 1)
       moveTo(target, vCards)
       return
