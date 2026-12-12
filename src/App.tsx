@@ -43,7 +43,7 @@ export function App() {
                 exit={{ opacity: 0, scale: 1.03 }}
                 transition={{ duration: 0.32, ease: [0.2, 0.7, 0.2, 1] }}
               >
-                <SeasonPage n={route.n} />
+                <SeasonPage n={route.n} replay={route.replay} />
               </motion.div>
             )}
           </AnimatePresence>

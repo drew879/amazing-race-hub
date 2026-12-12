@@ -470,6 +470,39 @@ button {
 .stage-foot[data-mode='focus'] {
   opacity: 0;
 }
+/* Sits in the open corner above the stack, clear of the cards. */
+.replay-entry {
+  position: absolute;
+  left: 16px;
+  top: calc(env(safe-area-inset-top) + 132px);
+  z-index: 2;
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+}
+.replay-entry[data-mode='focus'] {
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+}
+.season-main-view {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  transition: opacity 0.3s;
+}
+.season-main-view[data-hidden='true'] {
+  opacity: 0;
+  visibility: hidden;
+}
+.replay-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+}
 
 /* ---------- Team card ---------- */
 .card {

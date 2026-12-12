@@ -13,7 +13,8 @@
    "name": "Rob & Brennan",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 2,
@@ -29,7 +30,8 @@
    "name": "Chris & Alex",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 3,
@@ -45,7 +47,8 @@
    "name": "Flo & Zach",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 4,
@@ -61,7 +64,8 @@
    "name": "Reichen & Chip",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 5,
@@ -77,7 +81,8 @@
    "name": "Chip & Kim",
    "heads": 2
   },
-  "hasTeams": true
+  "hasTeams": true,
+  "hasReplay": false
  },
  {
   "n": 6,
@@ -93,7 +98,8 @@
    "name": "Freddy & Kendra",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 7,
@@ -109,7 +115,8 @@
    "name": "Uchenna & Joyce",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 8,
@@ -125,7 +132,8 @@
    "name": "Linz Family",
    "heads": 4
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 9,
@@ -141,7 +149,8 @@
    "name": "BJ & Tyler",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 10,
@@ -157,7 +166,8 @@
    "name": "Tyler & James",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 11,
@@ -173,7 +183,8 @@
    "name": "Eric & Danielle",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 12,
@@ -189,7 +200,8 @@
    "name": "TK & Rachel",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 13,
@@ -205,7 +217,8 @@
    "name": "Nick & Starr",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 14,
@@ -221,7 +234,8 @@
    "name": "Tammy & Victor",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 15,
@@ -237,7 +251,8 @@
    "name": "Meghan & Cheyne",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 16,
@@ -253,7 +268,8 @@
    "name": "Dan & Jordan",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 17,
@@ -269,7 +285,8 @@
    "name": "Nat & Kat",
    "heads": 2
   },
-  "hasTeams": true
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 18,
@@ -285,7 +302,8 @@
    "name": "Kisha & Jen",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 19,
@@ -301,7 +319,8 @@
    "name": "Ernie & Cindy",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 20,
@@ -317,7 +336,8 @@
    "name": "Rachel & Dave",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 21,
@@ -333,7 +353,8 @@
    "name": "Josh & Brent",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 22,
@@ -349,7 +370,8 @@
    "name": "Bates & Anthony",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 23,
@@ -365,7 +387,8 @@
    "name": "Jason & Amy",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 24,
@@ -381,7 +404,8 @@
    "name": "Dave & Connor",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 25,
@@ -397,7 +421,8 @@
    "name": "Amy & Maya",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 26,
@@ -413,7 +438,8 @@
    "name": "Laura & Tyler",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 27,
@@ -429,7 +455,8 @@
    "name": "Kelsey & Joey",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 28,
@@ -445,7 +472,8 @@
    "name": "Dana & Matt",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 29,
@@ -461,7 +489,8 @@
    "name": "Brooke & Scott",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 30,
@@ -477,7 +506,8 @@
    "name": "Cody & Jessica",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 31,
@@ -493,7 +523,8 @@
    "name": "Colin & Christie",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 32,
@@ -509,7 +540,8 @@
    "name": "Will & James",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 33,
@@ -525,7 +557,8 @@
    "name": "Kim & Penn",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 34,
@@ -541,7 +574,8 @@
    "name": "Derek & Claire",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 35,
@@ -557,7 +591,8 @@
    "name": "Greg & John",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 36,
@@ -573,7 +608,8 @@
    "name": "Ricky & Cesar",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  },
  {
   "n": 37,
@@ -589,6 +625,7 @@
    "name": "Carson & Jack",
    "heads": 2
   },
-  "hasTeams": false
+  "hasTeams": false,
+  "hasReplay": false
  }
 ]

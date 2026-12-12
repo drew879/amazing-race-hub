@@ -1,17 +1,23 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Button, Card, Flex, Heading, IconButton, Text, Tooltip } from '@radix-ui/themes'
-import { ChevronLeftIcon, EnterFullScreenIcon, StackIcon } from '@radix-ui/react-icons'
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Button, Card, Flex, Heading, IconButton, Spinner, Text, Tooltip } from '@radix-ui/themes'
+import { ChevronLeftIcon, EnterFullScreenIcon, PlayIcon, StackIcon } from '@radix-ui/react-icons'
 import { seasonByNumber, teamsBySeason, thumbUrl, type Team } from '../data'
-import { goHome } from '../lib/router'
+import { closeReplay, goHome, goReplay } from '../lib/router'
 import { useSeen } from '../lib/seen'
 import { seededShuffle } from '../lib/shuffle'
 import { CardStage, type StageHandle, type StageMode } from '../components/CardStage'
 
-export function SeasonPage({ n }: { n: number }) {
+// The globe brings a 3D library with it, so it only loads when someone opens a replay.
+const Replay = lazy(() => import('../replay/Replay'))
+
+export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
   const season = seasonByNumber.get(n)
   const { seen } = useSeen()
   const isSeen = seen.has(n)
   const all = teamsBySeason[String(n)]
+  // A replay gives the whole season away, so it only opens for seasons marked as seen.
+  const canReplay = !!season?.hasReplay && isSeen && !!all
+  const inReplay = replay && canReplay
 
   // Seen seasons run from 1st place to last. Unseen seasons use a fixed shuffle, so the order gives nothing away.
   const teams = useMemo<Team[] | null>(() => {
@@ -26,6 +32,7 @@ export function SeasonPage({ n }: { n: number }) {
   const onMode = useCallback((m: StageMode) => setMode(m), [])
 
   useEffect(() => {
+    if (inReplay) return
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'ArrowRight') stage.current?.step(1)
       else if (e.key === 'ArrowLeft') stage.current?.step(-1)
@@ -34,7 +41,7 @@ export function SeasonPage({ n }: { n: number }) {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [mode])
+  }, [mode, inReplay])
 
   if (!season) {
     return (
@@ -49,6 +56,18 @@ export function SeasonPage({ n }: { n: number }) {
 
   return (
     <div className="season-page">
+      {inReplay && (
+        <Suspense
+          fallback={
+            <div className="replay-loading">
+              <Spinner size="3" />
+            </div>
+          }
+        >
+          <Replay n={n} onClose={() => closeReplay(n)} />
+        </Suspense>
+      )}
+      <div className="season-main-view" inert={inReplay} data-hidden={inReplay}>
       <header className="season-bar">
         <Button variant="ghost" color="gray" size="2" onClick={goHome} className="back">
           <ChevronLeftIcon />
@@ -93,8 +112,22 @@ export function SeasonPage({ n }: { n: number }) {
             onActive={onActive}
             onMode={onMode}
           />
+          {canReplay && (
+            <div className="replay-entry" data-mode={mode}>
+              <Button
+                size="2"
+                variant="soft"
+                radius="full"
+                tabIndex={mode === 'focus' ? -1 : 0}
+                onClick={() => goReplay(n)}
+              >
+                <PlayIcon />
+                Replay the race
+              </Button>
+            </div>
+          )}
           <div className="stage-foot" data-mode={mode} aria-hidden={mode === 'focus'}>
-            <Text size="1" color="gray">
+            <Text as="div" size="1" color="gray">
               {active + 1} of {teams.length} · Swipe to browse, tap a card to open
             </Text>
           </div>
@@ -115,6 +148,7 @@ export function SeasonPage({ n }: { n: number }) {
           </Card>
         </Flex>
       )}
+      </div>
     </div>
   )
 }

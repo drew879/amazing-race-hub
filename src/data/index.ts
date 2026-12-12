@@ -12,6 +12,7 @@ export type Season = {
   countries: number
   winner: { id: string; name: string; heads: number }
   hasTeams: boolean
+  hasReplay: boolean
 }
 
 export type Member = { name: string; age: number | null; hometown: string | null; occupation: string | null }

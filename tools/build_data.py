@@ -7,6 +7,8 @@ assert sorted(s for s,_ in ORDER)==list(range(1,38))
 rank={s:(i+1,r) for i,(s,r) in enumerate(ORDER)}
 SUB={8:'Family Edition',11:'All-Stars',18:'Unfinished Business',24:'All-Stars'}
 PILOT={17,5}
+_rp=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','src','data','replay.json')
+REPLAYS=set(json.load(open(_rp))) if os.path.exists(_rp) else set()
 seasons=[]
 def num(v): return int(re.match(r'\s*(\d+)', v).group(1))
 for n in range(1,38):
@@ -16,7 +18,7 @@ for n in range(1,38):
     wid=f's{n}-{slug(w[2])}'
     seasons.append({'n':n,'rating':rank[n][1],'rank':rank[n][0],'year':year,'subtitle':SUB.get(n),
         'teamCount':len(r['teams']),'legs':num(r['legs']),'countries':num(r['countries']),
-        'winner':{'id':wid,'name':w[2],'heads':man[wid]['faces']},'hasTeams':n in PILOT})
+        'winner':{'id':wid,'name':w[2],'heads':man[wid]['faces']},'hasTeams':n in PILOT,'hasReplay':str(n) in REPLAYS})
     assert num(r['nteams'])==len(r['teams']), n
 
 def age(b, on):

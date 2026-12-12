@@ -1,0 +1,719 @@
+/* Race replay. Loaded with the replay screen, so the globe and its styles stay out of the first page load. */
+@property --cut {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 420px;
+}
+
+.rp {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  --d: calc(var(--beat) / var(--speed));
+  transition: --cut 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.rp-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(var(--cut) - 110px), transparent var(--cut));
+  mask-image: linear-gradient(to bottom, #000 calc(var(--cut) - 110px), transparent var(--cut));
+  animation: rp-in 0.9s ease both;
+}
+@keyframes rp-in {
+  from {
+    opacity: 0;
+  }
+}
+.rp-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 620px;
+  height: 100%;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  box-sizing: border-box;
+}
+.rp-upper {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+/* A soft shade behind the caption, so the place name reads over the dotted land. */
+.rp-upper::before {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * env(safe-area-inset-top)) -50vw auto;
+  height: 190px;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--color-background) 82%, transparent) 30%, transparent);
+  pointer-events: none;
+}
+.rp-bar,
+.rp-caption {
+  position: relative;
+}
+.rp-bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 8px 14px 6px;
+}
+.rp-bar .back {
+  justify-self: start;
+  margin: 0;
+}
+.rp-speed {
+  justify-self: end;
+  min-width: 40px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rp-caption {
+  padding: 4px 18px 0;
+  text-shadow:
+    0 0 14px var(--color-background),
+    0 0 4px var(--color-background);
+  pointer-events: none;
+}
+.rp-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-11);
+}
+.rp-place {
+  letter-spacing: -0.01em;
+  margin-top: 2px;
+}
+.rp-sub {
+  margin-top: 3px;
+  color: var(--gray-12);
+  opacity: 0.86;
+  max-width: 30ch;
+  text-wrap: balance;
+}
+
+.rp-winner {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 22px;
+  width: fit-content;
+  max-width: calc(100% - 28px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 20px 10px 12px;
+  border-radius: 999px;
+  background: var(--color-panel-translucent);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow:
+    inset 0 0 0 1px var(--amber-a7),
+    var(--shadow-5);
+}
+.rp-heads {
+  display: flex;
+  flex: none;
+}
+.rp-heads img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 2px var(--amber-9);
+}
+.rp-heads img + img {
+  margin-left: -12px;
+}
+
+/* ---------- Standings ---------- */
+.rp-board {
+  position: relative;
+  flex: none;
+  list-style: none;
+  margin: 0;
+  padding: 0 12px;
+  transition: height 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.rp-row {
+  position: relative;
+  height: var(--pitch);
+}
+.rp-row[data-status='out'] {
+  z-index: 5;
+}
+.rp-body {
+  display: grid;
+  grid-template-columns: 20px auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  height: calc(var(--pitch) - 4px);
+  padding: 0 10px 0 6px;
+  box-sizing: border-box;
+  border-radius: var(--radius-3);
+  background: var(--gray-a3);
+  transition:
+    background 0.3s,
+    box-shadow 0.3s;
+}
+.rp-num {
+  text-align: center;
+  font-size: var(--font-size-2);
+  font-weight: var(--font-weight-bold);
+  font-variant-numeric: tabular-nums;
+  color: var(--gray-11);
+}
+.rp-row:first-child .rp-num {
+  color: var(--accent-11);
+}
+.rp-thumb {
+  width: calc(var(--pitch) - 10px);
+  height: calc(var(--pitch) - 10px);
+  border-radius: var(--radius-2);
+  object-fit: cover;
+}
+.rp-name {
+  font-size: var(--font-size-2);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rp-delta {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: var(--font-weight-bold);
+  font-variant-numeric: tabular-nums;
+  animation: rp-pop 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+.rp-delta[data-dir='up'] {
+  color: var(--grass-11);
+}
+.rp-delta[data-dir='down'] {
+  color: var(--red-11);
+}
+.rp-tag {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  animation: rp-pop 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+.rp-tag[data-tone='out'] {
+  background: var(--red-a4);
+  color: var(--red-11);
+}
+.rp-tag[data-tone='saved'] {
+  background: var(--grass-a4);
+  color: var(--grass-11);
+}
+@keyframes rp-pop {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+}
+.rp-row[data-status='out'] .rp-body {
+  background: var(--red-a3);
+  box-shadow: inset 0 0 0 1px var(--red-a6);
+}
+.rp-row[data-status='saved'] .rp-body {
+  background: var(--grass-a3);
+  box-shadow: inset 0 0 0 1px var(--grass-a7);
+}
+.rp-row[data-gold='true'] .rp-body {
+  background: var(--amber-a4);
+  box-shadow: inset 0 0 0 1px var(--amber-a8);
+}
+.rp-row[data-gold='true'] .rp-num {
+  color: var(--amber-11);
+}
+
+.rp-outs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 18px;
+  overflow: hidden;
+  transition: opacity 0.4s;
+}
+.rp-outs[data-empty='true'] {
+  opacity: 0;
+}
+.rp-outs-label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: var(--font-weight-bold);
+  margin-right: 4px;
+}
+.rp-out {
+  display: block;
+  flex: none;
+}
+.rp-out img {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-2);
+  object-fit: cover;
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+/* ---------- Controls ---------- */
+.rp-controls {
+  padding: 2px 16px 10px;
+}
+.rp-legs {
+  display: flex;
+  gap: 4px;
+}
+.rp-leg {
+  all: unset;
+  flex: 1;
+  display: grid;
+  align-items: center;
+  height: 24px;
+  cursor: pointer;
+}
+.rp-leg span {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--gray-a5);
+  transition: background 0.3s;
+}
+.rp-leg[data-state='done'] span {
+  background: var(--accent-9);
+}
+.rp-leg[data-state='live'] span {
+  background: var(--accent-a8);
+  animation: rp-live 0.9s ease-in-out infinite alternate;
+}
+.rp-leg:focus-visible span {
+  outline: 2px solid var(--focus-8);
+  outline-offset: 2px;
+}
+@keyframes rp-live {
+  to {
+    opacity: 0.45;
+  }
+}
+.rp-buttons {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto 1fr;
+  align-items: center;
+  gap: 22px;
+  margin-top: 2px;
+}
+.rp-count {
+  font-variant-numeric: tabular-nums;
+}
+.rp-play {
+  box-shadow: var(--shadow-3);
+}
+
+/* ---------- Eliminations ---------- */
+/* Each gag runs over one "out" beat. The first quarter is the bad news sinking in, then the gag, then nothing. */
+.rp[data-paused='true'] .rp-row * {
+  animation-play-state: paused !important;
+}
+.rp-half,
+.rp-clip,
+.rp-hole,
+.rp-slash,
+.rp-puffs {
+  position: absolute;
+  inset: 0 0 4px 0;
+}
+
+/* Sword: a blade crosses the row corner to corner, the two halves hang for a moment, then drop. */
+.rp-half-a {
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  animation: rp-half-a var(--d) both;
+}
+.rp-half-b {
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  animation: rp-half-b var(--d) both;
+}
+@keyframes rp-half-a {
+  0%,
+  40% {
+    transform: none;
+    opacity: 1;
+  }
+  45%,
+  55% {
+    transform: translate(-3px, -3px) rotate(-0.5deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  76%,
+  100% {
+    transform: translate(-26px, 58px) rotate(-8deg);
+    opacity: 0;
+  }
+}
+@keyframes rp-half-b {
+  0%,
+  40% {
+    transform: none;
+    opacity: 1;
+  }
+  45%,
+  58% {
+    transform: translate(3px, 3px) rotate(0.5deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  80%,
+  100% {
+    transform: translate(30px, 76px) rotate(10deg);
+    opacity: 0;
+  }
+}
+.rp-slash {
+  background: linear-gradient(
+    to bottom right,
+    transparent calc(50% - 2px),
+    var(--amber-8) calc(50% - 2px),
+    #fff calc(50% - 0.5px),
+    #fff calc(50% + 0.5px),
+    var(--amber-8) calc(50% + 2px),
+    transparent calc(50% + 2px)
+  );
+  filter: drop-shadow(0 0 5px var(--amber-9));
+  animation: rp-slash var(--d) both;
+}
+@keyframes rp-slash {
+  0%,
+  30% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 1;
+  }
+  39% {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+  44% {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+  54%,
+  100% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0;
+  }
+}
+.rp-sword {
+  position: absolute;
+  width: 62px;
+  left: -70px;
+  top: 100%;
+  margin-top: -12px;
+  transform: rotate(-6deg);
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
+  animation: rp-sword var(--d) both;
+}
+@keyframes rp-sword {
+  0%,
+  29% {
+    left: -70px;
+    top: 100%;
+    opacity: 0;
+  }
+  30% {
+    left: -70px;
+    top: 100%;
+    opacity: 1;
+  }
+  41% {
+    left: 100%;
+    top: 0%;
+    opacity: 1;
+  }
+  44%,
+  100% {
+    left: calc(100% + 40px);
+    top: -10%;
+    opacity: 0;
+  }
+}
+
+/* Trapdoor: the floor opens, the team hangs in the air long enough to notice, then drops. */
+.rp-clip {
+  clip-path: inset(-40px 0 0 0 round var(--radius-3));
+}
+.rp-clip .rp-body {
+  animation: rp-drop var(--d) both;
+}
+@keyframes rp-drop {
+  0%,
+  26% {
+    transform: none;
+  }
+  30% {
+    transform: translateY(-6px) rotate(-1deg);
+  }
+  35% {
+    transform: translateY(-6px) rotate(1deg);
+  }
+  40% {
+    transform: translateY(-5px) rotate(-0.6deg);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  56%,
+  100% {
+    transform: translateY(160%) rotate(3deg);
+  }
+}
+.rp-hole {
+  border-radius: var(--radius-3);
+  background: #06070d;
+  box-shadow: inset 0 5px 12px rgba(0, 0, 0, 0.9);
+  animation: rp-hole var(--d) both;
+}
+@keyframes rp-hole {
+  0%,
+  24% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  30%,
+  60% {
+    transform: scaleX(1);
+    opacity: 0.92;
+  }
+  70%,
+  100% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+}
+
+/* Anvil: straight down, one bounce. */
+.rp-row[data-fx='anvil'] .rp-body {
+  transform-origin: 50% 100%;
+  animation: rp-squash var(--d) both;
+}
+@keyframes rp-squash {
+  0%,
+  39.6% {
+    transform: none;
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1.08, 0.1);
+  }
+  44% {
+    transform: scale(1.03, 0.22);
+  }
+  48%,
+  62% {
+    transform: scale(1.06, 0.13);
+    opacity: 1;
+  }
+  72%,
+  100% {
+    transform: scale(1.06, 0.13);
+    opacity: 0;
+  }
+}
+.rp-anvil {
+  position: absolute;
+  left: 22px;
+  bottom: 7px;
+  width: 84px;
+  z-index: 3;
+  filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.4));
+  animation: rp-anvil var(--d) both;
+}
+@keyframes rp-anvil {
+  0%,
+  27% {
+    transform: translateY(-420px) rotate(-10deg);
+    opacity: 0;
+  }
+  28% {
+    transform: translateY(-420px) rotate(-10deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  40% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+    animation-timing-function: ease-out;
+  }
+  44% {
+    transform: translateY(-8px) rotate(2deg);
+    animation-timing-function: ease-in;
+  }
+  48%,
+  62% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  72%,
+  100% {
+    transform: translateY(4px);
+    opacity: 0;
+  }
+}
+.rp-dust {
+  position: absolute;
+  bottom: 2px;
+  width: 26px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--gray-a8);
+  filter: blur(3px);
+  opacity: 0;
+  animation: rp-dust var(--d) both;
+}
+.rp-dust-a {
+  left: 12px;
+  --dx: -26px;
+}
+.rp-dust-b {
+  left: 104px;
+  --dx: 26px;
+}
+@keyframes rp-dust {
+  0%,
+  39.6% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  41% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  58%,
+  100% {
+    transform: translate(var(--dx), -8px) scale(2);
+    opacity: 0;
+  }
+}
+
+/* Puff of smoke: there one moment, a small cloud the next. */
+.rp-row[data-fx='smoke'] .rp-body {
+  animation: rp-vanish var(--d) both;
+}
+@keyframes rp-vanish {
+  0%,
+  28% {
+    transform: none;
+    opacity: 1;
+    filter: none;
+  }
+  38%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0;
+    filter: blur(5px);
+  }
+}
+.rp-puffs i {
+  position: absolute;
+  left: calc(5% + var(--i) * 12.6%);
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 34%, #fff, #c9cfdb 62%, rgba(201, 207, 219, 0) 72%);
+  filter: blur(1.5px);
+  opacity: 0;
+  animation: rp-puff var(--d) both;
+  animation-delay: calc(var(--i) * var(--d) * 0.008);
+}
+.rp-puffs i:nth-child(odd) {
+  top: 28%;
+  width: 36px;
+  height: 36px;
+}
+.light .rp-puffs i {
+  background: radial-gradient(circle at 40% 34%, var(--gray-5), var(--gray-8) 62%, transparent 72%);
+}
+@keyframes rp-puff {
+  0%,
+  27% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  35% {
+    transform: scale(1.05);
+    opacity: 0.96;
+  }
+  64%,
+  100% {
+    transform: translateY(-24px) scale(1.55);
+    opacity: 0;
+  }
+}
+
+/* ---------- Finish ---------- */
+.rp-confetti {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  pointer-events: none;
+}
+.rp-confetti i {
+  position: absolute;
+  top: -24px;
+  width: 8px;
+  height: 13px;
+  border-radius: 2px;
+  opacity: 0;
+  animation: rp-fall linear 2 both;
+}
+.rp-confetti i[data-wide='true'] {
+  width: 12px;
+  height: 7px;
+}
+@keyframes rp-fall {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--drift), 108vh, 0) rotate(var(--turn));
+    opacity: 0;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .rp-row *,
+  .rp-canvas {
+    animation: none !important;
+  }
+  .rp-sword,
+  .rp-anvil,
+  .rp-slash,
+  .rp-hole,
+  .rp-puffs,
+  .rp-dust,
+  .rp-half-b {
+    display: none;
+  }
+  .rp-half-a {
+    clip-path: none;
+  }
+}

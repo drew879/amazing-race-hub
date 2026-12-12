@@ -1,0 +1,273 @@
+{
+ "17": {
+  "start": {
+   "place": "Gloucester, Massachusetts",
+   "country": "United States",
+   "lat": 42.615,
+   "lon": -70.662
+  },
+  "legs": [
+   {
+    "n": 1,
+    "to": {
+     "place": "Eastnor Castle, Ledbury",
+     "country": "England",
+     "lat": 52.03,
+     "lon": -2.38
+    },
+    "order": [
+     "s17-jill-thomas",
+     "s17-nat-kat",
+     "s17-connor-jonathan",
+     "s17-brook-claire",
+     "s17-katie-rachel",
+     "s17-gary-mallory",
+     "s17-michael-kevin",
+     "s17-chad-stephanie",
+     "s17-andie-jenna",
+     "s17-nick-vicki",
+     "s17-ron-tony"
+    ],
+    "out": [
+     "s17-ron-tony"
+    ],
+    "saved": []
+   },
+   {
+    "n": 2,
+    "to": {
+     "place": "Accra",
+     "country": "Ghana",
+     "lat": 5.56,
+     "lon": -0.2
+    },
+    "order": [
+     "s17-brook-claire",
+     "s17-katie-rachel",
+     "s17-michael-kevin",
+     "s17-chad-stephanie",
+     "s17-jill-thomas",
+     "s17-connor-jonathan",
+     "s17-nat-kat",
+     "s17-nick-vicki",
+     "s17-gary-mallory",
+     "s17-andie-jenna"
+    ],
+    "out": [
+     "s17-andie-jenna"
+    ],
+    "saved": []
+   },
+   {
+    "n": 3,
+    "to": {
+     "place": "Doryumu",
+     "country": "Ghana",
+     "lat": 5.88,
+     "lon": 0.03
+    },
+    "order": [
+     "s17-connor-jonathan",
+     "s17-gary-mallory",
+     "s17-chad-stephanie",
+     "s17-katie-rachel",
+     "s17-nick-vicki",
+     "s17-brook-claire",
+     "s17-jill-thomas",
+     "s17-nat-kat",
+     "s17-michael-kevin"
+    ],
+    "out": [],
+    "saved": [
+     "s17-michael-kevin"
+    ]
+   },
+   {
+    "n": 4,
+    "to": {
+     "place": "Riksgränsen",
+     "country": "Sweden",
+     "lat": 68.43,
+     "lon": 18.13
+    },
+    "order": [
+     "s17-nat-kat",
+     "s17-gary-mallory",
+     "s17-brook-claire",
+     "s17-michael-kevin",
+     "s17-jill-thomas",
+     "s17-nick-vicki",
+     "s17-chad-stephanie",
+     "s17-katie-rachel",
+     "s17-connor-jonathan"
+    ],
+    "out": [
+     "s17-connor-jonathan"
+    ],
+    "saved": []
+   },
+   {
+    "n": 5,
+    "to": {
+     "place": "Narvik",
+     "country": "Norway",
+     "lat": 68.42,
+     "lon": 17.39
+    },
+    "order": [
+     "s17-nat-kat",
+     "s17-gary-mallory",
+     "s17-jill-thomas",
+     "s17-michael-kevin",
+     "s17-brook-claire",
+     "s17-nick-vicki",
+     "s17-chad-stephanie",
+     "s17-katie-rachel"
+    ],
+    "out": [
+     "s17-katie-rachel"
+    ],
+    "saved": []
+   },
+   {
+    "n": 6,
+    "to": {
+     "place": "Saint Petersburg",
+     "country": "Russia",
+     "lat": 59.93,
+     "lon": 30.31
+    },
+    "order": [
+     "s17-jill-thomas",
+     "s17-brook-claire",
+     "s17-michael-kevin",
+     "s17-nat-kat",
+     "s17-chad-stephanie",
+     "s17-gary-mallory",
+     "s17-nick-vicki"
+    ],
+    "out": [],
+    "saved": [
+     "s17-nick-vicki"
+    ]
+   },
+   {
+    "n": 7,
+    "to": {
+     "place": "Saint Petersburg",
+     "country": "Russia",
+     "lat": 59.95,
+     "lon": 30.32
+    },
+    "order": [
+     "s17-nat-kat",
+     "s17-brook-claire",
+     "s17-nick-vicki",
+     "s17-gary-mallory",
+     "s17-jill-thomas",
+     "s17-chad-stephanie",
+     "s17-michael-kevin"
+    ],
+    "out": [
+     "s17-michael-kevin"
+    ],
+    "saved": []
+   },
+   {
+    "n": 8,
+    "to": {
+     "place": "Muscat",
+     "country": "Oman",
+     "lat": 23.61,
+     "lon": 58.59
+    },
+    "order": [
+     "s17-chad-stephanie",
+     "s17-jill-thomas",
+     "s17-nick-vicki",
+     "s17-brook-claire",
+     "s17-nat-kat",
+     "s17-gary-mallory"
+    ],
+    "out": [
+     "s17-gary-mallory"
+    ],
+    "saved": []
+   },
+   {
+    "n": 9,
+    "to": {
+     "place": "Dhaka",
+     "country": "Bangladesh",
+     "lat": 23.72,
+     "lon": 90.39
+    },
+    "order": [
+     "s17-jill-thomas",
+     "s17-nick-vicki",
+     "s17-nat-kat",
+     "s17-brook-claire",
+     "s17-chad-stephanie"
+    ],
+    "out": [
+     "s17-chad-stephanie"
+    ],
+    "saved": []
+   },
+   {
+    "n": 10,
+    "to": {
+     "place": "Hong Kong",
+     "country": "China",
+     "lat": 22.28,
+     "lon": 114.16
+    },
+    "order": [
+     "s17-nat-kat",
+     "s17-jill-thomas",
+     "s17-brook-claire",
+     "s17-nick-vicki"
+    ],
+    "out": [],
+    "saved": [
+     "s17-nick-vicki"
+    ]
+   },
+   {
+    "n": 11,
+    "to": {
+     "place": "Seoul",
+     "country": "South Korea",
+     "lat": 37.565,
+     "lon": 126.98
+    },
+    "order": [
+     "s17-jill-thomas",
+     "s17-brook-claire",
+     "s17-nat-kat",
+     "s17-nick-vicki"
+    ],
+    "out": [
+     "s17-nick-vicki"
+    ],
+    "saved": []
+   },
+   {
+    "n": 12,
+    "to": {
+     "place": "Beverly Hills, California",
+     "country": "United States",
+     "lat": 34.09,
+     "lon": -118.4
+    },
+    "order": [
+     "s17-nat-kat",
+     "s17-brook-claire",
+     "s17-jill-thomas"
+    ],
+    "out": [],
+    "saved": []
+   }
+  ]
+ }
+}
