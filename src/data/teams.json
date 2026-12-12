@@ -2231,7 +2231,7 @@
     },
     {
      "name": "Stassi",
-     "age": 16,
+     "age": 17,
      "hometown": "New Orleans, Louisiana",
      "occupation": "High school student"
     },
@@ -4976,7 +4976,7 @@
     },
     {
      "name": "Big Easy",
-     "age": 30,
+     "age": 29,
      "hometown": "New Orleans, Louisiana",
      "occupation": "Professional basketball player"
     }
@@ -6784,7 +6784,7 @@
     },
     {
      "name": "Big Easy",
-     "age": 33,
+     "age": 32,
      "hometown": "New Orleans, Louisiana",
      "occupation": "Harlem Globetrotter"
     }
@@ -8637,7 +8637,7 @@
    "members": [
     {
      "name": "Tyler",
-     "age": 30,
+     "age": 29,
      "hometown": "Los Angeles, California",
      "occupation": "Video blogger"
     },
@@ -8671,7 +8671,7 @@
     },
     {
      "name": "Jamal",
-     "age": 30,
+     "age": 31,
      "hometown": "Houston, Texas",
      "occupation": "Customer financial services manager"
     }
@@ -8694,13 +8694,13 @@
    "members": [
     {
      "name": "Nicole",
-     "age": 26,
+     "age": 25,
      "hometown": "Ubly, Michigan",
      "occupation": "Registered nurse"
     },
     {
      "name": "Victor",
-     "age": 28,
+     "age": 27,
      "hometown": "Ubly, Michigan",
      "occupation": "Freight broker"
     }
@@ -8772,7 +8772,7 @@
    "members": [
     {
      "name": "Rachel",
-     "age": 34,
+     "age": 33,
      "hometown": "Van Nuys, California",
      "occupation": "Student"
     },
@@ -8891,6 +8891,1872 @@
    "before": [
     20
    ]
+  }
+ ],
+ "32": [
+  {
+   "id": "s32-will-james",
+   "name": "Will & James",
+   "place": 1,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Will",
+     "age": 28,
+     "hometown": "Nederland, Texas",
+     "occupation": "Public health specialist"
+    },
+    {
+     "name": "James",
+     "age": 29,
+     "hometown": "Grand Rapids, Michigan",
+     "occupation": "Event coordinator"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s32-hung-chee",
+   "name": "Hung & Chee",
+   "place": 2,
+   "relation": "Married Parents",
+   "members": [
+    {
+     "name": "Hung",
+     "age": 37,
+     "hometown": "Houston, Texas",
+     "occupation": "Professional development coach"
+    },
+    {
+     "name": "Chee",
+     "age": 36,
+     "hometown": "Houston, Texas",
+     "occupation": "Financial planning analyst"
+    }
+   ],
+   "focal": [
+    0.503,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s32-riley-maddison",
+   "name": "Riley & Maddison",
+   "place": 3,
+   "relation": "Pro Volleyball Players",
+   "members": [
+    {
+     "name": "Riley",
+     "age": 30,
+     "hometown": "Honolulu, Hawaii",
+     "occupation": "Professional beach volleyball player"
+    },
+    {
+     "name": "Maddison",
+     "age": 27,
+     "hometown": "Honolulu, Hawaii",
+     "occupation": "Professional beach volleyball player"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.24
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s32-deangelo-gary",
+   "name": "DeAngelo & Gary",
+   "place": 4,
+   "relation": "Former NFL Stars",
+   "members": [
+    {
+     "name": "DeAngelo",
+     "age": 35,
+     "hometown": "Charlotte, North Carolina",
+     "occupation": "Retired NFL player"
+    },
+    {
+     "name": "Gary",
+     "age": 33,
+     "hometown": "Middleburg, Florida",
+     "occupation": "Retired NFL player"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.292
+   ],
+   "outLeg": 10
+  },
+  {
+   "id": "s32-eswar-aparna",
+   "name": "Eswar & Aparna",
+   "place": 5,
+   "relation": "Siblings",
+   "members": [
+    {
+     "name": "Eswar",
+     "age": 23,
+     "hometown": "Fremont, California",
+     "occupation": "Software engineer and entrepreneur"
+    },
+    {
+     "name": "Aparna",
+     "age": 24,
+     "hometown": "Berkeley, California",
+     "occupation": "Engineer and entrepreneur"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.328
+   ],
+   "outLeg": 9
+  },
+  {
+   "id": "s32-kaylynn-haley",
+   "name": "Kaylynn & Haley",
+   "place": 6,
+   "relation": "Sisters",
+   "members": [
+    {
+     "name": "Kaylynn",
+     "age": 28,
+     "hometown": "Bluffton, South Carolina",
+     "occupation": "Real estate agent"
+    },
+    {
+     "name": "Haley",
+     "age": 30,
+     "hometown": "Bluffton, South Carolina",
+     "occupation": "Real estate agent"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s32-leo-alana",
+   "name": "Leo & Alana",
+   "place": 7,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Leo",
+     "age": 29,
+     "hometown": "Somerville, Massachusetts",
+     "occupation": "Senior healthcare data analyst"
+    },
+    {
+     "name": "Alana",
+     "age": 27,
+     "hometown": "Somerville, Massachusetts",
+     "occupation": "Internal communications associate"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.326
+   ],
+   "outLeg": 7
+  },
+  {
+   "id": "s32-michelle-victoria",
+   "name": "Michelle & Victoria",
+   "place": 8,
+   "relation": "Sisters",
+   "members": [
+    {
+     "name": "Michelle",
+     "age": 32,
+     "hometown": "Lafayette, Louisiana",
+     "occupation": "Luxury car saleswoman"
+    },
+    {
+     "name": "Victoria",
+     "age": 31,
+     "hometown": "Lafayette, Louisiana",
+     "occupation": "Physician auditor"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 5
+  },
+  {
+   "id": "s32-jerry-frank",
+   "name": "Jerry & Frank",
+   "place": 9,
+   "relation": "Father/Son",
+   "members": [
+    {
+     "name": "Jerry",
+     "age": 59,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Radio host and basketball coach"
+    },
+    {
+     "name": "Frank",
+     "age": 24,
+     "hometown": "Louisville, Kentucky",
+     "occupation": "Luxury car salesman"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.299
+   ],
+   "outLeg": 3
+  },
+  {
+   "id": "s32-kellie-lavonne",
+   "name": "Kellie & LaVonne",
+   "place": 10,
+   "relation": "Former Olympic Hurdlers",
+   "members": [
+    {
+     "name": "Kellie",
+     "age": 36,
+     "hometown": "Richmond, Virginia",
+     "occupation": "On-air personality"
+    },
+    {
+     "name": "LaVonne",
+     "age": 33,
+     "hometown": "Hampton, Virginia",
+     "occupation": "Real estate investor"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 2
+  },
+  {
+   "id": "s32-nathan-cody",
+   "name": "Nathan & Cody",
+   "place": 11,
+   "relation": "Best Friends",
+   "members": [
+    {
+     "name": "Nathan",
+     "age": 37,
+     "hometown": "Dayton, Tennessee",
+     "occupation": "Furniture manufacturer"
+    },
+    {
+     "name": "Cody",
+     "age": 33,
+     "hometown": "Paint Lick, Kentucky",
+     "occupation": "Environmental manager"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 1
+  }
+ ],
+ "33": [
+  {
+   "id": "s33-kim-penn",
+   "name": "Kim & Penn",
+   "place": 1,
+   "relation": "Internet Personalities",
+   "members": [
+    {
+     "name": "Kim",
+     "age": 45,
+     "hometown": "Raleigh, North Carolina",
+     "occupation": "Internet personality"
+    },
+    {
+     "name": "Penn",
+     "age": 47,
+     "hometown": "Raleigh, North Carolina",
+     "occupation": "Internet personality"
+    }
+   ],
+   "focal": [
+    0.496,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s33-raquel-cayla",
+   "name": "Raquel & Cayla",
+   "place": 2,
+   "relation": "Flight Attendants",
+   "members": [
+    {
+     "name": "Raquel",
+     "age": 31,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Flight attendant"
+    },
+    {
+     "name": "Cayla",
+     "age": 30,
+     "hometown": "Gulf Breeze, Florida",
+     "occupation": "Flight attendant"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.176
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s33-ryan-dusty",
+   "name": "Ryan & Dusty",
+   "place": 3,
+   "relation": "Best Friends",
+   "members": [
+    {
+     "name": "Ryan",
+     "age": 37,
+     "hometown": "Columbia, Missouri",
+     "occupation": "Podcast host"
+    },
+    {
+     "name": "Dusty",
+     "age": 38,
+     "hometown": "Columbia, Missouri",
+     "occupation": "B&B owner and sales coordinator"
+    }
+   ],
+   "focal": [
+    0.487,
+    0.19
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s33-arun-natalia",
+   "name": "Arun & Natalia",
+   "place": 4,
+   "relation": "Father/Daughter",
+   "members": [
+    {
+     "name": "Arun",
+     "age": 56,
+     "hometown": "Detroit, Michigan",
+     "occupation": "Operating partner"
+    },
+    {
+     "name": "Natalia",
+     "age": 28,
+     "hometown": "Detroit, Michigan",
+     "occupation": "Project design lead"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.272
+   ],
+   "outLeg": 10
+  },
+  {
+   "id": "s33-lulu-lala",
+   "name": "Lulu & Lala",
+   "place": 5,
+   "relation": "Twins/Radio Hosts",
+   "members": [
+    {
+     "name": "Lulu",
+     "age": 37,
+     "hometown": "North Bergen, New Jersey",
+     "occupation": "Radio host"
+    },
+    {
+     "name": "Lala",
+     "age": 37,
+     "hometown": "North Bergen, New Jersey",
+     "occupation": "Radio host"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.176
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s33-akbar-sheri",
+   "name": "Akbar & Sheri",
+   "place": 6,
+   "relation": "Married Educators",
+   "members": [
+    {
+     "name": "Akbar",
+     "age": 45,
+     "hometown": "Martinsville, New Jersey",
+     "occupation": "Educator"
+    },
+    {
+     "name": "Sheri",
+     "age": 44,
+     "hometown": "Martinsville, New Jersey",
+     "occupation": "Educator"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.23
+   ],
+   "outLeg": 6
+  },
+  {
+   "id": "s33-michael-moe",
+   "name": "Michael & Moe",
+   "place": 7,
+   "relation": "Singing Police Officers",
+   "members": [
+    {
+     "name": "Michael",
+     "age": 36,
+     "hometown": "Buffalo, New York",
+     "occupation": "Singing police officer"
+    },
+    {
+     "name": "Moe",
+     "age": 42,
+     "hometown": "Buffalo, New York",
+     "occupation": "Singing police officer"
+    }
+   ],
+   "focal": [
+    0.587,
+    0.26
+   ],
+   "outLeg": 4
+  },
+  {
+   "id": "s33-anthony-spencer",
+   "name": "Anthony & Spencer",
+   "place": 8,
+   "relation": "Childhood Friends",
+   "members": [
+    {
+     "name": "Anthony",
+     "age": 29,
+     "hometown": "Sacramento, California",
+     "occupation": "Financial advisor"
+    },
+    {
+     "name": "Spencer",
+     "age": 29,
+     "hometown": "Sacramento, California",
+     "occupation": "Public speaker"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.183
+   ],
+   "outLeg": 4,
+   "withdrew": true
+  },
+  {
+   "id": "s33-connie-sam",
+   "name": "Connie & Sam",
+   "place": 9,
+   "relation": "Married",
+   "members": [
+    {
+     "name": "Connie",
+     "age": 37,
+     "hometown": "Charlotte, North Carolina",
+     "occupation": "Store manager"
+    },
+    {
+     "name": "Sam",
+     "age": 39,
+     "hometown": "Charlotte, North Carolina",
+     "occupation": "Football coach and teacher"
+    }
+   ],
+   "focal": [
+    0.545,
+    0.238
+   ],
+   "outLeg": 4,
+   "withdrew": true
+  },
+  {
+   "id": "s33-caro-ray",
+   "name": "Caro & Ray",
+   "place": 10,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Caro",
+     "age": 23,
+     "hometown": "Los Angeles, California",
+     "occupation": "Content creator"
+    },
+    {
+     "name": "Ray",
+     "age": 25,
+     "hometown": "Toms River, New Jersey",
+     "occupation": "Content creator"
+    }
+   ],
+   "focal": [
+    0.44,
+    0.213
+   ],
+   "outLeg": 4,
+   "withdrew": true
+  },
+  {
+   "id": "s33-taylor-isaiah",
+   "name": "Taylor & Isaiah",
+   "place": 11,
+   "relation": "YouTube Sensations",
+   "members": [
+    {
+     "name": "Taylor",
+     "age": 38,
+     "hometown": "Portland, Oregon",
+     "occupation": "YouTube sensation"
+    },
+    {
+     "name": "Isaiah",
+     "age": 31,
+     "hometown": "Portland, Oregon",
+     "occupation": "YouTube sensation"
+    }
+   ],
+   "focal": [
+    0.655,
+    0.157
+   ],
+   "outLeg": 4,
+   "withdrew": true
+  }
+ ],
+ "34": [
+  {
+   "id": "s34-derek-claire",
+   "name": "Derek & Claire",
+   "place": 1,
+   "relation": "Reality Romance",
+   "members": [
+    {
+     "name": "Derek",
+     "age": 25,
+     "hometown": "Los Angeles, California",
+     "occupation": "Product manager"
+    },
+    {
+     "name": "Claire",
+     "age": 26,
+     "hometown": "Los Angeles, California",
+     "occupation": "AI engineer"
+    }
+   ],
+   "focal": [
+    0.56,
+    0.178
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s34-emily-molly",
+   "name": "Emily & Molly",
+   "place": 2,
+   "relation": "Long-Lost Twins",
+   "members": [
+    {
+     "name": "Emily",
+     "age": 36,
+     "hometown": "Ardmore, Pennsylvania",
+     "occupation": "Law firm admin"
+    },
+    {
+     "name": "Molly",
+     "age": 36,
+     "hometown": "Palm Beach Gardens, Florida",
+     "occupation": "Healthcare admin"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.163
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s34-luis-michelle",
+   "name": "Luis & Michelle",
+   "place": 3,
+   "relation": "Married",
+   "members": [
+    {
+     "name": "Luis",
+     "age": 34,
+     "hometown": "Miami, Florida",
+     "occupation": "Firefighter"
+    },
+    {
+     "name": "Michelle",
+     "age": 34,
+     "hometown": "Miami, Florida",
+     "occupation": "Professional backup dancer"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.252
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s34-aubrey-david",
+   "name": "Aubrey & David",
+   "place": 4,
+   "relation": "Ballroom Dancers",
+   "members": [
+    {
+     "name": "Aubrey",
+     "age": 29,
+     "hometown": "Los Angeles, California",
+     "occupation": "Dance studio owner"
+    },
+    {
+     "name": "David",
+     "age": 29,
+     "hometown": "Los Angeles, California",
+     "occupation": "Helicopter mechanic"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.239
+   ],
+   "outLeg": 9
+  },
+  {
+   "id": "s34-marcus-michael",
+   "name": "Marcus & Michael",
+   "place": 5,
+   "relation": "Military Brothers",
+   "members": [
+    {
+     "name": "Marcus",
+     "age": 38,
+     "hometown": "Richmond Hill, Georgia",
+     "occupation": "Army tank commander"
+    },
+    {
+     "name": "Michael",
+     "age": 30,
+     "hometown": "Alamogordo, New Mexico",
+     "occupation": "Air Force fighter pilot"
+    }
+   ],
+   "focal": [
+    0.558,
+    0.17
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s34-quinton-mattie",
+   "name": "Quinton & Mattie",
+   "place": 6,
+   "relation": "Former Rams Cheerleaders",
+   "members": [
+    {
+     "name": "Quinton",
+     "age": 29,
+     "hometown": "Pasadena, California",
+     "occupation": "Choreographer"
+    },
+    {
+     "name": "Mattie",
+     "age": 27,
+     "hometown": "Vista, California",
+     "occupation": "Dance coach"
+    }
+   ],
+   "focal": [
+    0.538,
+    0.222
+   ],
+   "outLeg": 7
+  },
+  {
+   "id": "s34-glenda-lumumba",
+   "name": "Glenda & Lumumba",
+   "place": 7,
+   "relation": "Newlyweds",
+   "members": [
+    {
+     "name": "Glenda",
+     "age": 41,
+     "hometown": "Norcross, Georgia",
+     "occupation": "Insurance underwriter"
+    },
+    {
+     "name": "Lumumba",
+     "age": 41,
+     "hometown": "Norcross, Georgia",
+     "occupation": "Middle school teacher"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.204
+   ],
+   "outLeg": 6
+  },
+  {
+   "id": "s34-abby-will",
+   "name": "Abby & Will",
+   "place": 8,
+   "relation": "Childhood Sweethearts",
+   "members": [
+    {
+     "name": "Abby",
+     "age": 24,
+     "hometown": "Birmingham, Alabama",
+     "occupation": "Data scientist"
+    },
+    {
+     "name": "Will",
+     "age": 25,
+     "hometown": "Birmingham, Alabama",
+     "occupation": "Accountant"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.218
+   ],
+   "outLeg": 5
+  },
+  {
+   "id": "s34-linton-sharik",
+   "name": "Linton & Sharik",
+   "place": 9,
+   "relation": "Father/Daughter",
+   "members": [
+    {
+     "name": "Linton",
+     "age": 50,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Assistant principal"
+    },
+    {
+     "name": "Sharik",
+     "age": 23,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Master's student"
+    }
+   ],
+   "focal": [
+    0.526,
+    0.196
+   ],
+   "outLeg": 4
+  },
+  {
+   "id": "s34-rich-dom",
+   "name": "Rich & Dom",
+   "place": 10,
+   "relation": "Motivational Speakers",
+   "members": [
+    {
+     "name": "Rich",
+     "age": 32,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Life coach"
+    },
+    {
+     "name": "Dom",
+     "age": 35,
+     "hometown": "Huntington Beach, California",
+     "occupation": "Gym owner"
+    }
+   ],
+   "focal": [
+    0.458,
+    0.222
+   ],
+   "outLeg": 3
+  },
+  {
+   "id": "s34-tim-rex",
+   "name": "Tim & Rex",
+   "place": 11,
+   "relation": "Golf Buddies",
+   "members": [
+    {
+     "name": "Tim",
+     "age": 40,
+     "hometown": "Brentwood, Tennessee",
+     "occupation": "Probation officer"
+    },
+    {
+     "name": "Rex",
+     "age": 59,
+     "hometown": "Brentwood, Tennessee",
+     "occupation": "ESPN analyst"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.197
+   ],
+   "outLeg": 2
+  },
+  {
+   "id": "s34-aastha-nina",
+   "name": "Aastha & Nina",
+   "place": 12,
+   "relation": "Engaged",
+   "members": [
+    {
+     "name": "Aastha",
+     "age": 33,
+     "hometown": "Marina Del Ray, California",
+     "occupation": "VP of operations"
+    },
+    {
+     "name": "Nina",
+     "age": 34,
+     "hometown": "Marina Del Ray, California",
+     "occupation": "Director of business development"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.187
+   ],
+   "outLeg": 1
+  }
+ ],
+ "35": [
+  {
+   "id": "s35-greg-john",
+   "name": "Greg & John",
+   "place": 1,
+   "relation": "Brothers/Computer Scientists",
+   "members": [
+    {
+     "name": "Greg",
+     "age": 25,
+     "hometown": "New York, New York",
+     "occupation": "Software developer"
+    },
+    {
+     "name": "John",
+     "age": 27,
+     "hometown": "Mountain View, California",
+     "occupation": "Product manager"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.19
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s35-joel-garrett",
+   "name": "Joel & Garrett",
+   "place": 2,
+   "relation": "Best Friends",
+   "members": [
+    {
+     "name": "Joel",
+     "age": 42,
+     "hometown": "Kuna, Idaho",
+     "occupation": "Auto claims training specialist"
+    },
+    {
+     "name": "Garrett",
+     "age": 43,
+     "hometown": "Meridian, Idaho",
+     "occupation": "Delivery driver"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.172
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s35-rob-corey",
+   "name": "Rob & Corey",
+   "place": 3,
+   "relation": "Father/Son",
+   "members": [
+    {
+     "name": "Rob",
+     "age": 48,
+     "hometown": "Riverside, California",
+     "occupation": "Teaching assistant"
+    },
+    {
+     "name": "Corey",
+     "age": 25,
+     "hometown": "New York, New York",
+     "occupation": "Senior manager of client strategy"
+    }
+   ],
+   "focal": [
+    0.498,
+    0.192
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s35-steve-anna-leigh",
+   "name": "Steve & Anna Leigh",
+   "place": 4,
+   "relation": "Father/Daughter",
+   "members": [
+    {
+     "name": "Steve",
+     "age": 54,
+     "hometown": "Petty, Texas",
+     "occupation": "Paint contractor and speech pathologist"
+    },
+    {
+     "name": "Anna Leigh",
+     "age": 28,
+     "hometown": "Royse City, Texas",
+     "occupation": "Private flight attendant and influencer"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.293
+   ],
+   "outLeg": 11
+  },
+  {
+   "id": "s35-todd-ashlie",
+   "name": "Todd & Ashlie",
+   "place": 5,
+   "relation": "Married High School Sweethearts",
+   "members": [
+    {
+     "name": "Todd",
+     "age": 38,
+     "hometown": "Chino, California",
+     "occupation": "Special education teacher"
+    },
+    {
+     "name": "Ashlie",
+     "age": 38,
+     "hometown": "Chino, California",
+     "occupation": "Hospitality account manager"
+    }
+   ],
+   "focal": [
+    0.501,
+    0.246
+   ],
+   "outLeg": 10
+  },
+  {
+   "id": "s35-robbin-chelsea",
+   "name": "Robbin & Chelsea",
+   "place": 6,
+   "relation": "Childhood Friends",
+   "members": [
+    {
+     "name": "Robbin",
+     "age": 41,
+     "hometown": "Kirkland, Washington",
+     "occupation": "Stay-at-home mom"
+    },
+    {
+     "name": "Chelsea",
+     "age": 41,
+     "hometown": "Shoreline, Washington",
+     "occupation": "Stay-at-home mom"
+    }
+   ],
+   "focal": [
+    0.469,
+    0.227
+   ],
+   "outLeg": 9
+  },
+  {
+   "id": "s35-morgan-lena",
+   "name": "Morgan & Lena",
+   "place": 7,
+   "relation": "Sisters",
+   "members": [
+    {
+     "name": "Morgan",
+     "age": 31,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Marketing executive"
+    },
+    {
+     "name": "Lena",
+     "age": 29,
+     "hometown": "Los Angeles, California",
+     "occupation": "Marketing executive"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.135
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s35-andrea-malaina",
+   "name": "Andrea & Malaina",
+   "place": 8,
+   "relation": "College Friends",
+   "members": [
+    {
+     "name": "Andrea",
+     "age": 44,
+     "hometown": "Philadelphia, Pennsylvania",
+     "occupation": "Director of credit management"
+    },
+    {
+     "name": "Malaina",
+     "age": 45,
+     "hometown": "Philadelphia, Pennsylvania",
+     "occupation": "Tax examiner technician"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.195
+   ],
+   "outLeg": 7
+  },
+  {
+   "id": "s35-liam-yeremi",
+   "name": "Liam & Yeremi",
+   "place": 9,
+   "relation": "Brothers",
+   "members": [
+    {
+     "name": "Liam",
+     "age": 23,
+     "hometown": "Cheyenne, Wyoming",
+     "occupation": "Navy veteran"
+    },
+    {
+     "name": "Yeremi",
+     "age": 24,
+     "hometown": "San Marcos, Texas",
+     "occupation": "Marine Corps veteran"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.232
+   ],
+   "outLeg": 6
+  },
+  {
+   "id": "s35-joe-ian",
+   "name": "Joe & Ian",
+   "place": 10,
+   "relation": "Engaged",
+   "members": [
+    {
+     "name": "Joe",
+     "age": 35,
+     "hometown": "New York, New York",
+     "occupation": "Head of business development"
+    },
+    {
+     "name": "Ian",
+     "age": 40,
+     "hometown": "New York, New York",
+     "occupation": "Director of new business"
+    }
+   ],
+   "focal": [
+    0.515,
+    0.182
+   ],
+   "outLeg": 5
+  },
+  {
+   "id": "s35-jocelyn-victor",
+   "name": "Jocelyn & Victor",
+   "place": 11,
+   "relation": "Married Entrepreneurs",
+   "members": [
+    {
+     "name": "Jocelyn",
+     "age": 49,
+     "hometown": "Albuquerque, New Mexico",
+     "occupation": "Grocery store manager"
+    },
+    {
+     "name": "Victor",
+     "age": 49,
+     "hometown": "Albuquerque, New Mexico",
+     "occupation": "Grocery store manager"
+    }
+   ],
+   "focal": [
+    0.447,
+    0.26
+   ],
+   "outLeg": 4
+  },
+  {
+   "id": "s35-elizabeth-iliana",
+   "name": "Elizabeth & Iliana",
+   "place": 12,
+   "relation": "Mother/Daughter",
+   "members": [
+    {
+     "name": "Elizabeth",
+     "age": 52,
+     "hometown": "Tampa, Florida",
+     "occupation": "Retired lieutenant"
+    },
+    {
+     "name": "Iliana",
+     "age": 27,
+     "hometown": "Tampa, Florida",
+     "occupation": "Entrepreneur"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.236
+   ],
+   "outLeg": 2
+  },
+  {
+   "id": "s35-alexandra-sheridan",
+   "name": "Alexandra & Sheridan",
+   "place": 13,
+   "relation": "Siblings/Roommates",
+   "members": [
+    {
+     "name": "Alexandra",
+     "age": 34,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Consultant"
+    },
+    {
+     "name": "Sheridan",
+     "age": 29,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Consultant"
+    }
+   ],
+   "focal": [
+    0.515,
+    0.212
+   ],
+   "outLeg": 1
+  }
+ ],
+ "36": [
+  {
+   "id": "s36-ricky-cesar",
+   "name": "Ricky & Cesar",
+   "place": 1,
+   "relation": "Boyfriends",
+   "members": [
+    {
+     "name": "Ricky",
+     "age": 32,
+     "hometown": "New York, New York",
+     "occupation": "Preschool teacher"
+    },
+    {
+     "name": "Cesar",
+     "age": 32,
+     "hometown": "New York, New York",
+     "occupation": "Food stylist"
+    }
+   ],
+   "focal": [
+    0.469,
+    0.264
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s36-juan-shane",
+   "name": "Juan & Shane",
+   "place": 2,
+   "relation": "Military Pilots",
+   "members": [
+    {
+     "name": "Juan",
+     "age": 29,
+     "hometown": "Spokane, Washington",
+     "occupation": "Air Force pilot"
+    },
+    {
+     "name": "Shane",
+     "age": 29,
+     "hometown": "Marine City, Michigan",
+     "occupation": "Air Force pilot"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s36-rod-leticia",
+   "name": "Rod & Leticia",
+   "place": 3,
+   "relation": "Married",
+   "members": [
+    {
+     "name": "Rod",
+     "age": 45,
+     "hometown": "Lawrenceville, Georgia",
+     "occupation": "Former NFL player"
+    },
+    {
+     "name": "Leticia",
+     "age": 37,
+     "hometown": "Lawrenceville, Georgia",
+     "occupation": "Fitness business owner"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s36-amber-vinny",
+   "name": "Amber & Vinny",
+   "place": 4,
+   "relation": "Dating Nurses",
+   "members": [
+    {
+     "name": "Amber",
+     "age": 29,
+     "hometown": "Englewood, Colorado",
+     "occupation": "Nurse anesthetist"
+    },
+    {
+     "name": "Vinny",
+     "age": 36,
+     "hometown": "Englewood, Colorado",
+     "occupation": "Nurse anesthetist"
+    }
+   ],
+   "focal": [
+    0.502,
+    0.309
+   ],
+   "outLeg": 10
+  },
+  {
+   "id": "s36-yvonne-melissa",
+   "name": "Yvonne & Melissa",
+   "place": 5,
+   "relation": "Girlfriends",
+   "members": [
+    {
+     "name": "Yvonne",
+     "age": 40,
+     "hometown": "San Diego, California",
+     "occupation": "Global strategy and operations lead"
+    },
+    {
+     "name": "Melissa",
+     "age": 38,
+     "hometown": "San Diego, California",
+     "occupation": "Navy special operations investigator"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.277
+   ],
+   "outLeg": 9
+  },
+  {
+   "id": "s36-angie-danny",
+   "name": "Angie & Danny",
+   "place": 6,
+   "relation": "Mother/Son",
+   "members": [
+    {
+     "name": "Angie",
+     "age": 54,
+     "hometown": "Walla Walla, Washington",
+     "occupation": "Seventh-grade teacher"
+    },
+    {
+     "name": "Danny",
+     "age": 26,
+     "hometown": "San Diego, California",
+     "occupation": "University resident director"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.32
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s36-sunny-bizzy",
+   "name": "Sunny & Bizzy",
+   "place": 7,
+   "relation": "Firefighter Moms",
+   "members": [
+    {
+     "name": "Sunny",
+     "age": 40,
+     "hometown": "Edgerton, Wisconsin",
+     "occupation": "Firefighter"
+    },
+    {
+     "name": "Bizzy",
+     "age": 35,
+     "hometown": "New Berlin, Wisconsin",
+     "occupation": "Firefighter"
+    }
+   ],
+   "focal": [
+    0.485,
+    0.31
+   ],
+   "outLeg": 7
+  },
+  {
+   "id": "s36-derek-shelisa",
+   "name": "Derek & Shelisa",
+   "place": 8,
+   "relation": "Grandparents",
+   "members": [
+    {
+     "name": "Derek",
+     "age": 56,
+     "hometown": "Alta Loma, California",
+     "occupation": "Retired chief of police"
+    },
+    {
+     "name": "Shelisa",
+     "age": 54,
+     "hometown": "Alta Loma, California",
+     "occupation": "Retired sheriff's lieutenant"
+    }
+   ],
+   "focal": [
+    0.566,
+    0.33
+   ],
+   "outLeg": 6
+  },
+  {
+   "id": "s36-kishori-karishma",
+   "name": "Kishori & Karishma",
+   "place": 9,
+   "relation": "Cousins",
+   "members": [
+    {
+     "name": "Kishori",
+     "age": 24,
+     "hometown": "Gaithersburg, Maryland",
+     "occupation": "Senior marketing strategist"
+    },
+    {
+     "name": "Karishma",
+     "age": 21,
+     "hometown": "Austin, Texas",
+     "occupation": "Student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 5
+  },
+  {
+   "id": "s36-michelle-sean",
+   "name": "Michelle & Sean",
+   "place": 10,
+   "relation": "Married Aerobics Instructors",
+   "members": [
+    {
+     "name": "Michelle",
+     "age": 38,
+     "hometown": "East Point, Georgia",
+     "occupation": "Double Dutch Aerobics owner"
+    },
+    {
+     "name": "Sean",
+     "age": 45,
+     "hometown": "East Point, Georgia",
+     "occupation": "Double Dutch Aerobics owner"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 4
+  },
+  {
+   "id": "s36-anthony-bailey",
+   "name": "Anthony & Bailey",
+   "place": 11,
+   "relation": "Twins",
+   "members": [
+    {
+     "name": "Anthony",
+     "age": 26,
+     "hometown": "Clearwater, Florida",
+     "occupation": "Recruiter"
+    },
+    {
+     "name": "Bailey",
+     "age": 26,
+     "hometown": "Clearwater, Florida",
+     "occupation": "Recruiter"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.255
+   ],
+   "outLeg": 3
+  },
+  {
+   "id": "s36-chris-mary",
+   "name": "Chris & Mary",
+   "place": 12,
+   "relation": "Father/Daughter",
+   "members": [
+    {
+     "name": "Chris",
+     "age": 59,
+     "hometown": "Waltham, Massachusetts",
+     "occupation": "Receptionist"
+    },
+    {
+     "name": "Mary",
+     "age": 26,
+     "hometown": "Waltham, Massachusetts",
+     "occupation": "Marketing manager"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 2
+  },
+  {
+   "id": "s36-maya-rohan",
+   "name": "Maya & Rohan",
+   "place": 13,
+   "relation": "Siblings",
+   "members": [
+    {
+     "name": "Maya",
+     "age": 19,
+     "hometown": "Monmouth Junction, New Jersey",
+     "occupation": "Student"
+    },
+    {
+     "name": "Rohan",
+     "age": 22,
+     "hometown": "Monmouth Junction, New Jersey",
+     "occupation": "Master's student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 1
+  }
+ ],
+ "37": [
+  {
+   "id": "s37-carson-jack",
+   "name": "Carson & Jack",
+   "place": 1,
+   "relation": "Best Friends/Gamers",
+   "members": [
+    {
+     "name": "Carson",
+     "age": 28,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Game streamer"
+    },
+    {
+     "name": "Jack",
+     "age": 27,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Game streamer"
+    }
+   ],
+   "focal": [
+    0.435,
+    0.253
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s37-han-holden",
+   "name": "Han & Holden",
+   "place": 2,
+   "relation": "Siblings",
+   "members": [
+    {
+     "name": "Han",
+     "age": 26,
+     "hometown": "Los Gatos, California",
+     "occupation": "Former energy consultant"
+    },
+    {
+     "name": "Holden",
+     "age": 22,
+     "hometown": "Los Gatos, California",
+     "occupation": "Stanford student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s37-jonathan-ana",
+   "name": "Jonathan & Ana",
+   "place": 3,
+   "relation": "Married",
+   "members": [
+    {
+     "name": "Jonathan",
+     "age": 42,
+     "hometown": "Pomona, California",
+     "occupation": "Software developer"
+    },
+    {
+     "name": "Ana",
+     "age": 35,
+     "hometown": "Pomona, California",
+     "occupation": "Stay-at-home mom"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.234
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s37-alyssa-josiah",
+   "name": "Alyssa & Josiah",
+   "place": 4,
+   "relation": "Married Nurses",
+   "members": [
+    {
+     "name": "Alyssa",
+     "age": 31,
+     "hometown": "Philadelphia, Pennsylvania",
+     "occupation": "Nurse anesthetist"
+    },
+    {
+     "name": "Josiah",
+     "age": 32,
+     "hometown": "Philadelphia, Pennsylvania",
+     "occupation": "Nurse anesthetist"
+    }
+   ],
+   "focal": [
+    0.515,
+    0.259
+   ],
+   "outLeg": 11
+  },
+  {
+   "id": "s37-brett-mark",
+   "name": "Brett & Mark",
+   "place": 5,
+   "relation": "Married Vegas Performers",
+   "members": [
+    {
+     "name": "Brett",
+     "age": 36,
+     "hometown": "Las Vegas, Nevada",
+     "occupation": "Acrobat"
+    },
+    {
+     "name": "Mark",
+     "age": 37,
+     "hometown": "Las Vegas, Nevada",
+     "occupation": "Dancer and model"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.279
+   ],
+   "outLeg": 10
+  },
+  {
+   "id": "s37-melinda-erika",
+   "name": "Melinda & Erika",
+   "place": 6,
+   "relation": "Mother/Daughter",
+   "members": [
+    {
+     "name": "Melinda",
+     "age": 66,
+     "hometown": "Chandler, Arizona",
+     "occupation": "Administration"
+    },
+    {
+     "name": "Erika",
+     "age": 32,
+     "hometown": "Englewood, Colorado",
+     "occupation": "Client engagement specialist"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.26
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s37-nick-mike",
+   "name": "Nick & Mike",
+   "place": 7,
+   "relation": "Brothers",
+   "members": [
+    {
+     "name": "Nick",
+     "age": 32,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Entrepreneur and podcaster"
+    },
+    {
+     "name": "Mike",
+     "age": 28,
+     "hometown": "Brooklyn, New York",
+     "occupation": "Entrepreneur and podcaster"
+    }
+   ],
+   "focal": [
+    0.555,
+    0.262
+   ],
+   "outLeg": 7
+  },
+  {
+   "id": "s37-pops-jeff",
+   "name": "Pops & Jeff",
+   "place": 8,
+   "relation": "Father/Son Lumberjacks",
+   "members": [
+    {
+     "name": "Pops",
+     "age": 65,
+     "hometown": "St. Louis, Missouri",
+     "occupation": "Lumberjack"
+    },
+    {
+     "name": "Jeff",
+     "age": 36,
+     "hometown": "St. Louis, Missouri",
+     "occupation": "Lumberjack"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.258
+   ],
+   "outLeg": 6
+  },
+  {
+   "id": "s37-scott-lori",
+   "name": "Scott & Lori",
+   "place": 9,
+   "relation": "Married Parents of Eight",
+   "members": [
+    {
+     "name": "Scott",
+     "age": 47,
+     "hometown": "Salt Lake City, Utah",
+     "occupation": "Physician assistant"
+    },
+    {
+     "name": "Lori",
+     "age": 49,
+     "hometown": "Salt Lake City, Utah",
+     "occupation": "Stay-at-home mom"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.313
+   ],
+   "outLeg": 5
+  },
+  {
+   "id": "s37-bernie-carrigain",
+   "name": "Bernie & Carrigain",
+   "place": 10,
+   "relation": "Friends",
+   "members": [
+    {
+     "name": "Bernie",
+     "age": 31,
+     "hometown": "Dallas, Texas",
+     "occupation": "Personal trainer"
+    },
+    {
+     "name": "Carrigain",
+     "age": 33,
+     "hometown": "Denver, Colorado",
+     "occupation": "Spa educator"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 4
+  },
+  {
+   "id": "s37-courtney-jasmin",
+   "name": "Courtney & Jasmin",
+   "place": 11,
+   "relation": "Dating Nurses",
+   "members": [
+    {
+     "name": "Courtney",
+     "age": 33,
+     "hometown": "Leland, North Carolina",
+     "occupation": "Registered nurse"
+    },
+    {
+     "name": "Jasmin",
+     "age": 34,
+     "hometown": "Leland, North Carolina",
+     "occupation": "Nurse practitioner"
+    }
+   ],
+   "focal": [
+    0.488,
+    0.205
+   ],
+   "outLeg": 3
+  },
+  {
+   "id": "s37-ernest-bridget",
+   "name": "Ernest & Bridget",
+   "place": 12,
+   "relation": "Father/Daughter",
+   "members": [
+    {
+     "name": "Ernest",
+     "age": 59,
+     "hometown": "Chicago, Illinois",
+     "occupation": "Retired police chief"
+    },
+    {
+     "name": "Bridget",
+     "age": 28,
+     "hometown": "Somerville, Massachusetts",
+     "occupation": "Account supervisor"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.323
+   ],
+   "outLeg": 2
+  },
+  {
+   "id": "s37-mark-larry",
+   "name": "Mark & Larry",
+   "place": 13,
+   "relation": "Retired Firefighters",
+   "members": [
+    {
+     "name": "Mark",
+     "age": 63,
+     "hometown": "Watertown, Tennessee",
+     "occupation": "Retired firefighter"
+    },
+    {
+     "name": "Larry",
+     "age": 59,
+     "hometown": "Bartlett, Tennessee",
+     "occupation": "Retired firefighter"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.197
+   ],
+   "outLeg": 1
+  },
+  {
+   "id": "s37-jackye-lauren",
+   "name": "Jackye & Lauren",
+   "place": 14,
+   "relation": "Sisters",
+   "members": [
+    {
+     "name": "Jackye",
+     "age": 51,
+     "hometown": "Waco, Texas",
+     "occupation": "Talent acquisition architect"
+    },
+    {
+     "name": "Lauren",
+     "age": 61,
+     "hometown": "Waco, Texas",
+     "occupation": "Corporate event strategist"
+    }
+   ],
+   "focal": [
+    0.542,
+    0.272
+   ],
+   "outLeg": 1
   }
  ]
 }

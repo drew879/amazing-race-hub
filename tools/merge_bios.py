@@ -1,9 +1,9 @@
 """Combine the reviewed bios (tools/bios/<N>.json) with birthdates from the wiki draft (bios_draft.json).
 
 Age rule: the age published for the season (in the cast bio on the fan wiki, else in Wikipedia's cast
-table), unless it disagrees with the birthdate by two years or more (some seasons aired long after filming
-and the published age is the age at air time); then, or when no age was published, the age on the first
-day of filming worked out from the birthdate.
+table). Where those two disagree the birthdate decides. Where the published age is two or more years off
+the birthdate, where the season aired more than a year after filming (LATE), or where no age was
+published, the age on the first day of filming worked out from the birthdate.
 Writes tools/bios_final.json and prints everything a person should look at.
 """
 import json, os, re, sys
@@ -28,6 +28,9 @@ def wp_team(n, names):
 STATES = set('''Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio Oklahoma Oregon Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee Texas Utah Vermont Virginia Washington|West Virginia|Wisconsin Wyoming|District of Columbia|Washington, D.C.'''.replace('\n', ' ').replace('|', '\n').split('\n'))
 STATES = {s2 for s in STATES for s2 in ([s] if ' ' in s.strip() and s.strip() in ('New Hampshire', 'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Rhode Island', 'South Carolina', 'South Dakota', 'West Virginia', 'District of Columbia', 'Washington, D.C.') else s.split())}
 STATES |= {'New Hampshire', 'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Rhode Island', 'South Carolina', 'South Dakota', 'West Virginia', 'District of Columbia', 'D.C.'}
+# Seasons shown more than a year after they were filmed: the published ages are ages at air time,
+# so the birthdate is used wherever one is known.
+LATE = {32, 36}
 out, review = {}, []
 for n in range(1, 38):
     p = os.path.join(SRC, f'{n}.json')
@@ -53,11 +56,14 @@ for n in range(1, 38):
             pub = m.get('agePublished')
             wage = wp.get(m['name'], {}).get('age')
             if pub is not None and wage is not None and pub != wage: review.append((n, d['id'], m['name'], 'wiki profile age', pub, 'Wikipedia age', wage, 'birthdate', comp))
+            # Two published ages that disagree: the birthdate decides, when there is one.
+            if pub is not None and wage is not None and pub != wage and comp in (pub, wage): pub = comp
             if pub is None: pub = wage
             mine = x.get('age') if x.get('ageSource') == 'published' else None
             if pub is not None and mine is not None and pub != mine: review.append((n, d['id'], m['name'], 'helper age', pub, 'parser age', mine, 'computed', comp))
             if pub is not None and comp is not None and abs(pub - comp) >= 2:
                 review.append((n, d['id'], m['name'], 'published', pub, 'vs birthdate', comp, '-> using birthdate')); age = comp
+            elif n in LATE and comp is not None: age = comp
             else: age = pub if pub is not None else comp
             if age is None: review.append((n, d['id'], m['name'], 'NO AGE'))
             elif not 8 <= age <= 80: review.append((n, d['id'], m['name'], 'odd age', age))

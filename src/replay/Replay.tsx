@@ -48,6 +48,7 @@ function buildModel(data: ReplayData, teams: Team[]) {
   const settled = [0]
   /** For each leg, the beat where the teams set off. */
   const first = [0]
+  // Keyed by leg and team: a team brought back can be eliminated a second time.
   const fxOf = new Map<string, Fx>()
   let gags = 0
   data.legs.forEach((leg, i) => {
@@ -63,7 +64,7 @@ function buildModel(data: ReplayData, teams: Team[]) {
       // A few finales start with four teams and cut one on the way to the finish line.
       if (leg.out.length) {
         beats.push({ leg: k, kind: 'out', dur: 3 })
-        for (const id of leg.out) fxOf.set(id, FX[gags++ % FX.length])
+        for (const id of leg.out) fxOf.set(`${k}:${id}`, FX[gags++ % FX.length])
       }
       settled[k] = beats.length
       beats.push({ leg: k, kind: 'finish', dur: Infinity })
@@ -71,7 +72,7 @@ function buildModel(data: ReplayData, teams: Team[]) {
     }
     if (leg.out.length) {
       beats.push({ leg: k, kind: 'out', dur: 3 })
-      for (const id of leg.out) fxOf.set(id, FX[gags++ % FX.length])
+      for (const id of leg.out) fxOf.set(`${k}:${id}`, FX[gags++ % FX.length])
     } else if (leg.saved.length) beats.push({ leg: k, kind: 'saved', dur: 2.2 })
     settled[k] = beats.length
     beats.push({ leg: k, kind: 'rest', dur: 0.5 })
@@ -132,7 +133,8 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
     id,
     from: before ? before.indexOf(id) : null,
     place: ranked ? i + 1 : null,
-    delta: ranked && legs[from - 1].order.includes(id) ? delta(from, id) : null,
+    // A team rejoining the race carries no movement from the leg it went out on.
+    delta: ranked && legs[from - 1].order.includes(id) && !(kind === 'travel' && legs[k - 1].back?.includes(id)) ? delta(from, id) : null,
     status:
       kind === 'out' && legs[k - 1].out.includes(id)
         ? 'out'
@@ -426,7 +428,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
                 shuffle={shuffle}
                 lag={rows.length > 1 ? i / (rows.length - 1) : 0}
                 team={model.byId.get(r.id)!}
-                fx={model.fxOf.get(r.id)}
+                fx={model.fxOf.get(`${beat.leg}:${r.id}`)}
                 gold={atEnd && r.place === 1}
               />
             ))}

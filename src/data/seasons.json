@@ -540,8 +540,8 @@
    "name": "Will & James",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 33,
@@ -557,8 +557,8 @@
    "name": "Kim & Penn",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 34,
@@ -574,8 +574,8 @@
    "name": "Derek & Claire",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 35,
@@ -591,8 +591,8 @@
    "name": "Greg & John",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 36,
@@ -608,8 +608,8 @@
    "name": "Ricky & Cesar",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  },
  {
   "n": 37,
@@ -625,7 +625,7 @@
    "name": "Carson & Jack",
    "heads": 2
   },
-  "hasTeams": false,
-  "hasReplay": false
+  "hasTeams": true,
+  "hasReplay": true
  }
 ]
