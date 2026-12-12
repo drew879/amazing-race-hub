@@ -1,0 +1,556 @@
+{
+ "5": [
+  {
+   "id": "s5-chip-kim",
+   "name": "Chip & Kim",
+   "place": 1,
+   "relation": "Married Parents",
+   "members": [
+    {
+     "name": "Chip",
+     "age": 46,
+     "hometown": "Coto de Caza, California",
+     "occupation": "Web company owner"
+    },
+    {
+     "name": "Kim",
+     "age": 44,
+     "hometown": "Coto de Caza, California",
+     "occupation": "Recruiting company owner"
+    }
+   ],
+   "focal": [
+    0.508,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-colin-christie",
+   "name": "Colin & Christie",
+   "place": 2,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Colin",
+     "age": 24,
+     "hometown": "Corpus Christi, Texas",
+     "occupation": "Cell phone store owner"
+    },
+    {
+     "name": "Christie",
+     "age": 26,
+     "hometown": "Corpus Christi, Texas",
+     "occupation": "Pharmaceutical sales rep"
+    }
+   ],
+   "focal": [
+    0.446,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-brandon-nicole",
+   "name": "Brandon & Nicole",
+   "place": 3,
+   "relation": "Dating Models",
+   "members": [
+    {
+     "name": "Brandon",
+     "age": 24,
+     "hometown": "Los Angeles, California",
+     "occupation": "Model"
+    },
+    {
+     "name": "Nicole",
+     "age": 21,
+     "hometown": "Los Angeles, California",
+     "occupation": "Actress"
+    }
+   ],
+   "focal": [
+    0.487,
+    0.4
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-linda-karen",
+   "name": "Linda & Karen",
+   "place": 4,
+   "relation": "Bowling Moms",
+   "members": [
+    {
+     "name": "Linda",
+     "age": 45,
+     "hometown": "Palmdale, California",
+     "occupation": "Tennis teacher"
+    },
+    {
+     "name": "Karen",
+     "age": 41,
+     "hometown": "Palmdale, California",
+     "occupation": "Homemaker"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-kami-karli",
+   "name": "Kami & Karli",
+   "place": 5,
+   "relation": "Twins",
+   "members": [
+    {
+     "name": "Kami",
+     "age": 26,
+     "hometown": "Eugene, Oregon",
+     "occupation": "Café manager"
+    },
+    {
+     "name": "Karli",
+     "age": 26,
+     "hometown": "Eugene, Oregon",
+     "occupation": "Student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-charla-mirna",
+   "name": "Charla & Mirna",
+   "place": 6,
+   "relation": "Cousins",
+   "members": [
+    {
+     "name": "Charla",
+     "age": 27,
+     "hometown": "Phoenix, Maryland",
+     "occupation": "Store manager"
+    },
+    {
+     "name": "Mirna",
+     "age": 27,
+     "hometown": "Towson, Maryland",
+     "occupation": "Attorney"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-marshall-lance",
+   "name": "Marshall & Lance",
+   "place": 7,
+   "relation": "Brothers",
+   "members": [
+    {
+     "name": "Marshall",
+     "age": 31,
+     "hometown": "Dallas, Texas",
+     "occupation": "Pizza restaurant owner"
+    },
+    {
+     "name": "Lance",
+     "age": 25,
+     "hometown": "Dallas, Texas",
+     "occupation": "Pizza restaurant owner"
+    }
+   ],
+   "focal": [
+    0.553,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-bob-joyce",
+   "name": "Bob & Joyce",
+   "place": 8,
+   "relation": "Internet Dating Couple",
+   "members": [
+    {
+     "name": "Bob",
+     "age": 60,
+     "hometown": "Mount Laurel, New Jersey",
+     "occupation": "Retired"
+    },
+    {
+     "name": "Joyce",
+     "age": 54,
+     "hometown": "Mount Laurel, New Jersey",
+     "occupation": "Medical practice administrator"
+    }
+   ],
+   "focal": [
+    0.518,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-jim-marsha",
+   "name": "Jim & Marsha",
+   "place": 9,
+   "relation": "Military Dad & Daughter",
+   "members": [
+    {
+     "name": "Jim",
+     "age": 53,
+     "hometown": "Jacksonville, Florida",
+     "occupation": "Helicopter pilot"
+    },
+    {
+     "name": "Marsha",
+     "age": 26,
+     "hometown": "Gainesville, Florida",
+     "occupation": "Law student"
+    }
+   ],
+   "focal": [
+    0.511,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-alison-donny",
+   "name": "Alison & Donny",
+   "place": 10,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Alison",
+     "age": 23,
+     "hometown": "Meadville, Pennsylvania",
+     "occupation": "Unemployed"
+    },
+    {
+     "name": "Donny",
+     "age": 21,
+     "hometown": "Shenandoah, Pennsylvania",
+     "occupation": "Student"
+    }
+   ],
+   "focal": [
+    0.497,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s5-dennis-erika",
+   "name": "Dennis & Erika",
+   "place": 11,
+   "relation": "Once Engaged",
+   "members": [
+    {
+     "name": "Dennis",
+     "age": 27,
+     "hometown": "West Nyack, New York",
+     "occupation": "Mortgage broker"
+    },
+    {
+     "name": "Erika",
+     "age": 25,
+     "hometown": "Piermont, New York",
+     "occupation": "Wedding planner"
+    }
+   ],
+   "focal": [
+    0.531,
+    0.33
+   ],
+   "outLeg": null
+  }
+ ],
+ "17": [
+  {
+   "id": "s17-nat-kat",
+   "name": "Nat & Kat",
+   "place": 1,
+   "relation": "Doctors",
+   "members": [
+    {
+     "name": "Nat",
+     "age": 31,
+     "hometown": "Scottsdale, Arizona",
+     "occupation": "Doctor"
+    },
+    {
+     "name": "Kat",
+     "age": 35,
+     "hometown": "Santa Monica, California",
+     "occupation": "Doctor"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s17-brook-claire",
+   "name": "Brook & Claire",
+   "place": 2,
+   "relation": "Home Shopping Hosts",
+   "members": [
+    {
+     "name": "Brook",
+     "age": 27,
+     "hometown": "San Diego, California",
+     "occupation": "Home shopping TV host"
+    },
+    {
+     "name": "Claire",
+     "age": 30,
+     "hometown": "Reno, Nevada",
+     "occupation": "Home shopping TV host"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s17-jill-thomas",
+   "name": "Jill & Thomas",
+   "place": 3,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Jill",
+     "age": 27,
+     "hometown": "Marina del Rey, California",
+     "occupation": "Hair stylist"
+    },
+    {
+     "name": "Thomas",
+     "age": 30,
+     "hometown": "Marina del Rey, California",
+     "occupation": "Ad sales director"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.324
+   ],
+   "outLeg": null
+  },
+  {
+   "id": "s17-nick-vicki",
+   "name": "Nick & Vicki",
+   "place": 4,
+   "relation": "Dating",
+   "members": [
+    {
+     "name": "Nick",
+     "age": 26,
+     "hometown": "Henderson, Nevada",
+     "occupation": "Bartender"
+    },
+    {
+     "name": "Vicki",
+     "age": 26,
+     "hometown": "Henderson, Nevada",
+     "occupation": "Hairstylist"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.316
+   ],
+   "outLeg": 11
+  },
+  {
+   "id": "s17-chad-stephanie",
+   "name": "Chad & Stephanie",
+   "place": 5,
+   "relation": "Newly Dating",
+   "members": [
+    {
+     "name": "Chad",
+     "age": 26,
+     "hometown": "Fort Lauderdale, Florida",
+     "occupation": "Operations manager"
+    },
+    {
+     "name": "Stephanie",
+     "age": 23,
+     "hometown": "Fort Lauderdale, Florida",
+     "occupation": "Hair stylist"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.285
+   ],
+   "outLeg": 9
+  },
+  {
+   "id": "s17-gary-mallory",
+   "name": "Gary & Mallory",
+   "place": 6,
+   "relation": "Father & Daughter",
+   "members": [
+    {
+     "name": "Gary",
+     "age": 53,
+     "hometown": "Morganfield, Kentucky",
+     "occupation": "Entrepreneur"
+    },
+    {
+     "name": "Mallory",
+     "age": 24,
+     "hometown": "Lexington, Kentucky",
+     "occupation": "Miss Kentucky 2009"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 8
+  },
+  {
+   "id": "s17-michael-kevin",
+   "name": "Michael & Kevin",
+   "place": 7,
+   "relation": "Father & Son",
+   "members": [
+    {
+     "name": "Michael",
+     "age": 58,
+     "hometown": "Sugar Land, Texas",
+     "occupation": "Software consultant"
+    },
+    {
+     "name": "Kevin",
+     "age": 19,
+     "hometown": "Sugar Land, Texas",
+     "occupation": "Student and internet entertainer"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 7
+  },
+  {
+   "id": "s17-katie-rachel",
+   "name": "Katie & Rachel",
+   "place": 8,
+   "relation": "Beach Volleyball Partners",
+   "members": [
+    {
+     "name": "Katie",
+     "age": 23,
+     "hometown": "Rahway, New Jersey",
+     "occupation": "Beach volleyball player"
+    },
+    {
+     "name": "Rachel",
+     "age": 24,
+     "hometown": "Moorestown, New Jersey",
+     "occupation": "Beach volleyball player"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.311
+   ],
+   "outLeg": 5
+  },
+  {
+   "id": "s17-connor-jonathan",
+   "name": "Connor & Jonathan",
+   "place": 9,
+   "relation": "Ivy League A Cappella Singers",
+   "members": [
+    {
+     "name": "Connor",
+     "age": 22,
+     "hometown": "Chesterland, Ohio",
+     "occupation": "Student"
+    },
+    {
+     "name": "Jonathan",
+     "age": 22,
+     "hometown": "Cranford, New Jersey",
+     "occupation": "Student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 4
+  },
+  {
+   "id": "s17-andie-jenna",
+   "name": "Andie & Jenna",
+   "place": 10,
+   "relation": "Birth Mom & Daughter",
+   "members": [
+    {
+     "name": "Andie",
+     "age": 43,
+     "hometown": "Atlanta, Georgia",
+     "occupation": "Stay-at-home mom"
+    },
+    {
+     "name": "Jenna",
+     "age": 21,
+     "hometown": "Athens, Georgia",
+     "occupation": "Student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.33
+   ],
+   "outLeg": 2
+  },
+  {
+   "id": "s17-ron-tony",
+   "name": "Ron & Tony",
+   "place": 11,
+   "relation": "Best Friends",
+   "members": [
+    {
+     "name": "Ron",
+     "age": 45,
+     "hometown": "Los Angeles, California",
+     "occupation": "Director and choreographer"
+    },
+    {
+     "name": "Tony",
+     "age": 42,
+     "hometown": "Tucson, Arizona",
+     "occupation": "Doctoral student"
+    }
+   ],
+   "focal": [
+    0.5,
+    0.329
+   ],
+   "outLeg": 1
+  }
+ ]
+}

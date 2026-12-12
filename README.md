@@ -1,0 +1,34 @@
+# Amazing Race hub
+
+A phone-first hub for browsing all 37 seasons of The Amazing Race: a sortable season table, team bios for seasons not yet watched, and results for seasons already seen.
+
+## How it is built
+
+- React, [Radix Themes](https://www.radix-ui.com/themes) (default theme, indigo accent) and [Motion](https://motion.dev), bundled with Vite.
+- `src/data/seasons.json` holds the season table. `src/data/teams.json` holds team details (Seasons 5 and 17 in this pilot).
+- `public/img` holds the cropped portraits (`p`), team thumbnails (`t`) and winner headshots (`h`).
+- `data/seen.json` is the shared list of seasons already seen. The site reads it live from GitHub, and a device holding an access token can save to it from the season table.
+
+## Run it
+
+```
+npm install
+npm run dev
+```
+
+`npm run build` writes the site to `dist`. Pushing to `main` deploys it to GitHub Pages.
+
+## Content pipeline
+
+The scripts in `tools` pull season and team details from the Amazing Race Wiki, find the faces in each team portrait, and cut consistent crops:
+
+```
+pip install opencv-python-headless pillow numpy dlib-bin
+python tools/pull_all.py     # season metadata and team lists
+python tools/process.py      # portraits, thumbnails, headshots
+python tools/build_data.py   # the JSON the app reads
+```
+
+## Credits
+
+Season rankings and ratings come from a post on r/TheAmazingRace. Team details and photos come from the Amazing Race Wiki; the cast photos are CBS promotional images.

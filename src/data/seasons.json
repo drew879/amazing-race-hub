@@ -1,0 +1,594 @@
+[
+ {
+  "n": 1,
+  "rating": 7,
+  "rank": 18,
+  "year": 2001,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 13,
+  "countries": 9,
+  "winner": {
+   "id": "s1-rob-brennan",
+   "name": "Rob & Brennan",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 2,
+  "rating": 8,
+  "rank": 8,
+  "year": 2002,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 13,
+  "countries": 8,
+  "winner": {
+   "id": "s2-chris-alex",
+   "name": "Chris & Alex",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 3,
+  "rating": 10,
+  "rank": 2,
+  "year": 2002,
+  "subtitle": null,
+  "teamCount": 12,
+  "legs": 13,
+  "countries": 12,
+  "winner": {
+   "id": "s3-flo-zach",
+   "name": "Flo & Zach",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 4,
+  "rating": 6,
+  "rank": 24,
+  "year": 2003,
+  "subtitle": null,
+  "teamCount": 12,
+  "legs": 13,
+  "countries": 9,
+  "winner": {
+   "id": "s4-reichen-chip",
+   "name": "Reichen & Chip",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 5,
+  "rating": 10,
+  "rank": 1,
+  "year": 2004,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 13,
+  "countries": 12,
+  "winner": {
+   "id": "s5-chip-kim",
+   "name": "Chip & Kim",
+   "heads": 2
+  },
+  "hasTeams": true
+ },
+ {
+  "n": 6,
+  "rating": 8,
+  "rank": 14,
+  "year": 2004,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 11,
+  "winner": {
+   "id": "s6-freddy-kendra",
+   "name": "Freddy & Kendra",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 7,
+  "rating": 8,
+  "rank": 9,
+  "year": 2005,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s7-uchenna-joyce",
+   "name": "Uchenna & Joyce",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 8,
+  "rating": 6,
+  "rank": 26,
+  "year": 2005,
+  "subtitle": "Family Edition",
+  "teamCount": 10,
+  "legs": 12,
+  "countries": 4,
+  "winner": {
+   "id": "s8-linz-family",
+   "name": "Linz Family",
+   "heads": 4
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 9,
+  "rating": 7,
+  "rank": 20,
+  "year": 2006,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s9-bj-tyler",
+   "name": "BJ & Tyler",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 10,
+  "rating": 7,
+  "rank": 15,
+  "year": 2006,
+  "subtitle": null,
+  "teamCount": 12,
+  "legs": 12,
+  "countries": 13,
+  "winner": {
+   "id": "s10-tyler-james",
+   "name": "Tyler & James",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 11,
+  "rating": 8,
+  "rank": 12,
+  "year": 2007,
+  "subtitle": "All-Stars",
+  "teamCount": 11,
+  "legs": 13,
+  "countries": 9,
+  "winner": {
+   "id": "s11-eric-danielle",
+   "name": "Eric & Danielle",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 12,
+  "rating": 9,
+  "rank": 3,
+  "year": 2007,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 11,
+  "countries": 9,
+  "winner": {
+   "id": "s12-tk-rachel",
+   "name": "TK & Rachel",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 13,
+  "rating": 8,
+  "rank": 13,
+  "year": 2008,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 11,
+  "countries": 8,
+  "winner": {
+   "id": "s13-nick-starr",
+   "name": "Nick & Starr",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 14,
+  "rating": 7,
+  "rank": 17,
+  "year": 2009,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s14-tammy-victor",
+   "name": "Tammy & Victor",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 15,
+  "rating": 6,
+  "rank": 22,
+  "year": 2009,
+  "subtitle": null,
+  "teamCount": 12,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s15-meghan-cheyne",
+   "name": "Meghan & Cheyne",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 16,
+  "rating": 5,
+  "rank": 29,
+  "year": 2010,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s16-dan-jordan",
+   "name": "Dan & Jordan",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 17,
+  "rating": 9,
+  "rank": 4,
+  "year": 2010,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s17-nat-kat",
+   "name": "Nat & Kat",
+   "heads": 2
+  },
+  "hasTeams": true
+ },
+ {
+  "n": 18,
+  "rating": 9,
+  "rank": 7,
+  "year": 2011,
+  "subtitle": "Unfinished Business",
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s18-kisha-jen",
+   "name": "Kisha & Jen",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 19,
+  "rating": 5,
+  "rank": 27,
+  "year": 2011,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s19-ernie-cindy",
+   "name": "Ernie & Cindy",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 20,
+  "rating": 8,
+  "rank": 11,
+  "year": 2012,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s20-rachel-dave",
+   "name": "Rachel & Dave",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 21,
+  "rating": 6,
+  "rank": 21,
+  "year": 2012,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s21-josh-brent",
+   "name": "Josh & Brent",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 22,
+  "rating": 7,
+  "rank": 16,
+  "year": 2013,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s22-bates-anthony",
+   "name": "Bates & Anthony",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 23,
+  "rating": 6,
+  "rank": 23,
+  "year": 2013,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s23-jason-amy",
+   "name": "Jason & Amy",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 24,
+  "rating": 6,
+  "rank": 25,
+  "year": 2014,
+  "subtitle": "All-Stars",
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 8,
+  "winner": {
+   "id": "s24-dave-connor",
+   "name": "Dave & Connor",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 25,
+  "rating": 9,
+  "rank": 5,
+  "year": 2014,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s25-amy-maya",
+   "name": "Amy & Maya",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 26,
+  "rating": 4,
+  "rank": 32,
+  "year": 2015,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s26-laura-tyler",
+   "name": "Laura & Tyler",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 27,
+  "rating": 7,
+  "rank": 19,
+  "year": 2015,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s27-kelsey-joey",
+   "name": "Kelsey & Joey",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 28,
+  "rating": 4,
+  "rank": 31,
+  "year": 2016,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s28-dana-matt",
+   "name": "Dana & Matt",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 29,
+  "rating": 8,
+  "rank": 10,
+  "year": 2017,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 9,
+  "winner": {
+   "id": "s29-brooke-scott",
+   "name": "Brooke & Scott",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 30,
+  "rating": 4,
+  "rank": 33,
+  "year": 2018,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 11,
+  "winner": {
+   "id": "s30-cody-jessica",
+   "name": "Cody & Jessica",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 31,
+  "rating": 9,
+  "rank": 6,
+  "year": 2019,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s31-colin-christie",
+   "name": "Colin & Christie",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 32,
+  "rating": 5,
+  "rank": 30,
+  "year": 2020,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 11,
+  "countries": 11,
+  "winner": {
+   "id": "s32-will-james",
+   "name": "Will & James",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 33,
+  "rating": 3,
+  "rank": 37,
+  "year": 2022,
+  "subtitle": null,
+  "teamCount": 11,
+  "legs": 11,
+  "countries": 6,
+  "winner": {
+   "id": "s33-kim-penn",
+   "name": "Kim & Penn",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 34,
+  "rating": 3,
+  "rank": 36,
+  "year": 2022,
+  "subtitle": null,
+  "teamCount": 12,
+  "legs": 10,
+  "countries": 8,
+  "winner": {
+   "id": "s34-derek-claire",
+   "name": "Derek & Claire",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 35,
+  "rating": 4,
+  "rank": 34,
+  "year": 2023,
+  "subtitle": null,
+  "teamCount": 13,
+  "legs": 12,
+  "countries": 8,
+  "winner": {
+   "id": "s35-greg-john",
+   "name": "Greg & John",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 36,
+  "rating": 4,
+  "rank": 35,
+  "year": 2024,
+  "subtitle": null,
+  "teamCount": 13,
+  "legs": 11,
+  "countries": 8,
+  "winner": {
+   "id": "s36-ricky-cesar",
+   "name": "Ricky & Cesar",
+   "heads": 2
+  },
+  "hasTeams": false
+ },
+ {
+  "n": 37,
+  "rating": 5,
+  "rank": 28,
+  "year": 2025,
+  "subtitle": null,
+  "teamCount": 14,
+  "legs": 12,
+  "countries": 10,
+  "winner": {
+   "id": "s37-carson-jack",
+   "name": "Carson & Jack",
+   "heads": 2
+  },
+  "hasTeams": false
+ }
+]
