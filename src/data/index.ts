@@ -1,5 +1,6 @@
 import seasonsJson from './seasons.json'
 import teamsJson from './teams.json'
+import photoVersions from 'virtual:photo-versions'
 
 export type Season = {
   n: number
@@ -38,9 +39,12 @@ export const teamsBySeason = teamsJson as unknown as Record<string, Team[]>
 export const seasonByNumber = new Map(seasons.map((s) => [s.n, s]))
 
 const base = import.meta.env.BASE_URL
-export const portraitUrl = (id: string) => `${base}img/p/${id}.webp`
-export const thumbUrl = (id: string) => `${base}img/t/${id}.webp`
-export const headUrl = (id: string, i: number) => `${base}img/h/${id}-${i}.webp`
+// The fingerprint changes whenever a team's photos are replaced, so the browser
+// fetches the new files instead of showing its cached copies.
+const tag = (id: string) => (photoVersions[id] ? `?v=${photoVersions[id]}` : '')
+export const portraitUrl = (id: string) => `${base}img/p/${id}.webp${tag(id)}`
+export const thumbUrl = (id: string) => `${base}img/t/${id}.webp${tag(id)}`
+export const headUrl = (id: string, i: number) => `${base}img/h/${id}-${i}.webp${tag(id)}`
 
 export const ordinal = (n: number) => {
   const s = ['th', 'st', 'nd', 'rd']
