@@ -733,11 +733,33 @@ button {
   margin-left: 1px;
   transform: translateY(-9px);
 }
-/* A team that is out keeps its number, in a quieter badge. */
+/* A team that is out: the photo drains to a faded black and white, and the badge says why. */
+.card[data-out] .card-photo {
+  background: var(--gray-6);
+}
+.card[data-out] .card-photo img {
+  filter: grayscale(1) contrast(0.9);
+  opacity: 0.6;
+}
 .place[data-out] {
-  background: rgba(20, 20, 28, 0.5);
-  color: rgba(255, 255, 255, 0.72);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+  background: rgba(20, 20, 28, 0.82);
+  color: rgba(255, 255, 255, 0.86);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+.out-label {
+  position: absolute;
+  top: 72px;
+  right: 12px;
+  padding: 6px 12px 6px 13px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--red-9);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
 }
 .place[data-place='1'] {
   background: linear-gradient(135deg, var(--amber-9), var(--orange-9));

@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import { Badge, Button, Callout, Dialog, Flex, Link, Text, TextField } from '@radix-ui/themes'
-import { CheckCircledIcon, InfoCircledIcon, LockClosedIcon, MobileIcon } from '@radix-ui/react-icons'
+import { CheckCircledIcon, ExclamationTriangleIcon, InfoCircledIcon, MobileIcon } from '@radix-ui/react-icons'
 import { REPO, useSeen } from '../lib/seen'
 
 export function SyncDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (v: boolean) => void }) {
-  const { mode, save, connect, disconnect } = useSeen()
+  const { mode, save, saveError, unsaved, retry, connect, disconnect } = useSeen()
+  const held = unsaved === 1 ? '1 change' : `${unsaved} changes`
   const [token, setToken] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -25,15 +26,30 @@ export function SyncDialog({ open, onOpenChange }: { open: boolean; onOpenChange
 
         {mode === 'editor' && (
           <Flex direction="column" gap="3">
-            <Callout.Root color="green" variant="surface">
-              <Callout.Icon>
-                <CheckCircledIcon />
-              </Callout.Icon>
-              <Callout.Text>
-                This device saves to the shared list. Changes show up for everyone.
-                {save === 'error' && ' The last change did not save, so try it again.'}
-              </Callout.Text>
-            </Callout.Root>
+            {save === 'error' ? (
+              <Callout.Root color="red" variant="surface">
+                <Callout.Icon>
+                  <ExclamationTriangleIcon />
+                </Callout.Icon>
+                <Callout.Text>
+                  {held} did not reach the shared list. {saveError} Nothing is lost: it is kept on this device.
+                </Callout.Text>
+              </Callout.Root>
+            ) : (
+              <Callout.Root color="green" variant="surface">
+                <Callout.Icon>
+                  <CheckCircledIcon />
+                </Callout.Icon>
+                <Callout.Text>This device saves to the shared list. Changes show up for everyone.</Callout.Text>
+              </Callout.Root>
+            )}
+            {save === 'error' && (
+              <Flex>
+                <Button variant="soft" onClick={retry}>
+                  Try the save again
+                </Button>
+              </Flex>
+            )}
             <Flex justify="between" gap="3" mt="2">
               <Button variant="soft" color="gray" onClick={disconnect}>
                 Remove token from this device
@@ -49,9 +65,12 @@ export function SyncDialog({ open, onOpenChange }: { open: boolean; onOpenChange
           <Flex direction="column" gap="3">
             <Callout.Root variant="surface">
               <Callout.Icon>
-                <LockClosedIcon />
+                <MobileIcon />
               </Callout.Icon>
-              <Callout.Text>This device shows the shared list. Add the access token to change it from here.</Callout.Text>
+              <Callout.Text>
+                Changes made here stay on this device{unsaved > 0 ? ` (${held} so far)` : ''}. Add the access token to save
+                them to the shared list, where every device sees them.
+              </Callout.Text>
             </Callout.Root>
             <Text size="2" color="gray">
               One-time setup: on GitHub, create a fine-grained token that can reach only{' '}
@@ -95,7 +114,7 @@ export function SyncDialog({ open, onOpenChange }: { open: boolean; onOpenChange
               <Callout.Icon>{mode === 'local' ? <MobileIcon /> : <InfoCircledIcon />}</Callout.Icon>
               <Callout.Text>
                 {mode === 'local'
-                  ? 'The shared list could not be reached, so changes are saved on this device only for now.'
+                  ? 'The shared list could not be reached, so changes are kept on this device for now.'
                   : 'Checking the shared list…'}
               </Callout.Text>
             </Callout.Root>

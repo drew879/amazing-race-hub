@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { AlertDialog, Box, Button, Checkbox, Flex, Heading, Progress, SegmentedControl, Text } from '@radix-ui/themes'
-import { ArrowDownIcon, ArrowUpIcon, ChevronRightIcon, Link2Icon, LockClosedIcon, MobileIcon } from '@radix-ui/react-icons'
+import { ArrowDownIcon, ArrowUpIcon, ChevronRightIcon, Link2Icon, MobileIcon } from '@radix-ui/react-icons'
 import { motion } from 'motion/react'
 import { headUrl, seasons, type Season } from '../data'
 import { watchOf, type Watch } from '../data/episodes'
@@ -38,7 +38,7 @@ const sorters: Record<SortKey, (a: Season, b: Season) => number> = {
 }
 
 export function Home() {
-  const { seen, progress, mode, save, canEdit, setSeen } = useSeen()
+  const { seen, progress, mode, save, unsaved, setSeen } = useSeen()
   const [sort, setSort] = useStored<Sort>('hub.sort', { key: 'season', dir: 1 }, (v: any) => v && v.key in sorters)
   const [filter, setFilter] = useStored<Filter>('hub.filter', firstFilter(), (v) => FILTERS.some((f) => f.value === v))
   const [confirm, setConfirm] = useState<Season | null>(null)
@@ -56,14 +56,14 @@ export function Home() {
     setSort((s) => (s.key === key ? { key, dir: (s.dir * -1) as 1 | -1 } : { key, dir: FIRST_DIR[key] }))
 
   const toggleSeen = (s: Season) => {
-    if (!canEdit) return setSyncOpen(true)
     if (seen.has(s.n)) setSeen(s.n, false)
     else setConfirm(s) // marking a season seen reveals its results, so it asks first, also for one under way
   }
 
-  const SyncIcon = mode === 'editor' ? Link2Icon : mode === 'viewer' ? LockClosedIcon : MobileIcon
+  // A device with no access token keeps its changes to itself.
+  const SyncIcon = mode === 'editor' ? Link2Icon : MobileIcon
   const syncLabel =
-    mode === 'editor' ? (save === 'saving' ? 'Saving' : save === 'error' ? 'Not saved' : 'Shared') : mode === 'viewer' ? 'View only' : 'This device'
+    mode === 'editor' ? (save === 'saving' ? 'Saving' : save === 'error' ? 'Not saved' : 'Shared') : unsaved > 0 ? 'On this device' : 'This device'
 
   return (
     <Box className="home">

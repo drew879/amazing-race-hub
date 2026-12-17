@@ -83,6 +83,8 @@ export type CardInfo = {
   medal: boolean
   /** The team is no longer racing. */
   out: boolean
+  /** Written on the photo of a team that is out. */
+  outLabel?: string
   label: string
   text: string
 }
@@ -106,6 +108,7 @@ export function standingInfo(standing: Standing, eps: Episode[]): Map<string, Ca
       place: racing.length + i + 1,
       medal: false,
       out: true,
+      outLabel: o.left ? 'Left the race' : 'Eliminated',
       label: 'Result',
       text: o.left
         ? `Left the race in episode ${episodeStarting(eps, o.leg)}`

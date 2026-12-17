@@ -42,7 +42,7 @@ export const TeamCard = memo(function TeamCard({ team, info, eager }: Props) {
   const homes = lines(team.members, (m) => m.hometown)
   const jobs = lines(team.members, (m) => m.occupation)
   return (
-    <article className="card" aria-label={team.name}>
+    <article className="card" aria-label={team.name} data-out={info?.out || undefined}>
       <div className="card-photo">
         <img
           src={portraitUrl(team.id)}
@@ -68,6 +68,7 @@ export const TeamCard = memo(function TeamCard({ team, info, eager }: Props) {
             <span className="place-suffix">{ordinal(info.place).replace(/\d+/, '')}</span>
           </div>
         )}
+        {info?.outLabel && <div className="out-label">{info.outLabel}</div>}
         <div className="card-title">
           <span className="relation">{team.relation}</span>
           <h2>{team.name}</h2>

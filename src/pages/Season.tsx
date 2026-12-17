@@ -35,7 +35,7 @@ function useLegs(wanted: boolean) {
 
 export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
   const season = seasonByNumber.get(n)
-  const { seen, progress, canEdit, setEpisodes } = useSeen()
+  const { seen, progress, mode: sync, save, setEpisodes } = useSeen()
   const watch = watchOf(n, seen, progress)
   const isSeen = watch.state === 'seen'
   const underWay = watch.state === 'progress'
@@ -89,6 +89,8 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
   useEffect(() => {
     if (inReplay || episodesOpen || syncOpen) return
     const onKey = (e: KeyboardEvent) => {
+      // A dialog that has just closed on this same key press has already used it.
+      if (e.defaultPrevented) return
       if (e.key === 'ArrowRight') stage.current?.step(1)
       else if (e.key === 'ArrowLeft') stage.current?.step(-1)
       else if (e.key === 'Enter') stage.current?.setMode('focus')
@@ -190,11 +192,23 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
                 color="gray"
                 radius="full"
                 tabIndex={mode === 'focus' ? -1 : 0}
-                onClick={() => (canEdit ? setEpisodesOpen(true) : setSyncOpen(true))}
+                onClick={() => setEpisodesOpen(true)}
                 aria-label={`Episodes seen: ${watch.ep} of ${watch.total}. Tap to change.`}
               >
                 <EyeOpenIcon />
                 {isSeen ? `Seen all ${watch.total}` : underWay ? `Seen ${watch.ep} of ${watch.total}` : 'Mark episodes seen'}
+              </Button>
+            )}
+            {sync === 'editor' && save === 'error' && (
+              <Button
+                size="2"
+                variant="soft"
+                color="red"
+                radius="full"
+                tabIndex={mode === 'focus' ? -1 : 0}
+                onClick={() => setSyncOpen(true)}
+              >
+                Not saved
               </Button>
             )}
           </div>
