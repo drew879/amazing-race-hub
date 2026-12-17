@@ -2,6 +2,7 @@ import { forwardRef, useCallback, useEffect, useImperativeHandle, useLayoutEffec
 import { animate, useMotionValue, useReducedMotion, type AnimationPlaybackControls } from 'motion/react'
 import type { Team } from '../data'
 import { TeamCard } from './TeamCard'
+import type { CardInfo } from '../data/episodes'
 
 export type StageMode = 'stack' | 'focus'
 export type StageHandle = {
@@ -15,8 +16,8 @@ type Props = {
   teams: Team[]
   /** Carousel: the last card sits next to the first. */
   loop: boolean
-  showResult: boolean
-  legs: number
+  /** Badge and result line per team id. Leave it out to show the teams with no results. */
+  info?: ReadonlyMap<string, CardInfo>
   onActive: (index: number) => void
   onMode: (mode: StageMode) => void
 }
@@ -38,7 +39,7 @@ const PAGE_GAP = 12
 const PAGE_MIN = 18
 
 export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
-  { teams, loop, showResult, legs, onActive, onMode },
+  { teams, loop, info, onActive, onMode },
   ref,
 ) {
   const N = teams.length
@@ -381,7 +382,7 @@ export const CardStage = forwardRef<StageHandle, Props>(function CardStage(
             style={{ width: dims.cw, height: dims.ch, marginLeft: -dims.cw / 2, marginTop: -dims.ch / 2 }}
           >
             <div className="card-float" style={{ animationDelay: `${-(i * 0.83) % 5}s` }}>
-              <TeamCard team={team} showResult={showResult} legs={legs} eager={i < 4} />
+              <TeamCard team={team} info={info?.get(team.id)} eager={i < 4} />
               <div
                 className="card-shade"
                 ref={(el) => {

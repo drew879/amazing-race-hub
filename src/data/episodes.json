@@ -1,0 +1,1864 @@
+{
+ "1": [
+  {
+   "t": "The Race Begins",
+   "done": 1
+  },
+  {
+   "t": "Divide and Conquer",
+   "done": 2
+  },
+  {
+   "t": "Home for Some",
+   "done": 3
+  },
+  {
+   "t": "Colossal Showdown",
+   "done": 4
+  },
+  {
+   "t": "Desert Storm",
+   "done": 5
+  },
+  {
+   "t": "Whatever It Takes to Win",
+   "done": 6
+  },
+  {
+   "t": "Triumph and Loss",
+   "done": 7
+  },
+  {
+   "t": "Competition to the Fullest",
+   "done": 8
+  },
+  {
+   "t": "The Unexpected Twist",
+   "done": 9
+  },
+  {
+   "t": "To the Physical and Mental Limit",
+   "done": 10
+  },
+  {
+   "t": "Fight to the Last Minute",
+   "done": 11
+  },
+  {
+   "t": "Race to the Finish – Part 1",
+   "done": 12
+  },
+  {
+   "t": "Race to the Finish – Part 2",
+   "done": 13
+  }
+ ],
+ "2": [
+  {
+   "t": "The World Is Waiting: Go!",
+   "done": 1
+  },
+  {
+   "t": "Help Me, I'm American!",
+   "done": 2
+  },
+  {
+   "t": "My Alarm Clock Didn't Go Off!",
+   "done": 3
+  },
+  {
+   "t": "This Game Is About Minutes",
+   "done": 4
+  },
+  {
+   "t": "Welcome To The World Of Being Human",
+   "done": 5
+  },
+  {
+   "t": "I'm Gonna Take His Girl",
+   "done": 6
+  },
+  {
+   "t": "I'm Gonna Throw Up On Phil's Shoes",
+   "done": 7
+  },
+  {
+   "t": "I'm Not a Miner! No, You're An Idiot!",
+   "done": 9
+  },
+  {
+   "t": "Ready To Lose Our Lives",
+   "done": 10
+  },
+  {
+   "t": "It's Hammer Time",
+   "done": 11
+  },
+  {
+   "t": "Follow That Plane!",
+   "done": 13
+  }
+ ],
+ "3": [
+  {
+   "t": "What If Our Parachute Doesn't Open?",
+   "done": 1
+  },
+  {
+   "t": "This Seems Like the Path Straight to Hell!",
+   "done": 2
+  },
+  {
+   "t": "You Always Just Forget About Me!",
+   "done": 3
+  },
+  {
+   "t": "Did You See How I Stopped It? With My Face",
+   "done": 4
+  },
+  {
+   "t": "What Happens If I Slip? Am I Just Hanging Off A Cliff?",
+   "done": 5
+  },
+  {
+   "t": "I'm a Much Better Liar Than You Are",
+   "done": 6
+  },
+  {
+   "t": "I'm Supposed to Be Indebted to Her for the Rest of the Race?!",
+   "done": 7
+  },
+  {
+   "t": "This Is More Important Than Your Pants Falling Down!",
+   "done": 8
+  },
+  {
+   "t": "Why Did You Have to Take Your Pants Off?",
+   "done": 10
+  },
+  {
+   "t": "Don't Try to Play the Moralist Now!",
+   "done": 11
+  },
+  {
+   "t": "They're Slithering to the Finish Line Like the Rest of Us!",
+   "done": 13
+  }
+ ],
+ "4": [
+  {
+   "t": "Cheaters Never Win... and They Cheated!",
+   "done": 1
+  },
+  {
+   "t": "It Doesn't Say Anything About First Come First Served... and We're Bigger",
+   "done": 2
+  },
+  {
+   "t": "I Wasn't Even Going to Touch You Until You Slammed My Head Backwards",
+   "done": 3
+  },
+  {
+   "t": "Check Your Tires Because... Oh God, You Never Know What'll Happen!",
+   "done": 4
+  },
+  {
+   "t": "You Are Just Deliberately Trying to Make Us Lose!",
+   "done": 5
+  },
+  {
+   "t": "I Could Have Never Been Prepared For What I'm Looking at Right Now",
+   "done": 6
+  },
+  {
+   "t": "We're Going Down the Wrong Side of The Freeway... and the Lights Are Off!",
+   "done": 7
+  },
+  {
+   "t": "The Priestess Reminded Me of My Grandmother. She Was Very Old But Still Very, Very With It",
+   "done": 8
+  },
+  {
+   "t": "We're Not at Charm School Learning How to Be a Gentleman, We're Racing",
+   "done": 9
+  },
+  {
+   "t": "That's Me. That's My Face. Just Hit My Face. Hit My Face!",
+   "done": 10
+  },
+  {
+   "t": "Such a Nice Pheromone Smell to You; Just Makes Me Want to Stay Close to You",
+   "done": 11
+  },
+  {
+   "t": "He's A Couple of Ticks Away From Having a Heart Attack",
+   "done": 12
+  },
+  {
+   "t": "It's Like Adam Building His First House!",
+   "done": 13
+  }
+ ],
+ "5": [
+  {
+   "t": "Clearly, I'm More Intelligent than You",
+   "done": 1
+  },
+  {
+   "t": "It Turned Ugly Just Now",
+   "done": 2
+  },
+  {
+   "t": "I Got Electrocuted",
+   "done": 3
+  },
+  {
+   "t": "Who Says Pageant Girls Don't Eat?",
+   "done": 4
+  },
+  {
+   "t": "Are You Good at Puzzles?",
+   "done": 5
+  },
+  {
+   "t": "Why Can't We Get a Camel?",
+   "done": 6
+  },
+  {
+   "t": "Are You Sure This is Safe?",
+   "done": 7
+  },
+  {
+   "t": "I'm Going to Jail",
+   "done": 8
+  },
+  {
+   "t": "If You're Going to Whine, Just Shut Up!",
+   "done": 9
+  },
+  {
+   "t": "If They're Screwing the Helmet to My Head, It Can't Be Good!",
+   "done": 10
+  },
+  {
+   "t": "It's Okay, Run Them Over!",
+   "done": 11
+  },
+  {
+   "t": "You've Just Made Me a Millionaire",
+   "done": 13
+  }
+ ],
+ "6": [
+  {
+   "t": "The Game's Afoot",
+   "done": 1
+  },
+  {
+   "t": "I'm Not His Wife, He Doesn't Need to Scream at Me",
+   "done": 2
+  },
+  {
+   "t": "Counting Bears Is Not Rocket Science",
+   "done": 3
+  },
+  {
+   "t": "What If It Isn't Sanitary",
+   "done": 4
+  },
+  {
+   "t": "Quit Following Us",
+   "done": 5
+  },
+  {
+   "t": "They Should Probably Have Some Counseling",
+   "done": 5,
+   "mid": [
+    "s6-freddy-kendra",
+    "s6-gus-hera",
+    "s6-jonathan-victoria",
+    "s6-hayden-aaron",
+    "s6-kris-jon",
+    "s6-adam-rebecca",
+    "s6-lori-bolo"
+   ]
+  },
+  {
+   "t": "One of You, I'm Gonna Break in Half",
+   "done": 6
+  },
+  {
+   "t": "Tell My Mom I Love Her",
+   "done": 7
+  },
+  {
+   "t": "Are There Instructions on Donkey Handling?",
+   "done": 8
+  },
+  {
+   "t": "It Always Comes Down to Details",
+   "done": 9
+  },
+  {
+   "t": "You Deal with This Before I Hyperventilate",
+   "done": 10
+  },
+  {
+   "t": "4 Continents, 24 Cities, 40,000 Miles",
+   "done": 12
+  }
+ ],
+ "7": [
+  {
+   "t": "Courteous? This Is a Race!",
+   "done": 1
+  },
+  {
+   "t": "The Whole Country Hates Me",
+   "done": 2
+  },
+  {
+   "t": "Do You Need Some Mouth-to-Mouth Resuscitation?",
+   "done": 3
+  },
+  {
+   "t": "What a Gaucho You Are!",
+   "done": 4
+  },
+  {
+   "t": "I've Been Wanting a Face-Lift for a Long Time",
+   "done": 5
+  },
+  {
+   "t": "We're Moving Up the Food Chain",
+   "done": 6
+  },
+  {
+   "t": "Houston, We Have an Elephant!",
+   "done": 7
+  },
+  {
+   "t": "Mow'em Down, Like Grass",
+   "done": 7,
+   "mid": [
+    "s7-rob-amber",
+    "s7-ron-kelly",
+    "s7-uchenna-joyce",
+    "s7-lynn-alex",
+    "s7-meredith-gretchen"
+   ]
+  },
+  {
+   "t": "We Have a Bad Elephant",
+   "done": 8
+  },
+  {
+   "t": "We Got a Gnome! We Got a Gnome!",
+   "done": 9
+  },
+  {
+   "t": "The Devil Made Me Do It",
+   "done": 10
+  },
+  {
+   "t": "Five Continents, 25 Cities and More Than 40,000 Miles",
+   "done": 12
+  }
+ ],
+ "8": [
+  {
+   "t": "Go, Mommy, Go! We Can Beat Them!",
+   "done": 1
+  },
+  {
+   "t": "How Do We Know We Aren't Going to Get Shot?",
+   "done": 2
+  },
+  {
+   "t": "I Don't Kiss I Make Out",
+   "done": 3
+  },
+  {
+   "t": "Think Like an Office Chair",
+   "done": 4
+  },
+  {
+   "t": "We're Getting Out of the Country, Girls",
+   "done": 5
+  },
+  {
+   "t": "I'm Sick of Doing Stuff I Can't Do",
+   "done": 6
+  },
+  {
+   "t": "You Look Ridiculous",
+   "done": 7
+  },
+  {
+   "t": "I Don't Roll with the Punches, I Punch",
+   "done": 8
+  },
+  {
+   "t": "How's That Face Feel?",
+   "done": 9
+  },
+  {
+   "t": "Don't Talk to Me Like I Was an Animal or Something",
+   "done": 9,
+   "mid": [
+    "s8-bransen-family",
+    "s8-weaver-family",
+    "s8-linz-family",
+    "s8-godlewski-family"
+   ]
+  },
+  {
+   "t": "The Family Christmas Card",
+   "done": 10
+  },
+  {
+   "t": "25 Days, 50 Cities, and More Than 600 Consecutive Hours Together as a Family",
+   "done": 11
+  }
+ ],
+ "9": [
+  {
+   "t": "Here We Go, Baby, Off to Win a Million Bucks!",
+   "done": 1
+  },
+  {
+   "t": "I'm Filthy, and I Love It",
+   "done": 2
+  },
+  {
+   "t": "I'm In Russia Playing With Dolls",
+   "done": 2,
+   "mid": [
+    "s9-eric-jeremy",
+    "s9-lake-michelle",
+    "s9-ray-yolanda",
+    "s9-bj-tyler",
+    "s9-fran-barry",
+    "s9-danielle-dani",
+    "s9-wanda-desiree",
+    "s9-joseph-monica",
+    "s9-dave-lori"
+   ]
+  },
+  {
+   "t": "It's Not Over Until the Phil Sings",
+   "done": 3
+  },
+  {
+   "t": "Good Thing I Took That Human Anatomy Class in High School",
+   "done": 4
+  },
+  {
+   "t": "Sleep Deprivation Is Really Starting to Irritate Me",
+   "done": 5
+  },
+  {
+   "t": "Herculean Effort for Some Herculean Dudes",
+   "done": 6
+  },
+  {
+   "t": "Here Comes the Bedouin",
+   "done": 7
+  },
+  {
+   "t": "Do You Know How Much Running I Did Today, Phil?",
+   "done": 8
+  },
+  {
+   "t": "Man, They Should Have Used Their Fake Names",
+   "done": 9
+  },
+  {
+   "t": "I Think This Monkey Likes Me",
+   "done": 10
+  },
+  {
+   "t": "5 Continents, 9 Countries, More Than 59,000 Miles",
+   "done": 12
+  }
+ ],
+ "10": [
+  {
+   "t": "Real Fast! Quack, Quack!",
+   "done": 1
+  },
+  {
+   "t": "Can Horses Smell Fear?",
+   "done": 2
+  },
+  {
+   "t": "Oh, Wow! It's Like One of Those Things You See on TV!",
+   "done": 3
+  },
+  {
+   "t": "I Know Phil, Little Ol' Gorgeous Thing",
+   "done": 4
+  },
+  {
+   "t": "I Covered His Mouth, Oh My Gosh!",
+   "done": 5
+  },
+  {
+   "t": "Maybe Steven Seagal Will See Me And Want Me to Be in One of His Movies",
+   "done": 6
+  },
+  {
+   "t": "I Wonder If This Is Going to Make My Fingers Pickle",
+   "done": 7
+  },
+  {
+   "t": "He Can't Swim But He Can Eat Cow Lips!",
+   "done": 8
+  },
+  {
+   "t": "Being Polite Sucks Sometimes",
+   "done": 8,
+   "mid": [
+    "s10-tyler-james",
+    "s10-dustin-kandice",
+    "s10-lyn-karlyn",
+    "s10-rob-kimberly",
+    "s10-erwin-godwin"
+   ]
+  },
+  {
+   "t": "Lookin' Like a Blue-Haired Lady on a Sunday Drive",
+   "done": 9
+  },
+  {
+   "t": "We Just Won't Die, Like Roaches",
+   "done": 10
+  },
+  {
+   "t": "Dude, I'm Such a Hot Giant Chick Right Now!",
+   "done": 11
+  },
+  {
+   "t": "Say Your Deepest Prayers Ever!",
+   "done": 12
+  }
+ ],
+ "11": [
+  {
+   "t": "I Told You Less Martinis and More Cardio",
+   "done": 1
+  },
+  {
+   "t": "Beauty Is Sometimes Skin Deep",
+   "done": 2
+  },
+  {
+   "t": "I'm Sorry I'm Wearing a Bathing Suit. It Is Very Weird, I Know",
+   "done": 3
+  },
+  {
+   "t": "No Babies on The Race!",
+   "done": 4
+  },
+  {
+   "t": "You Need to Watch Your Jokes, Guy",
+   "done": 5
+  },
+  {
+   "t": "We're Going to Trade You for Food Now",
+   "done": 6
+  },
+  {
+   "t": "If I Were in Town, I'd Ask for Your Number - Part 1",
+   "done": 7
+  },
+  {
+   "t": "If I Were in Town, I'd Ask for Your Number - Part 2",
+   "done": 8
+  },
+  {
+   "t": "The Way You Look, Yeah",
+   "done": 9
+  },
+  {
+   "t": "We Are Trying to Make Love, Not War",
+   "done": 10
+  },
+  {
+   "t": "Good Doing Business With You",
+   "done": 11
+  },
+  {
+   "t": "Oh My God, the Teletubbies Go to War",
+   "done": 12
+  },
+  {
+   "t": "Low to the Ground, That's My Technique",
+   "done": 13
+  }
+ ],
+ "12": [
+  {
+   "t": "Donkeys Have Souls Too",
+   "done": 1
+  },
+  {
+   "t": "I've Become the Archie Bunker of the Home",
+   "done": 2
+  },
+  {
+   "t": "Please, Lord, Give Me Milk",
+   "done": 3
+  },
+  {
+   "t": "Let's Name Our Chicken Phil",
+   "done": 4
+  },
+  {
+   "t": "We Really Burned Bridges, For Sure",
+   "done": 5
+  },
+  {
+   "t": "Cherry on Top of the Sundae That's Already Melted",
+   "done": 6
+  },
+  {
+   "t": "This is Forever, Now",
+   "done": 7
+  },
+  {
+   "t": "Honestly, They Have Witch Powers or Something!",
+   "done": 8
+  },
+  {
+   "t": "I Just Hope He Doesn't Croak on Us",
+   "done": 9
+  },
+  {
+   "t": "Sorry, Guys, I'm Not Happy to See You",
+   "done": 10
+  },
+  {
+   "t": "The Final Push",
+   "done": 11
+  }
+ ],
+ "13": [
+  {
+   "t": "Bees Are Much Calmer Than All This!",
+   "done": 1
+  },
+  {
+   "t": "Do You Like American Candy?",
+   "done": 2
+  },
+  {
+   "t": "Did You Push My Sports Bra Off the Ledge?",
+   "done": 3
+  },
+  {
+   "t": "I Wonder If They Like Blondes in New Zealand?",
+   "done": 4
+  },
+  {
+   "t": "Do It Like a Madman",
+   "done": 5
+  },
+  {
+   "t": "Please Hold While I Singe My Skull",
+   "done": 6
+  },
+  {
+   "t": "My Nose Is on Fire",
+   "done": 7
+  },
+  {
+   "t": "I'm Like an Angry Cow",
+   "done": 8
+  },
+  {
+   "t": "That Is Studly",
+   "done": 9
+  },
+  {
+   "t": "You're Gonna Get Me Killed",
+   "done": 10
+  },
+  {
+   "t": "You Look Like Peter Pan",
+   "done": 11
+  }
+ ],
+ "14": [
+  {
+   "t": "Don't Let a Cheese Hit Me",
+   "done": 1
+  },
+  {
+   "t": "Your Target is Your Partner's Face",
+   "done": 2
+  },
+  {
+   "t": "I'm Not Wearing That Girl's Leotard!",
+   "done": 3
+  },
+  {
+   "t": "It Was Like a Caravan of Idiots",
+   "done": 4
+  },
+  {
+   "t": "She's a Little Scared of Stick, But I Think She'll Be OK!",
+   "done": 5
+  },
+  {
+   "t": "Alright Guys We're at War!",
+   "done": 6
+  },
+  {
+   "t": "Gorilla? Gorilla?? Gorilla???",
+   "done": 7
+  },
+  {
+   "t": "Rooting Around in People's Mouths Could Be Unpleasant",
+   "done": 8
+  },
+  {
+   "t": "Our Parents Will Cry Themselves to Death",
+   "done": 9
+  },
+  {
+   "t": "Having a Baby's Gotta Be Easier Than This",
+   "done": 10
+  },
+  {
+   "t": "No More Mr. Nice Guy",
+   "done": 11
+  },
+  {
+   "t": "This is How You Lose a Million Dollars",
+   "done": 12
+  }
+ ],
+ "15": [
+  {
+   "t": "They Thought Godzilla Was Walking Down the Street",
+   "done": 2
+  },
+  {
+   "t": "It's Like Being Dropped on Planet Mars",
+   "done": 3
+  },
+  {
+   "t": "Sean Penn Cambodia Here We Come",
+   "done": 4
+  },
+  {
+   "t": "I'm Like Ricky Bobby",
+   "done": 5
+  },
+  {
+   "t": "Do It for the Hood! Do It for the Suburbs!",
+   "done": 6
+  },
+  {
+   "t": "This Is Not My Finest Hour",
+   "done": 7
+  },
+  {
+   "t": "This Is the Worst Thing I've Ever Done in My Life",
+   "done": 8
+  },
+  {
+   "t": "We're Not Meant for the Swamp",
+   "done": 9
+  },
+  {
+   "t": "We're Not Working With Anybody, Ever, Anymore!",
+   "done": 10
+  },
+  {
+   "t": "It Starts With an 'F', That's All I'm Saying",
+   "done": 11
+  },
+  {
+   "t": "Amazing Grace, How Sweet the Sound",
+   "done": 12
+  }
+ ],
+ "16": [
+  {
+   "t": "Nanna Is Kickin' Your Butt",
+   "done": 1
+  },
+  {
+   "t": "When the Cow Kicked Me in the Head",
+   "done": 2
+  },
+  {
+   "t": "Run Like Scalded Dogs!",
+   "done": 3
+  },
+  {
+   "t": "We Are No Longer in the Bible Belt",
+   "done": 4
+  },
+  {
+   "t": "I Think We're Fighting the Germans, Right?",
+   "done": 5
+  },
+  {
+   "t": "Cathy Drone?",
+   "done": 6
+  },
+  {
+   "t": "Anonymous?",
+   "done": 7
+  },
+  {
+   "t": "You're Like Jason Bourne, Right?",
+   "done": 8
+  },
+  {
+   "t": "Dumb Did Us In",
+   "done": 9
+  },
+  {
+   "t": "I Feel Like I'm in, Like, Sicily",
+   "done": 10
+  },
+  {
+   "t": "They Don't Even Understand Their Own Language",
+   "done": 11
+  },
+  {
+   "t": "Huger than Huge",
+   "done": 12
+  }
+ ],
+ "17": [
+  {
+   "t": "They Don't Call It The Amazing Race For Nothin!",
+   "done": 1
+  },
+  {
+   "t": "A Kiss Saves the Day",
+   "done": 2
+  },
+  {
+   "t": "In Phil We Trust",
+   "done": 3
+  },
+  {
+   "t": "We Should Have Brought Gloves and Butt Pads",
+   "done": 4
+  },
+  {
+   "t": "Tastes Like a Million Dollars",
+   "done": 5
+  },
+  {
+   "t": "Run, Babushka, Run",
+   "done": 6
+  },
+  {
+   "t": "I Want to Be in the Circus, That's Where I Belong",
+   "done": 7
+  },
+  {
+   "t": "Ali Baba in a Suit",
+   "done": 8
+  },
+  {
+   "t": "There's a Lot of Nuts and Bullets",
+   "done": 9
+  },
+  {
+   "t": "I Hate Chinese Food",
+   "done": 10
+  },
+  {
+   "t": "I'm Surrounded by Ninjas",
+   "done": 11
+  },
+  {
+   "t": "Hi. I'm Sorry. I'm in a Race",
+   "done": 12
+  }
+ ],
+ "18": [
+  {
+   "t": "Head Down and Hold On",
+   "done": 1
+  },
+  {
+   "t": "I Never Looked So Foolish in My Whole Entire Life",
+   "done": 2
+  },
+  {
+   "t": "We Had a Lot of Evil Spirits Apparently",
+   "done": 3
+  },
+  {
+   "t": "This is the Most Stupid Day Ever",
+   "done": 4
+  },
+  {
+   "t": "Don't Ruin the Basketball Game",
+   "done": 5
+  },
+  {
+   "t": "I Feel Like a Monkey in a Circus Parade",
+   "done": 6
+  },
+  {
+   "t": "You Don't Get Paid Unless You Win",
+   "done": 7
+  },
+  {
+   "t": "I Cannot Deal with Your Psycho Behavior",
+   "done": 8
+  },
+  {
+   "t": "We're Good American People",
+   "done": 9
+  },
+  {
+   "t": "Too Many Cooks in the Kitchen",
+   "done": 10
+  },
+  {
+   "t": "This is Where It Ends",
+   "done": 12
+  }
+ ],
+ "19": [
+  {
+   "t": "Kindness of Strangers",
+   "done": 1
+  },
+  {
+   "t": "The Sprint of Our Life",
+   "done": 2
+  },
+  {
+   "t": "Don't Lay Down on Me Now!",
+   "done": 3
+  },
+  {
+   "t": "This Is Gonna Be a Fine Mess",
+   "done": 4
+  },
+  {
+   "t": "I Feel Like I'm in the Circus",
+   "done": 5
+  },
+  {
+   "t": "We Love Your Country Already; It Is Very Spacious",
+   "done": 6
+  },
+  {
+   "t": "Move Goat",
+   "done": 7
+  },
+  {
+   "t": "Super Shady",
+   "done": 8
+  },
+  {
+   "t": "It's Speedo Time",
+   "done": 9
+  },
+  {
+   "t": "Release the Brake!",
+   "done": 10
+  },
+  {
+   "t": "We Are Charlie Chaplin",
+   "done": 11
+  },
+  {
+   "t": "Go Out and Get It Done",
+   "done": 12
+  }
+ ],
+ "20": [
+  {
+   "t": "Tears of a Clown",
+   "done": 1
+  },
+  {
+   "t": "You Know I'm Not as Smart as You",
+   "done": 2
+  },
+  {
+   "t": "Bust Me Right in the Head With It",
+   "done": 3
+  },
+  {
+   "t": "Taste Your Salami",
+   "done": 4
+  },
+  {
+   "t": "Uglier Than a Mud Rail Fence",
+   "done": 5
+  },
+  {
+   "t": "This Is Wicked Strange",
+   "done": 6
+  },
+  {
+   "t": "I Didn't Make Her Cry",
+   "done": 7
+  },
+  {
+   "t": "Let Them Drink Their Haterade",
+   "done": 8
+  },
+  {
+   "t": "Bollywood Travolta",
+   "done": 9
+  },
+  {
+   "t": "I Need Hair to Be Pretty",
+   "done": 10
+  },
+  {
+   "t": "It's a Great Place to Become Millionaires",
+   "done": 12
+  }
+ ],
+ "21": [
+  {
+   "t": "Double Your Money",
+   "done": 1
+  },
+  {
+   "t": "Long Hair, Don't Care",
+   "done": 2
+  },
+  {
+   "t": "There's No Crying in Baseball",
+   "done": 3
+  },
+  {
+   "t": "Funky Monkey",
+   "done": 4
+  },
+  {
+   "t": "Chill Out, Freak",
+   "done": 5
+  },
+  {
+   "t": "Get Your Sexy On",
+   "done": 6
+  },
+  {
+   "t": "Off to See the Wizard",
+   "done": 7
+  },
+  {
+   "t": "We Was Robbed",
+   "done": 8
+  },
+  {
+   "t": "Fishy Kiss",
+   "done": 9
+  },
+  {
+   "t": "Not a Well-Rounded Athlete",
+   "done": 10
+  },
+  {
+   "t": "Take Down That Million",
+   "done": 12
+  }
+ ],
+ "22": [
+  {
+   "t": "Business in the Front, Party in the Back",
+   "done": 1
+  },
+  {
+   "t": "Loose Lips Sink Ships",
+   "done": 2
+  },
+  {
+   "t": "Like James Bond Again",
+   "done": 3
+  },
+  {
+   "t": "I Love Monkeys!",
+   "done": 4
+  },
+  {
+   "t": "Your Tan Is Totally Cool",
+   "done": 5
+  },
+  {
+   "t": "Scorpion King Hunter",
+   "done": 6
+  },
+  {
+   "t": "Be Safe and Don't Hit a Cow",
+   "done": 7
+  },
+  {
+   "t": "My Cheese Is Out of Control",
+   "done": 8
+  },
+  {
+   "t": "The Ultimate Fun House",
+   "done": 9
+  },
+  {
+   "t": "Working Our Barrels Off",
+   "done": 10
+  },
+  {
+   "t": "Beacon of Hope",
+   "done": 12
+  }
+ ],
+ "23": [
+  {
+   "t": "We're Not in Oklahoma No More",
+   "done": 1
+  },
+  {
+   "t": "Zip It, Bingo",
+   "done": 2
+  },
+  {
+   "t": "King Arthur Style",
+   "done": 3
+  },
+  {
+   "t": "Beards in the Wind",
+   "done": 4
+  },
+  {
+   "t": "Get Our Groove On",
+   "done": 5
+  },
+  {
+   "t": "Choir Boy at Heart",
+   "done": 6
+  },
+  {
+   "t": "Speed Dating Is the Worst",
+   "done": 7
+  },
+  {
+   "t": "One Hot Camel",
+   "done": 8
+  },
+  {
+   "t": "Part Like the Red Sea",
+   "done": 9
+  },
+  {
+   "t": "Cobra in My Teeth",
+   "done": 10
+  },
+  {
+   "t": "Amazing Crazy Race",
+   "done": 12
+  }
+ ],
+ "24": [
+  {
+   "t": "Back in the Saddle",
+   "done": 1
+  },
+  {
+   "t": "Baby Bear's Soup",
+   "done": 2
+  },
+  {
+   "t": "Welcome to the Jungle",
+   "done": 3
+  },
+  {
+   "t": "Smarter, Not Harder",
+   "done": 4
+  },
+  {
+   "t": "Can't Make Fish Bite",
+   "done": 5
+  },
+  {
+   "t": "Down and Dirty",
+   "done": 6
+  },
+  {
+   "t": "The Gladiators Are Here!",
+   "done": 7
+  },
+  {
+   "t": "Donkeylicious",
+   "done": 8
+  },
+  {
+   "t": "Accidental Alliance",
+   "done": 9
+  },
+  {
+   "t": "Bull Down",
+   "done": 10
+  },
+  {
+   "t": "Hei Ho Heidi Ho",
+   "done": 11
+  },
+  {
+   "t": "Do You Believe in Magic?",
+   "done": 12
+  }
+ ],
+ "25": [
+  {
+   "t": "Go Big or Go Home",
+   "done": 1
+  },
+  {
+   "t": "When You Gotta Go, You Gotta Go",
+   "done": 2
+  },
+  {
+   "t": "Get Your Sheep Together",
+   "done": 3
+  },
+  {
+   "t": "Thinly Sliced Anchovies",
+   "done": 4
+  },
+  {
+   "t": "Morocc'and Roll",
+   "done": 5
+  },
+  {
+   "t": "I Feel Like I Just Kissed a Goat",
+   "done": 6
+  },
+  {
+   "t": "Pretty Fly For a Food Scientist",
+   "done": 7
+  },
+  {
+   "t": "Hot Sexy Knights",
+   "done": 8
+  },
+  {
+   "t": "You're Taking My Tan Off",
+   "done": 9
+  },
+  {
+   "t": "Smells Like Dirty Tube Socks",
+   "done": 10
+  },
+  {
+   "t": "Hooping It Up",
+   "done": 11
+  },
+  {
+   "t": "All or Nothing",
+   "done": 12
+  }
+ ],
+ "26": [
+  {
+   "t": "Great Way to Start a Relationship",
+   "done": 1
+  },
+  {
+   "t": "I Got the Smartest Dude",
+   "done": 2
+  },
+  {
+   "t": "#MurphysLaw",
+   "done": 3
+  },
+  {
+   "t": "The Great Amazing Nasty Race",
+   "done": 4
+  },
+  {
+   "t": "Get in That Lederhosen, Baby",
+   "done": 5
+  },
+  {
+   "t": "Smells Like a Million Bucks",
+   "done": 6
+  },
+  {
+   "t": "Back in Business",
+   "done": 7
+  },
+  {
+   "t": "Moment of Truth",
+   "done": 8
+  },
+  {
+   "t": "Can I Get a Hot Tub!",
+   "done": 9
+  },
+  {
+   "t": "Fruits of Our Labor",
+   "done": 10
+  },
+  {
+   "t": "In It to Win It",
+   "done": 11
+  },
+  {
+   "t": "Monster Truck Heroes",
+   "done": 12
+  }
+ ],
+ "27": [
+  {
+   "t": "A Little Too Much Beefcake",
+   "done": 1
+  },
+  {
+   "t": "Get in There and Think Like a Dog",
+   "done": 2
+  },
+  {
+   "t": "Where My Dogs At?",
+   "done": 3
+  },
+  {
+   "t": "Good Old Fashioned Spit in the Face",
+   "done": 4
+  },
+  {
+   "t": "King of the Jungle",
+   "done": 5
+  },
+  {
+   "t": "My Tongue Doesn't Even Twist That Way",
+   "done": 6
+  },
+  {
+   "t": "Full Speed Ahead, Captain!",
+   "done": 7
+  },
+  {
+   "t": "Krakow, I'm Gonna Get You",
+   "done": 8
+  },
+  {
+   "t": "It's Always the Quiet Ones",
+   "done": 9
+  },
+  {
+   "t": "Bring the Fun, Baby!",
+   "done": 10
+  },
+  {
+   "t": "It's Not Easy Beating Green",
+   "done": 11
+  },
+  {
+   "t": "We Got a Chance, Baby!",
+   "done": 12
+  }
+ ],
+ "28": [
+  {
+   "t": "I Should've Been a Boy Scout",
+   "done": 1
+  },
+  {
+   "t": "You Look Like Gollum",
+   "done": 2
+  },
+  {
+   "t": "Bros Being Jocks",
+   "done": 3
+  },
+  {
+   "t": "Get It Trending",
+   "done": 4
+  },
+  {
+   "t": "We're Only Doing Freaky Stuff Today",
+   "done": 5
+  },
+  {
+   "t": "Let the Good Times Roll",
+   "done": 6
+  },
+  {
+   "t": "Welcome to Bloody Fingers 101",
+   "done": 7
+  },
+  {
+   "t": "I Have a Wedgie and a Half",
+   "done": 8
+  },
+  {
+   "t": "Salt That Sand!",
+   "done": 9
+  },
+  {
+   "t": "Monkey Dance!",
+   "done": 10
+  },
+  {
+   "t": "That's Money, Honey",
+   "done": 11
+  },
+  {
+   "t": "The Only First That Matters",
+   "done": 12
+  }
+ ],
+ "29": [
+  {
+   "t": "We're Coming For You, Phil!",
+   "done": 1
+  },
+  {
+   "t": "Scared Spitless",
+   "done": 2
+  },
+  {
+   "t": "Bucket List Type Stuff",
+   "done": 3
+  },
+  {
+   "t": "Another One Bites the Dust",
+   "done": 4
+  },
+  {
+   "t": "Have Faith in Me, Broski",
+   "done": 5
+  },
+  {
+   "t": "Double U-Turn Ahead",
+   "done": 6
+  },
+  {
+   "t": "Have Fun and Get It Done",
+   "done": 7
+  },
+  {
+   "t": "Good Job, Donkey",
+   "done": 8
+  },
+  {
+   "t": "I Thought We Were Playing It Nice",
+   "done": 9
+  },
+  {
+   "t": "Riding a Bike Is Like Riding a Bike",
+   "done": 10
+  },
+  {
+   "t": "As Easy As Stacking Cups",
+   "done": 11
+  },
+  {
+   "t": "We're Going To Victory Lane",
+   "done": 12
+  }
+ ],
+ "30": [
+  {
+   "t": "You're a Champion, Prove It",
+   "done": 1
+  },
+  {
+   "t": "You're the Best French Fry Ever",
+   "done": 2
+  },
+  {
+   "t": "It's Gonna Be a Fragrant Day",
+   "done": 3
+  },
+  {
+   "t": "Gotta Put Your Sole into it",
+   "done": 5
+  },
+  {
+   "t": "The Claws Are Out",
+   "done": 6
+  },
+  {
+   "t": "All's Fair in Love and War",
+   "done": 8
+  },
+  {
+   "t": "The First Rule of Amazing Race Club",
+   "done": 10
+  },
+  {
+   "t": "It's Just a Million Dollars, No Pressure",
+   "done": 12
+  }
+ ],
+ "31": [
+  {
+   "t": "You're in Our Race Now",
+   "done": 1
+  },
+  {
+   "t": "Knock the Newbie Out of Us",
+   "done": 2
+  },
+  {
+   "t": "Here Fishy, Fishy, Fishy",
+   "done": 3
+  },
+  {
+   "t": "I Took Out a Polar Bear",
+   "done": 4
+  },
+  {
+   "t": "I'm a Bird, I'm a Plane, I'm on The Amazing Race",
+   "done": 5
+  },
+  {
+   "t": "Who Wants a Rolex?",
+   "done": 6
+  },
+  {
+   "t": "Living Fearlessly",
+   "done": 7
+  },
+  {
+   "t": "You're the Apple in My Eye",
+   "done": 8
+  },
+  {
+   "t": "Let's Split!",
+   "done": 9
+  },
+  {
+   "t": "Chugga Chugga Choo Choo!",
+   "done": 10
+  },
+  {
+   "t": "This One is For One Million Dollars",
+   "done": 12
+  }
+ ],
+ "32": [
+  {
+   "t": "One Million Miles",
+   "done": 1
+  },
+  {
+   "t": "Red Lipstick is Not My Color",
+   "done": 2
+  },
+  {
+   "t": "We're Makin' Big Moves",
+   "done": 3
+  },
+  {
+   "t": "Olé, Olé!",
+   "done": 4
+  },
+  {
+   "t": "You Don't Strike Me as a Renaissance Man",
+   "done": 5
+  },
+  {
+   "t": "I'm Not Even Walking, I'm Falling",
+   "done": 6
+  },
+  {
+   "t": "Give Me a Beard Bump",
+   "done": 7
+  },
+  {
+   "t": "Are You a Rickshaw?",
+   "done": 7,
+   "mid": [
+    "s32-riley-maddison",
+    "s32-deangelo-gary",
+    "s32-will-james",
+    "s32-hung-chee",
+    "s32-eswar-aparna",
+    "s32-kaylynn-haley"
+   ]
+  },
+  {
+   "t": "This is Not Payback, This is Karma",
+   "done": 8
+  },
+  {
+   "t": "Getting Down to the Nitty Gritty",
+   "done": 9
+  },
+  {
+   "t": "Run on Your Tippy Toes",
+   "done": 10
+  },
+  {
+   "t": "Now It's About Winning",
+   "done": 11
+  }
+ ],
+ "33": [
+  {
+   "t": "We're Back!",
+   "done": 1
+  },
+  {
+   "t": "It Can't Be That Easy",
+   "done": 2
+  },
+  {
+   "t": "Who Has This One in the Bag?",
+   "done": 3
+  },
+  {
+   "t": "Ready to Restart the Race",
+   "done": 4
+  },
+  {
+   "t": "Stairway to Hell",
+   "done": 5
+  },
+  {
+   "t": "Say Cheese",
+   "done": 6
+  },
+  {
+   "t": "Gently Down the Stream",
+   "done": 7
+  },
+  {
+   "t": "Souvlaki",
+   "done": 8
+  },
+  {
+   "t": "Rock Bottom",
+   "done": 9
+  },
+  {
+   "t": "No Room For Error",
+   "done": 10
+  },
+  {
+   "t": "In the Hands of the Amazing Race Gods",
+   "done": 11
+  }
+ ],
+ "34": [
+  {
+   "t": "Many Firsts But Don't Be Last",
+   "done": 1
+  },
+  {
+   "t": "Patience, Is the New Me",
+   "done": 2
+  },
+  {
+   "t": "It's All in the Details",
+   "done": 2,
+   "mid": [
+    "s34-marcus-michael",
+    "s34-emily-molly",
+    "s34-aubrey-david",
+    "s34-luis-michelle",
+    "s34-linton-sharik",
+    "s34-derek-claire",
+    "s34-abby-will",
+    "s34-quinton-mattie",
+    "s34-rich-dom",
+    "s34-glenda-lumumba"
+   ]
+  },
+  {
+   "t": "Everyone's an Artist",
+   "done": 3
+  },
+  {
+   "t": "The Amazing Race of Arabia",
+   "done": 4
+  },
+  {
+   "t": "Step By Step",
+   "done": 5
+  },
+  {
+   "t": "It's Simply Medieval",
+   "done": 6
+  },
+  {
+   "t": "La Ville Rose",
+   "done": 7
+  },
+  {
+   "t": "Vamos a la Playa",
+   "done": 7,
+   "mid": [
+    "s34-derek-claire",
+    "s34-aubrey-david",
+    "s34-luis-michelle",
+    "s34-emily-molly",
+    "s34-marcus-michael"
+   ]
+  },
+  {
+   "t": "Don't Look Down",
+   "done": 8
+  },
+  {
+   "t": "How Am I Going to Survive This?",
+   "done": 9
+  },
+  {
+   "t": "The Only Leg That Matters",
+   "done": 10
+  }
+ ],
+ "35": [
+  {
+   "t": "The Amazing Race Is Back!",
+   "done": 1
+  },
+  {
+   "t": "You Don't See That At Home",
+   "done": 2
+  },
+  {
+   "t": "No Sleep and a Million Dollar Dream",
+   "done": 3
+  },
+  {
+   "t": "The Day Keeps Rockin' Here In Vietnam",
+   "done": 4
+  },
+  {
+   "t": "Yessir, the Pink City",
+   "done": 5
+  },
+  {
+   "t": "Driving Head on Into Scooters",
+   "done": 6
+  },
+  {
+   "t": "Like Two Cats Fighting in a Car",
+   "done": 7
+  },
+  {
+   "t": "A Planes, Trains and Automobiles Day",
+   "done": 8
+  },
+  {
+   "t": "In The Belly of the Earth",
+   "done": 9
+  },
+  {
+   "t": "Everyone Loves a Comeback Story",
+   "done": 10
+  },
+  {
+   "t": "We're Finding Our Pot of Gold",
+   "done": 11
+  },
+  {
+   "t": "A Sunset, Seattle Scramble",
+   "done": 12
+  }
+ ],
+ "36": [
+  {
+   "t": "You Can't Drive While You're Crying",
+   "done": 1
+  },
+  {
+   "t": "Trust But Verify",
+   "done": 2
+  },
+  {
+   "t": "It's Not Over Til Phil Sings",
+   "done": 3
+  },
+  {
+   "t": "Those Who Wander Are Not Lost",
+   "done": 4
+  },
+  {
+   "t": "Save The Stress For Later",
+   "done": 5
+  },
+  {
+   "t": "Our Alliance Strikes Again",
+   "done": 6
+  },
+  {
+   "t": "Walk and Chew Gum Baby",
+   "done": 7
+  },
+  {
+   "t": "That's What Being Strong Will Do",
+   "done": 8
+  },
+  {
+   "t": "My Precious Cacao",
+   "done": 9
+  },
+  {
+   "t": "The Longest Minute of Your Life",
+   "done": 11
+  }
+ ],
+ "37": [
+  {
+   "t": "Double the Stakes, Double the Eliminations",
+   "done": 1
+  },
+  {
+   "t": "Very Strong Warrior Energy",
+   "done": 2
+  },
+  {
+   "t": "Chaotic, Crazy, That's What We're Used To",
+   "done": 3
+  },
+  {
+   "t": "There's No Addresses in the Jungle",
+   "done": 4
+  },
+  {
+   "t": "It's Not Personal, It's Business",
+   "done": 5
+  },
+  {
+   "t": "It Smells Like the Desert",
+   "done": 6
+  },
+  {
+   "t": "Be One with the Hay",
+   "done": 7
+  },
+  {
+   "t": "We're Letting Race Brain Win",
+   "done": 8
+  },
+  {
+   "t": "The Pizza de Résistance",
+   "done": 9
+  },
+  {
+   "t": "Up the River Without a Joust",
+   "done": 10
+  },
+  {
+   "t": "My Knight in Shining Armor",
+   "done": 10,
+   "mid": null
+  },
+  {
+   "t": "We're in Miami Baby!",
+   "done": 12
+  }
+ ]
+}

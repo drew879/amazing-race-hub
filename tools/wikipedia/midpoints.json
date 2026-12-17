@@ -1,0 +1,122 @@
+{
+ "6": {
+  "6": {
+   "afterEp": 6,
+   "order": [
+    "s6-freddy-kendra",
+    "s6-gus-hera",
+    "s6-jonathan-victoria",
+    "s6-hayden-aaron",
+    "s6-kris-jon",
+    "s6-adam-rebecca",
+    "s6-lori-bolo"
+   ],
+   "label": "6a"
+  }
+ },
+ "7": {
+  "8": {
+   "afterEp": 8,
+   "order": [
+    "s7-rob-amber",
+    "s7-ron-kelly",
+    "s7-uchenna-joyce",
+    "s7-lynn-alex",
+    "s7-meredith-gretchen"
+   ],
+   "label": "8a"
+  }
+ },
+ "8": {
+  "10": {
+   "afterEp": 10,
+   "order": [
+    "s8-bransen-family",
+    "s8-weaver-family",
+    "s8-linz-family",
+    "s8-godlewski-family"
+   ],
+   "label": "10a"
+  }
+ },
+ "9": {
+  "3": {
+   "afterEp": 3,
+   "order": [
+    "s9-eric-jeremy",
+    "s9-lake-michelle",
+    "s9-ray-yolanda",
+    "s9-bj-tyler",
+    "s9-fran-barry",
+    "s9-danielle-dani",
+    "s9-wanda-desiree",
+    "s9-joseph-monica",
+    "s9-dave-lori"
+   ],
+   "label": "3a"
+  }
+ },
+ "10": {
+  "9": {
+   "afterEp": 9,
+   "order": [
+    "s10-tyler-james",
+    "s10-dustin-kandice",
+    "s10-lyn-karlyn",
+    "s10-rob-kimberly",
+    "s10-erwin-godwin"
+   ],
+   "label": "9a"
+  }
+ },
+ "32": {
+  "8": {
+   "afterEp": 8,
+   "order": [
+    "s32-riley-maddison",
+    "s32-deangelo-gary",
+    "s32-will-james",
+    "s32-hung-chee",
+    "s32-eswar-aparna",
+    "s32-kaylynn-haley"
+   ],
+   "label": "8a"
+  }
+ },
+ "34": {
+  "3": {
+   "afterEp": 3,
+   "order": [
+    "s34-marcus-michael",
+    "s34-emily-molly",
+    "s34-aubrey-david",
+    "s34-luis-michelle",
+    "s34-linton-sharik",
+    "s34-derek-claire",
+    "s34-abby-will",
+    "s34-quinton-mattie",
+    "s34-rich-dom",
+    "s34-glenda-lumumba"
+   ],
+   "label": "3a"
+  },
+  "8": {
+   "afterEp": 9,
+   "order": [
+    "s34-derek-claire",
+    "s34-aubrey-david",
+    "s34-luis-michelle",
+    "s34-emily-molly",
+    "s34-marcus-michael"
+   ],
+   "label": "8a"
+  }
+ },
+ "37": {
+  "11": {
+   "afterEp": 11,
+   "order": null,
+   "label": null
+  }
+ }
+}

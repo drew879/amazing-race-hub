@@ -1,8 +1,10 @@
 import { memo } from 'react'
 import { Text } from '@radix-ui/themes'
 import { ordinal, portraitUrl, type Member, type Team } from '../data'
+import type { CardInfo } from '../data/episodes'
 
-type Props = { team: Team; showResult: boolean; legs: number; eager: boolean }
+/** `info` carries the badge and result line. Without it the card gives nothing away. */
+type Props = { team: Team; info?: CardInfo; eager: boolean }
 
 /** One value when the whole team shares it, otherwise one line per value with who it belongs to. */
 function lines(members: Member[], pick: (m: Member) => string | number | null): string[] {
@@ -23,6 +25,11 @@ function seasonList(seasons: number[]) {
   return names.length < 3 ? names.join(' and ') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
 }
 
+/** Badge and result line once the whole season has been seen. */
+export function finalInfo(team: Team, legs: number): CardInfo {
+  return { place: team.place, medal: true, out: false, label: 'Result', text: resultText(team, legs) }
+}
+
 function resultText(team: Team, legs: number) {
   if (team.place === 1) return 'Won the race'
   if (team.outLeg == null) return `Crossed the finish line ${ordinal(team.place)}`
@@ -30,7 +37,7 @@ function resultText(team: Team, legs: number) {
   return `Eliminated in leg ${team.outLeg} of ${legs}`
 }
 
-export const TeamCard = memo(function TeamCard({ team, showResult, legs, eager }: Props) {
+export const TeamCard = memo(function TeamCard({ team, info, eager }: Props) {
   const ages = lines(team.members, (m) => m.age)
   const homes = lines(team.members, (m) => m.hometown)
   const jobs = lines(team.members, (m) => m.occupation)
@@ -50,10 +57,15 @@ export const TeamCard = memo(function TeamCard({ team, showResult, legs, eager }
         <div className="card-tag" aria-hidden="true">
           {team.name}
         </div>
-        {showResult && (
-          <div className="place" data-place={team.place <= 3 ? team.place : undefined} aria-label={`Finished ${ordinal(team.place)}`}>
-            <span className="place-n">{team.place}</span>
-            <span className="place-suffix">{ordinal(team.place).replace(/\d+/, '')}</span>
+        {info && (
+          <div
+            className="place"
+            data-place={info.medal && info.place <= 3 ? info.place : undefined}
+            data-out={info.out || undefined}
+            aria-label={info.medal ? `Finished ${ordinal(info.place)}` : info.out ? 'Out of the race' : `Currently ${ordinal(info.place)}`}
+          >
+            <span className="place-n">{info.place}</span>
+            <span className="place-suffix">{ordinal(info.place).replace(/\d+/, '')}</span>
           </div>
         )}
         <div className="card-title">
@@ -75,7 +87,7 @@ export const TeamCard = memo(function TeamCard({ team, showResult, legs, eager }
         {homes.length > 0 && <Fact label={homes.length > 1 ? 'Hometowns' : 'Hometown'} values={homes} />}
         {jobs.length > 0 && <Fact label={jobs.length > 1 ? 'Occupations' : 'Occupation'} values={jobs} />}
         {team.before && team.before.length > 0 && <Fact label="Raced before" values={[seasonList(team.before)]} />}
-        {showResult && <Fact label="Result" values={[resultText(team, legs)]} strong />}
+        {info && <Fact label={info.label} values={[info.text]} strong />}
       </dl>
     </article>
   )

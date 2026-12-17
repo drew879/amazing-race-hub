@@ -8,7 +8,7 @@ A phone-first hub for browsing all 37 seasons of The Amazing Race: a sortable se
 - `src/data/seasons.json` holds the season table. `src/data/teams.json` holds team details (Seasons 5 and 17 in this pilot).
 - `src/data/replay.json` holds the leg-by-leg route and standings behind the race replay (Seasons 5 and 17 in this pilot). The replay screen lives in `src/replay` and loads on demand, because it brings three.js with it.
 - `public/img` holds the cropped portraits (`p`), team thumbnails (`t`) and winner headshots (`h`).
-- `data/seen.json` is the shared list of seasons already seen. The site reads it live from GitHub, and a device holding an access token can save to it from the season table.
+- `data/seen.json` is the shared list of seasons already seen, plus the number of episodes seen of any season under way (`"progress": { "23": 5 }`). The site reads it live from GitHub, and a device holding an access token can save to it from the season table and from a season's page.
 
 ## Run it
 

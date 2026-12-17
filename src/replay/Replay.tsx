@@ -17,9 +17,21 @@ import { GlobeScene, palettes } from './globe'
 import { replays, type ReplayData } from './data'
 import './replay.css'
 
-type BeatKind = 'intro' | 'travel' | 'board' | 'out' | 'saved' | 'rest' | 'finish'
+// 'break' reshuffles the board to the order at the break in a leg that is still running.
+// 'caught' is where a replay of a season under way stops: the last episode seen.
+type BeatKind = 'intro' | 'travel' | 'board' | 'out' | 'saved' | 'rest' | 'finish' | 'break' | 'caught'
+/** How much of the race to show, for a season that is still being watched. */
+export type Cut = {
+  /** The last episode seen. */
+  ep: number
+  /** Legs finished by the end of that episode. */
+  legs: number
+  /** The order at the break, when that episode ends partway through the next leg. */
+  mid: string[] | null
+}
 /** `fly` is [seconds already flown when the beat starts, length of the whole flight]. */
-type Beat = { leg: number; kind: BeatKind; dur: number; fly?: [number, number] }
+/** `at` pins the globe to a stop when the beat's leg has no stop of its own yet. */
+type Beat = { leg: number; kind: BeatKind; dur: number; fly?: [number, number]; at?: number }
 /** How long the standings take to reshuffle, and how long they then hold still. */
 const MOVE = 2.6
 const HOLD = 0.9
@@ -40,9 +52,13 @@ function angleBetween(a: { lat: number; lon: number }, b: { lat: number; lon: nu
   return Math.acos(Math.min(1, Math.max(-1, s)))
 }
 
-function buildModel(data: ReplayData, teams: Team[]) {
+function buildModel(data: ReplayData, teams: Team[], cut?: Cut) {
+  /** Legs in the whole race, and legs this replay plays. Later legs are never read. */
   const total = data.legs.length
-  const stops = [data.start, ...data.legs.map((l) => l.to)]
+  const shown = cut ? Math.min(cut.legs, total) : total
+  const played = data.legs.slice(0, shown)
+  const mid = cut && shown < total ? cut.mid : null
+  const stops = [data.start, ...played.map((l) => l.to)]
   const beats: Beat[] = [{ leg: 0, kind: 'intro', dur: Infinity }]
   /** For each leg, the beat where its result has fully played out. */
   const settled = [0]
@@ -51,7 +67,7 @@ function buildModel(data: ReplayData, teams: Team[]) {
   // Keyed by leg and team: a team brought back can be eliminated a second time.
   const fxOf = new Map<string, Fx>()
   let gags = 0
-  data.legs.forEach((leg, i) => {
+  played.forEach((leg, i) => {
     const k = i + 1
     const angle = angleBetween(stops[i], stops[k])
     first[k] = beats.length
@@ -60,7 +76,7 @@ function buildModel(data: ReplayData, teams: Team[]) {
     const flight = angle < 0.004 ? 1.2 : 1.7 + 1.5 * Math.min(1, angle / 1.4)
     beats.push({ leg: k, kind: 'travel', dur: flight * LEAD, fly: [0, flight] })
     beats.push({ leg: k, kind: 'board', dur: MOVE + HOLD, fly: [flight * LEAD, flight] })
-    if (k === total) {
+    if (!cut && k === total) {
       // A few finales start with four teams and cut one on the way to the finish line.
       if (leg.out.length) {
         beats.push({ leg: k, kind: 'out', dur: 3 })
@@ -75,23 +91,38 @@ function buildModel(data: ReplayData, teams: Team[]) {
       for (const id of leg.out) fxOf.set(`${k}:${id}`, FX[gags++ % FX.length])
     } else if (leg.saved.length) beats.push({ leg: k, kind: 'saved', dur: 2.2 })
     settled[k] = beats.length
-    beats.push({ leg: k, kind: 'rest', dur: 0.5 })
+    // The last leg seen settles on the closing beat, unless a break in the next leg follows it.
+    if (cut && k === shown && !mid) beats.push({ leg: k, kind: 'caught', dur: Infinity })
+    else beats.push({ leg: k, kind: 'rest', dur: 0.5 })
   })
+  if (cut && mid) {
+    first[shown + 1] = beats.length
+    beats.push({ leg: shown + 1, kind: 'break', dur: MOVE + HOLD, at: shown })
+    settled[shown + 1] = beats.length
+    beats.push({ leg: shown + 1, kind: 'caught', dur: Infinity, at: shown })
+  } else if (cut && shown === 0) {
+    beats[0] = { leg: 0, kind: 'caught', dur: Infinity }
+  }
   const byId = new Map(teams.map((t) => [t.id, t]))
   const startOrder = [...teams].sort((a, b) => a.name.localeCompare(b.name)).map((t) => t.id)
-  return { total, stops, beats, settled, first, fxOf, byId, startOrder }
+  return { total, shown, mid, cut, stops, beats, settled, first, fxOf, byId, startOrder }
 }
 type Model = ReturnType<typeof buildModel>
 
 /** Where the globe's playhead sits `elapsed` seconds into a beat. */
 function headOf(beat: Beat, elapsed: number) {
-  return beat.fly ? beat.leg - 1 + Math.min(1, (beat.fly[0] + elapsed) / beat.fly[1]) : beat.leg
+  return beat.fly ? beat.leg - 1 + Math.min(1, (beat.fly[0] + elapsed) / beat.fly[1]) : (beat.at ?? beat.leg)
 }
 const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 
 function boardAt(model: Model, data: ReplayData, beat: Beat) {
   const { leg: k, kind } = beat
   const legs = data.legs
+  /** True while the board shows the order at the break in a leg that has not finished. */
+  const atBreak = !!model.mid && k === model.shown + 1
+  /** The order a leg is ranked by: its check-in order, or the order at the break. */
+  const orderOf = (n: number) => (atBreak && n === k ? model.mid! : legs[n - 1].order)
+  const settledKind = kind === 'rest' || kind === 'finish' || (kind === 'caught' && !atBreak)
   const after = (n: number) => legs[n - 1].order.filter((id) => !legs[n - 1].out.includes(id))
   /** The field as it sets off on leg n: the survivors of the leg before, less anyone who left, plus anyone brought back. */
   const lineup = (n: number) => {
@@ -101,7 +132,7 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
   }
   const delta = (n: number, id: string) => {
     if (n < 2 || legs[n - 1].back?.includes(id)) return null
-    return lineup(n).indexOf(id) - legs[n - 1].order.indexOf(id)
+    return lineup(n).indexOf(id) - orderOf(n).indexOf(id)
   }
 
   // Teams no longer racing. One brought back later drops off this list again.
@@ -111,30 +142,30 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
     if (i + 1 > shown) return
     outs = outs.filter((o) => !l.back?.includes(o.id))
     for (const id of l.left ?? []) outs.push({ id, leg: i + 1 })
-    if (i + 1 < k || kind === 'rest' || kind === 'finish') for (const id of l.out) outs.push({ id, leg: i + 1 })
+    if (i + 1 < k || settledKind) for (const id of l.out) outs.push({ id, leg: i + 1 })
   })
 
   let ids: string[]
   let ranked = true
   let from = k
-  if (kind === 'intro' || (kind === 'travel' && k === 1)) {
+  if (kind === 'intro' || k === 0 || (kind === 'travel' && k === 1)) {
     ids = model.startOrder
     ranked = false
   } else if (kind === 'travel') {
     ids = lineup(k)
     from = k - 1
-  } else if (kind === 'rest' || kind === 'finish') ids = after(k)
-  else ids = legs[k - 1].order
+  } else if (settledKind) ids = after(k)
+  else ids = orderOf(k)
 
   // During the board beat each row travels from where it stood before the leg.
-  const before = kind === 'board' ? lineup(k) : null
+  const before = kind === 'board' || kind === 'break' ? lineup(k) : null
 
   const rows: Row[] = ids.map((id, i) => ({
     id,
     from: before ? before.indexOf(id) : null,
     place: ranked ? i + 1 : null,
     // A team rejoining the race carries no movement from the leg it went out on.
-    delta: ranked && legs[from - 1].order.includes(id) && !(kind === 'travel' && legs[k - 1].back?.includes(id)) ? delta(from, id) : null,
+    delta: ranked && orderOf(from).includes(id) && !(kind === 'travel' && legs[k - 1].back?.includes(id)) ? delta(from, id) : null,
     status:
       kind === 'out' && legs[k - 1].out.includes(id)
         ? 'out'
@@ -154,8 +185,17 @@ function captionAt(model: Model, data: ReplayData, beat: Beat, n: number) {
       title: 'The starting line',
       sub: `${data.start.place}, ${data.start.country}`,
     }
+  const cut = model.cut
+  if (cut && model.mid && k === model.shown + 1) {
+    // A leg shown over two episodes, with only the first one seen: no pit stop to name yet.
+    const title = `The break in leg ${k}`
+    return kind === 'break'
+      ? { eyebrow: `Leg ${k} of ${model.total} · Still running`, title, sub: `The order when episode ${cut.ep} ends. Nobody has checked in yet` }
+      : { eyebrow: `Caught up · Episode ${cut.ep}`, title, sub: `${model.mid.length} teams still racing. The leg finishes next episode` }
+  }
   const leg = data.legs[k - 1]
-  const eyebrow = kind === 'finish' ? 'Finish line' : `Leg ${k} of ${model.total}`
+  const eyebrow =
+    kind === 'finish' ? 'Finish line' : kind === 'caught' && cut ? `Caught up · Episode ${cut.ep}` : `Leg ${k} of ${model.total}`
   const title = leg.to.place
   let sub = leg.to.country
   // A leg where the field changed before the start (teams gone, teams brought back) says so while it plays.
@@ -166,18 +206,20 @@ function captionAt(model: Model, data: ReplayData, beat: Beat, n: number) {
   if (kind === 'travel') sub = changes.length ? changes.join(' · ') : `On the way to ${leg.to.country}`
   else if (kind === 'board')
     sub = changes.length ? changes.join(' · ') : `${leg.to.country} · ${names([leg.order[0]])} check in first`
-  else if (kind === 'out' || (kind === 'rest' && leg.out.length)) sub = `${names(leg.out)} have been eliminated`
-  else if (kind === 'saved' || (kind === 'rest' && leg.saved.length))
+  else if (kind === 'out' || ((kind === 'rest' || kind === 'caught') && leg.out.length))
+    sub = `${names(leg.out)} have been eliminated`
+  else if (kind === 'saved' || ((kind === 'rest' || kind === 'caught') && leg.saved.length))
     sub = `Non-elimination leg. ${names(leg.saved)} keep racing`
+  else if (kind === 'caught') sub = `${leg.to.country} · ${leg.order.length} teams still racing`
   else if (kind === 'finish') sub = `${leg.to.country} · ${names([leg.order[0]])} win the race`
   return { eyebrow, title, sub }
 }
 
-export default function Replay({ n, onClose }: { n: number; onClose: () => void }) {
+export default function Replay({ n, onClose, cut }: { n: number; onClose: () => void; cut?: Cut }) {
   const season = seasonByNumber.get(n)!
   const data = replays[String(n)]
   const teams = teamsBySeason[String(n)]
-  const model = useMemo(() => buildModel(data, teams), [data, teams])
+  const model = useMemo(() => buildModel(data, teams, cut), [data, teams, cut])
   const appearance = useSystemAppearance()
   const calm = !!useReducedMotion()
 
@@ -268,7 +310,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
         shuffle.set(0)
         index.current += 1
         setBeatIndex(index.current)
-        if (model.beats[index.current].kind === 'finish') setPlaying(false)
+        if (model.beats[index.current].dur === Infinity) setPlaying(false)
       }
     }
     raf = requestAnimationFrame(loop)
@@ -284,9 +326,11 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
   }, [shuffle])
 
   const atEnd = beat.kind === 'finish'
+  /** The replay has run as far as it goes: the finish line, or the last episode seen. */
+  const stopped = atEnd || beat.kind === 'caught'
   const toggle = useCallback(() => {
     const b = model.beats[index.current]
-    if (b.kind === 'finish') jump(1, true)
+    if (b.kind === 'finish' || b.kind === 'caught') jump(1, true)
     else if (b.kind === 'intro') jump(1, true)
     else setPlaying((p) => !p)
   }, [jump, model])
@@ -296,9 +340,10 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
   }, [jump, model])
   const next = useCallback(() => {
     const b = model.beats[index.current]
-    if (b.kind === 'finish') return
+    if (b.kind === 'finish' || b.kind === 'caught') return
     const leg = b.kind === 'rest' || b.kind === 'intro' ? b.leg + 1 : b.leg
-    jump(model.settled[leg], leg === model.total ? false : undefined)
+    const to = model.settled[leg] ?? model.beats.length - 1
+    jump(to, model.beats[to].dur === Infinity ? false : undefined)
   }, [jump, model])
 
   useEffect(() => {
@@ -316,7 +361,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
 
   const { rows, outs } = useMemo(() => boardAt(model, data, beat), [model, data, beat])
   const caption = captionAt(model, data, beat, n)
-  const winner = model.byId.get(data.legs[model.total - 1].order[0])
+  const winner = atEnd ? model.byId.get(data.legs[model.total - 1].order[0]) : undefined
 
   // Rows keep one height for the whole race. It is sized so the full field fits under the globe.
   const [pitch, setPitch] = useState(34)
@@ -330,8 +375,12 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
     return () => window.removeEventListener('resize', fit)
   }, [teams.length])
 
-  const doneLeg = beat.kind === 'rest' || beat.kind === 'finish' ? beat.leg : beat.leg - 1
-  const liveLeg = beat.kind === 'rest' || beat.kind === 'finish' || beat.kind === 'intro' ? 0 : beat.leg
+  const atBreak = !!model.mid && beat.leg === model.shown + 1
+  const settledBeat = beat.kind === 'rest' || beat.kind === 'finish' || (beat.kind === 'caught' && !atBreak)
+  const doneLeg = settledBeat ? beat.leg : beat.leg - 1
+  const liveLeg = settledBeat || beat.kind === 'intro' ? 0 : beat.leg
+  /** The last leg the timeline can play: a leg at its break counts, later legs stay locked. */
+  const lastLeg = model.shown + (model.mid ? 1 : 0)
   const style = { '--pitch': `${pitch}px`, '--speed': speed, '--beat': `${beat.dur}s` } as CSSProperties
 
   return (
@@ -343,14 +392,14 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
           <header className="rp-bar">
             <Button variant="ghost" color="gray" size="2" onClick={onClose} className="back">
               <ChevronLeftIcon />
-              Results
+              {cut ? 'Standings' : 'Results'}
             </Button>
             <div className="season-title">
               <Heading as="h1" size="3" weight="bold">
                 Season {n}
               </Heading>
               <Text size="1" color="gray">
-                Race replay
+                {cut ? `Replay through episode ${cut.ep}` : 'Race replay'}
               </Text>
             </div>
             <Tooltip content="Playback speed">
@@ -370,7 +419,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
           <div className="rp-caption" aria-live="polite">
             <AnimatePresence mode="popLayout" initial={false}>
               <motion.div
-                key={`${beat.leg}-${beat.kind === 'finish'}`}
+                key={`${beat.leg}-${beat.kind === 'finish' || beat.kind === 'caught'}`}
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
@@ -458,17 +507,24 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
 
         <div className="rp-controls">
           <div className="rp-legs" role="group" aria-label="Legs">
-            {data.legs.map((l) => (
-              <button
-                key={l.n}
-                className="rp-leg"
-                data-state={l.n <= doneLeg ? 'done' : l.n === liveLeg ? 'live' : 'todo'}
-                aria-label={`Play leg ${l.n}, ${l.to.place}`}
-                onClick={() => jump(model.first[l.n], true)}
-              >
-                <span />
-              </button>
-            ))}
+            {data.legs.map((l) =>
+              l.n > lastLeg ? (
+                // Legs past the last episode seen: no name, no way in.
+                <button key={l.n} className="rp-leg" data-state="locked" disabled aria-label={`Leg ${l.n}, not seen yet`}>
+                  <span />
+                </button>
+              ) : (
+                <button
+                  key={l.n}
+                  className="rp-leg"
+                  data-state={l.n <= doneLeg ? 'done' : l.n === liveLeg ? 'live' : 'todo'}
+                  aria-label={l.n > model.shown ? `Play the first part of leg ${l.n}` : `Play leg ${l.n}, ${l.to.place}`}
+                  onClick={() => jump(model.first[l.n], true)}
+                >
+                  <span />
+                </button>
+              ),
+            )}
           </div>
           <div className="rp-buttons">
             <Text size="1" color="gray" className="rp-count">
@@ -489,10 +545,10 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
               size="4"
               radius="full"
               className="rp-play"
-              aria-label={atEnd ? 'Watch again' : playing ? 'Pause' : 'Play'}
+              aria-label={stopped ? 'Watch again' : playing ? 'Pause' : 'Play'}
               onClick={toggle}
             >
-              {atEnd ? (
+              {stopped ? (
                 <ReloadIcon width={20} height={20} />
               ) : playing ? (
                 <PauseIcon width={22} height={22} />
@@ -506,7 +562,7 @@ export default function Replay({ n, onClose }: { n: number; onClose: () => void 
               size="3"
               radius="full"
               aria-label="Skip to the end of this leg"
-              disabled={atEnd}
+              disabled={stopped}
               onClick={next}
             >
               <TrackNextIcon width={18} height={18} />

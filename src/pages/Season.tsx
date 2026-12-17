@@ -1,29 +1,84 @@
 import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Button, Card, Flex, Heading, IconButton, Spinner, Text, Tooltip } from '@radix-ui/themes'
-import { ChevronLeftIcon, EnterFullScreenIcon, PlayIcon, StackIcon } from '@radix-ui/react-icons'
+import { ChevronLeftIcon, EnterFullScreenIcon, EyeOpenIcon, PlayIcon, StackIcon } from '@radix-ui/react-icons'
 import { seasonByNumber, teamsBySeason, thumbUrl, type Team } from '../data'
+import { episodesOf, standingAfter, standingInfo, watchOf, type CardInfo } from '../data/episodes'
+import type { ReplayData } from '../replay/data'
 import { closeReplay, goHome, goReplay } from '../lib/router'
 import { useSeen } from '../lib/seen'
 import { seededShuffle } from '../lib/shuffle'
 import { CardStage, type StageHandle, type StageMode } from '../components/CardStage'
+import { EpisodeDialog } from '../components/EpisodeDialog'
+import { SyncDialog } from '../components/SyncDialog'
+import { finalInfo } from '../components/TeamCard'
 
 // The globe brings a 3D library with it, so it only loads when someone opens a replay.
 const Replay = lazy(() => import('../replay/Replay'))
 
+// Leg-by-leg results are a large file, so they load only for a season that needs standings.
+let legsCache: Record<string, ReplayData> | null = null
+function useLegs(wanted: boolean) {
+  const [legs, setLegs] = useState(legsCache)
+  useEffect(() => {
+    if (!wanted || legs) return
+    let live = true
+    import('../replay/data').then((m) => {
+      legsCache = m.replays
+      if (live) setLegs(m.replays)
+    })
+    return () => {
+      live = false
+    }
+  }, [wanted, legs])
+  return legs
+}
+
 export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
   const season = seasonByNumber.get(n)
-  const { seen } = useSeen()
-  const isSeen = seen.has(n)
+  const { seen, progress, canEdit, setEpisodes } = useSeen()
+  const watch = watchOf(n, seen, progress)
+  const isSeen = watch.state === 'seen'
+  const underWay = watch.state === 'progress'
   const all = teamsBySeason[String(n)]
-  // A replay gives the whole season away, so it only opens for seasons marked as seen.
-  const canReplay = !!season?.hasReplay && isSeen && !!all
+  const legsData = useLegs(underWay)?.[String(n)]
+
+  // Where every team stands after the last episode seen. It reads nothing from later in the season.
+  const standing = useMemo(
+    () => (underWay && legsData && all ? standingAfter(legsData, all, episodesOf(n), watch.ep) : null),
+    [underWay, legsData, all, n, watch.ep],
+  )
+  const ranked = !!standing && standing.racing.length > 0
+  const waiting = underWay && !!season?.hasReplay && !standing
+
+  // A replay only covers what has been seen: the whole race for a seen season, the race so far for one under way.
+  const canReplay = !!season?.hasReplay && !!all && (isSeen || ranked)
   const inReplay = replay && canReplay
 
-  // Seen seasons run from 1st place to last. Unseen seasons use a fixed shuffle, so the order gives nothing away.
-  const teams = useMemo<Team[] | null>(() => {
-    if (!all) return null
-    return isSeen ? [...all].sort((a, b) => a.place - b.place) : seededShuffle(all, n)
-  }, [all, isSeen, n])
+  // Seen seasons run from 1st place to last. A season under way runs from the current leader down, then the teams
+  // already out. Unseen seasons use a fixed shuffle, so the order gives nothing away.
+  const view = useMemo<{ teams: Team[]; info?: Map<string, CardInfo> } | null>(() => {
+    if (!all || !season || waiting) return null
+    if (isSeen) {
+      const teams = [...all].sort((a, b) => a.place - b.place)
+      return { teams, info: new Map(teams.map((t) => [t.id, finalInfo(t, season.legs)])) }
+    }
+    if (standing && ranked) {
+      const byId = new Map(all.map((t) => [t.id, t]))
+      const order = [...standing.racing, ...standing.out.map((o) => o.id)]
+      return { teams: order.map((id) => byId.get(id)!), info: standingInfo(standing, episodesOf(n)) }
+    }
+    return { teams: seededShuffle(all, n) }
+  }, [all, season, waiting, isSeen, standing, ranked, n])
+  const teams = view?.teams ?? null
+
+  const episode = underWay ? watch.episode : null
+  const cut = useMemo(
+    () => (episode ? { ep: watch.ep, legs: episode.done, mid: episode.mid ?? null } : undefined),
+    [episode, watch.ep],
+  )
+
+  const [episodesOpen, setEpisodesOpen] = useState(false)
+  const [syncOpen, setSyncOpen] = useState(false)
 
   const stage = useRef<StageHandle>(null)
   const [active, setActive] = useState(0)
@@ -32,7 +87,7 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
   const onMode = useCallback((m: StageMode) => setMode(m), [])
 
   useEffect(() => {
-    if (inReplay) return
+    if (inReplay || episodesOpen || syncOpen) return
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'ArrowRight') stage.current?.step(1)
       else if (e.key === 'ArrowLeft') stage.current?.step(-1)
@@ -41,7 +96,7 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [mode, inReplay])
+  }, [mode, inReplay, episodesOpen, syncOpen])
 
   if (!season) {
     return (
@@ -64,7 +119,11 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
             </div>
           }
         >
-          <Replay n={n} onClose={() => closeReplay(n)} />
+          <Replay
+            n={n}
+            onClose={() => closeReplay(n)}
+            cut={cut}
+          />
         </Suspense>
       )}
       <div className="season-main-view" inert={inReplay} data-hidden={inReplay}>
@@ -79,7 +138,7 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
           </Heading>
           <Text size="1" color="gray">
             {season.subtitle ? `${season.subtitle} · ` : ''}
-            {season.year} · {isSeen ? 'Results' : 'Meet the teams'}
+            {season.year} · {isSeen ? 'Results' : underWay ? `Episode ${watch.ep} of ${watch.total}` : 'Meet the teams'}
           </Text>
         </div>
         {teams ? (
@@ -101,19 +160,18 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
 
       {teams ? (
         <>
-          <TeamStrip teams={teams} active={active} showPlace={isSeen} onPick={(i) => stage.current?.jump(i)} />
+          <TeamStrip teams={teams} info={view?.info} active={active} onPick={(i) => stage.current?.jump(i)} />
           <CardStage
-            key={`${n}-${isSeen}`}
+            key={`${n}-${watch.state}-${watch.ep}-${ranked}`}
             ref={stage}
             teams={teams}
-            loop={!isSeen}
-            showResult={isSeen}
-            legs={season.legs}
+            loop={!view?.info}
+            info={view?.info}
             onActive={onActive}
             onMode={onMode}
           />
-          {canReplay && (
-            <div className="replay-entry" data-mode={mode}>
+          <div className="season-actions" data-mode={mode}>
+            {canReplay && (
               <Button
                 size="2"
                 variant="soft"
@@ -122,16 +180,34 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
                 onClick={() => goReplay(n)}
               >
                 <PlayIcon />
-                Replay the race
+                {isSeen ? 'Replay the race' : 'Replay so far'}
               </Button>
-            </div>
-          )}
+            )}
+            {watch.total > 0 && (
+              <Button
+                size="2"
+                variant="soft"
+                color="gray"
+                radius="full"
+                tabIndex={mode === 'focus' ? -1 : 0}
+                onClick={() => (canEdit ? setEpisodesOpen(true) : setSyncOpen(true))}
+                aria-label={`Episodes seen: ${watch.ep} of ${watch.total}. Tap to change.`}
+              >
+                <EyeOpenIcon />
+                {isSeen ? `Seen all ${watch.total}` : underWay ? `Seen ${watch.ep} of ${watch.total}` : 'Mark episodes seen'}
+              </Button>
+            )}
+          </div>
           <div className="stage-foot" data-mode={mode} aria-hidden={mode === 'focus'}>
             <Text as="div" size="1" color="gray">
               {active + 1} of {teams.length} · Swipe to browse, tap a card to open
             </Text>
           </div>
         </>
+      ) : waiting ? (
+        <Flex align="center" justify="center" flexGrow="1">
+          <Spinner size="3" />
+        </Flex>
       ) : (
         <Flex direction="column" align="center" justify="center" flexGrow="1" px="5" gap="4">
           <Card size="3" style={{ maxWidth: 360 }}>
@@ -149,11 +225,19 @@ export function SeasonPage({ n, replay }: { n: number; replay: boolean }) {
         </Flex>
       )}
       </div>
+      <EpisodeDialog
+        n={n}
+        watch={watch}
+        open={episodesOpen}
+        onOpenChange={setEpisodesOpen}
+        onSave={(k) => setEpisodes(n, k, watch.total)}
+      />
+      <SyncDialog open={syncOpen} onOpenChange={setSyncOpen} />
     </div>
   )
 }
 
-function TeamStrip(props: { teams: Team[]; active: number; showPlace: boolean; onPick: (i: number) => void }) {
+function TeamStrip(props: { teams: Team[]; info?: ReadonlyMap<string, CardInfo>; active: number; onPick: (i: number) => void }) {
   const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = ref.current?.children[props.active] as HTMLElement | undefined
@@ -163,19 +247,23 @@ function TeamStrip(props: { teams: Team[]; active: number; showPlace: boolean; o
   }, [props.active])
   return (
     <nav className="strip" ref={ref} aria-label="Teams">
-      {props.teams.map((t, i) => (
-        <button
-          key={t.id}
-          className="strip-item"
-          data-active={i === props.active}
-          onClick={() => props.onPick(i)}
-          aria-label={props.showPlace ? `${t.name}, place ${t.place}` : t.name}
-          aria-current={i === props.active}
-        >
-          <img src={thumbUrl(t.id)} alt="" width={44} height={44} draggable={false} />
-          {props.showPlace && <span className="strip-place">{t.place}</span>}
-        </button>
-      ))}
+      {props.teams.map((t, i) => {
+        const info = props.info?.get(t.id)
+        return (
+          <button
+            key={t.id}
+            className="strip-item"
+            data-active={i === props.active}
+            data-out={info?.out || undefined}
+            onClick={() => props.onPick(i)}
+            aria-label={info ? `${t.name}, ${info.out ? 'out of the race' : `place ${info.place}`}` : t.name}
+            aria-current={i === props.active}
+          >
+            <img src={thumbUrl(t.id)} alt="" width={44} height={44} draggable={false} />
+            {info && <span className="strip-place">{info.place}</span>}
+          </button>
+        )
+      })}
     </nav>
   )
 }

@@ -333,6 +333,12 @@
   background: var(--accent-a8);
   animation: rp-live 0.9s ease-in-out infinite alternate;
 }
+.rp-leg[data-state='locked'] {
+  cursor: default;
+}
+.rp-leg[data-state='locked'] span {
+  background: var(--gray-a3);
+}
 .rp-leg:focus-visible span {
   outline: 2px solid var(--focus-8);
   outline-offset: 2px;

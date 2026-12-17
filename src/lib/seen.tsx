@@ -1,7 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 
 /**
- * The shared "seen" list lives in data/seen.json in the GitHub repo.
+ * The shared "seen" list lives in data/seen.json in the GitHub repo, as
+ * { "seen": [17, 18], "progress": { "23": 5 } }: whole seasons seen, and episodes seen of a season under way.
  * Every device reads it. A device that holds an access token can also save to it.
  * Until the repo file can be reached, the list is kept on this device only.
  */
@@ -10,6 +11,7 @@ const FILE = 'data/seen.json'
 const API = `https://api.github.com/repos/${REPO}/contents/${FILE}`
 const DEFAULT_SEEN = [17, 18, 19, 20, 21, 22, 33]
 const K_CACHE = 'hub.seen'
+const K_PROGRESS = 'hub.progress'
 const K_TOKEN = 'hub.token'
 
 export type SyncMode =
@@ -19,12 +21,39 @@ export type SyncMode =
   | 'editor' // shared list loaded, this device can save
 export type SaveState = 'idle' | 'saving' | 'error'
 
+/** Episodes seen of each season under way. A season is never both here and in the seen list. */
+export type Progress = Record<string, number>
+type Lists = { list: number[]; progress: Progress }
+/** What a save changes: one season becomes seen, unseen, or seen up to an episode. */
+type Change = { n: number; to: 'seen' | 'unseen' | number }
+
+function cleanProgress(v: unknown, seen: number[]): Progress {
+  const out: Progress = {}
+  if (v && typeof v === 'object' && !Array.isArray(v))
+    for (const [k, e] of Object.entries(v))
+      if (/^\d+$/.test(k) && Number.isInteger(e) && (e as number) > 0 && !seen.includes(Number(k))) out[k] = e as number
+  return out
+}
+
+function change(lists: Lists, { n, to }: Change): Lists {
+  const list = lists.list.filter((x) => x !== n)
+  const progress = { ...lists.progress }
+  delete progress[String(n)]
+  if (to === 'seen') list.push(n)
+  else if (to !== 'unseen') progress[String(n)] = to
+  return { list: [...new Set(list)].sort((a, b) => a - b), progress }
+}
+
 type Ctx = {
   seen: ReadonlySet<number>
+  /** Season number to episodes seen, for seasons under way. */
+  progress: ReadonlyMap<number, number>
   mode: SyncMode
   save: SaveState
   canEdit: boolean
   setSeen: (n: number, value: boolean) => void
+  /** Episodes seen of a season: none makes it unseen, all of them makes it seen. */
+  setEpisodes: (n: number, episodes: number, total: number) => void
   connect: (token: string) => Promise<string | null>
   disconnect: () => void
 }
@@ -37,6 +66,19 @@ const readCache = (): number[] => {
     if (Array.isArray(v) && v.every((x) => Number.isInteger(x))) return v
   } catch {}
   return DEFAULT_SEEN
+}
+const readProgress = (seen: number[]): Progress => {
+  try {
+    return cleanProgress(JSON.parse(localStorage.getItem(K_PROGRESS) || 'null'), seen)
+  } catch {
+    return {}
+  }
+}
+const remember = (lists: Lists) => {
+  try {
+    localStorage.setItem(K_CACHE, JSON.stringify(lists.list))
+    localStorage.setItem(K_PROGRESS, JSON.stringify(lists.progress))
+  } catch {}
 }
 const readToken = () => {
   try {
@@ -58,11 +100,11 @@ async function fetchRemote(token: string | null) {
   const body = await res.json()
   const parsed = JSON.parse(atob(String(body.content).replace(/\s/g, '')))
   const list = Array.isArray(parsed?.seen) ? parsed.seen.filter((x: unknown) => Number.isInteger(x)) : []
-  return { list: list as number[], sha: String(body.sha) }
+  return { list: list as number[], progress: cleanProgress(parsed?.progress, list), sha: String(body.sha) }
 }
 
-async function pushRemote(token: string, list: number[], sha: string) {
-  const content = JSON.stringify({ seen: list }, null, 2) + '\n'
+async function pushRemote(token: string, lists: Lists, sha: string) {
+  const content = JSON.stringify({ seen: lists.list, progress: lists.progress }, null, 2) + '\n'
   const res = await fetch(API, {
     method: 'PUT',
     headers: { ...headers(token), 'Content-Type': 'application/json' },
@@ -74,27 +116,27 @@ async function pushRemote(token: string, list: number[], sha: string) {
 }
 
 export function SeenProvider({ children }: { children: ReactNode }) {
-  const [list, setList] = useState<number[]>(readCache)
+  const [lists, setLists] = useState<Lists>(() => {
+    const list = readCache()
+    return { list, progress: readProgress(list) }
+  })
   const [mode, setMode] = useState<SyncMode>('loading')
   const [save, setSave] = useState<SaveState>('idle')
   const token = useRef<string | null>(readToken())
   const sha = useRef<string | null>(null)
   const queue = useRef<Promise<void>>(Promise.resolve())
 
-  const apply = useCallback((next: number[]) => {
-    const sorted = [...new Set(next)].sort((a, b) => a - b)
-    setList(sorted)
-    try {
-      localStorage.setItem(K_CACHE, JSON.stringify(sorted))
-    } catch {}
-    return sorted
+  const apply = useCallback((next: Lists) => {
+    const clean = { list: [...new Set(next.list)].sort((a, b) => a - b), progress: next.progress }
+    setLists(clean)
+    remember(clean)
   }, [])
 
   const load = useCallback(async () => {
     try {
       const remote = await fetchRemote(token.current)
       sha.current = remote.sha
-      apply(remote.list)
+      apply({ list: remote.list, progress: remote.progress })
       setMode(token.current ? 'editor' : 'viewer')
     } catch {
       setMode((m) => (m === 'loading' ? 'local' : m))
@@ -110,16 +152,13 @@ export function SeenProvider({ children }: { children: ReactNode }) {
 
   const canEdit = mode === 'local' || mode === 'editor'
 
-  const setSeen = useCallback(
-    (n: number, value: boolean) => {
+  const commit = useCallback(
+    (c: Change) => {
       if (!canEdit) return
-      setList((prev) => {
-        const next = value ? [...prev, n] : prev.filter((x) => x !== n)
-        const sorted = [...new Set(next)].sort((a, b) => a - b)
-        try {
-          localStorage.setItem(K_CACHE, JSON.stringify(sorted))
-        } catch {}
-        return sorted
+      setLists((prev) => {
+        const next = change(prev, c)
+        remember(next)
+        return next
       })
       if (mode !== 'editor' || !token.current) return
       // Saves run one at a time, each built on the newest copy of the shared file.
@@ -130,9 +169,7 @@ export function SeenProvider({ children }: { children: ReactNode }) {
         for (let attempt = 0; attempt < 3; attempt++) {
           try {
             const remote = await fetchRemote(t)
-            const merged = value ? [...remote.list, n] : remote.list.filter((x) => x !== n)
-            const sorted = [...new Set(merged)].sort((a, b) => a - b)
-            sha.current = await pushRemote(t, sorted, remote.sha)
+            sha.current = await pushRemote(t, change(remote, c), remote.sha)
             setSave('idle')
             return
           } catch {
@@ -143,6 +180,12 @@ export function SeenProvider({ children }: { children: ReactNode }) {
       })
     },
     [canEdit, mode],
+  )
+  const setSeen = useCallback((n: number, value: boolean) => commit({ n, to: value ? 'seen' : 'unseen' }), [commit])
+  const setEpisodes = useCallback(
+    (n: number, episodes: number, total: number) =>
+      commit({ n, to: episodes >= total ? 'seen' : episodes <= 0 ? 'unseen' : Math.round(episodes) }),
+    [commit],
   )
 
   const connect = useCallback(
@@ -178,10 +221,14 @@ export function SeenProvider({ children }: { children: ReactNode }) {
     setMode((m) => (m === 'editor' ? 'viewer' : m))
   }, [])
 
-  const seen = useMemo(() => new Set(list), [list])
+  const seen = useMemo(() => new Set(lists.list), [lists.list])
+  const progress = useMemo(
+    () => new Map(Object.entries(lists.progress).map(([k, v]) => [Number(k), v])),
+    [lists.progress],
+  )
   const value = useMemo(
-    () => ({ seen, mode, save, canEdit, setSeen, connect, disconnect }),
-    [seen, mode, save, canEdit, setSeen, connect, disconnect],
+    () => ({ seen, progress, mode, save, canEdit, setSeen, setEpisodes, connect, disconnect }),
+    [seen, progress, mode, save, canEdit, setSeen, setEpisodes, connect, disconnect],
   )
   return <SeenContext.Provider value={value}>{children}</SeenContext.Provider>
 }

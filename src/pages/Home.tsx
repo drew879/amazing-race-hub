@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react'
-import { AlertDialog, Box, Button, Checkbox, Flex, Heading, Progress, Switch, Text } from '@radix-ui/themes'
+import { AlertDialog, Box, Button, Checkbox, Flex, Heading, Progress, SegmentedControl, Text } from '@radix-ui/themes'
 import { ArrowDownIcon, ArrowUpIcon, ChevronRightIcon, Link2Icon, LockClosedIcon, MobileIcon } from '@radix-ui/react-icons'
 import { motion } from 'motion/react'
 import { headUrl, seasons, type Season } from '../data'
+import { watchOf, type Watch } from '../data/episodes'
 import { useStored } from '../lib/prefs'
 import { goSeason } from '../lib/router'
 import { useSeen } from '../lib/seen'
@@ -10,6 +11,21 @@ import { SyncDialog } from '../components/SyncDialog'
 
 type SortKey = 'season' | 'rating' | 'rank'
 type Sort = { key: SortKey; dir: 1 | -1 }
+type Filter = 'all' | Watch['state']
+const FILTERS: { value: Filter; label: string; empty: string }[] = [
+  { value: 'all', label: 'All', empty: '' },
+  { value: 'seen', label: 'Seen', empty: 'No seasons marked as seen yet.' },
+  { value: 'progress', label: 'In progress', empty: 'No season under way. Open a season and mark the episodes you have seen.' },
+  { value: 'unseen', label: 'Unseen', empty: 'Every season has been started.' },
+]
+/** The old "Seen only" switch, for a device that last used the app before the filter had four choices. */
+const firstFilter = (): Filter => {
+  try {
+    return localStorage.getItem('hub.seenOnly') === 'true' ? 'seen' : 'all'
+  } catch {
+    return 'all'
+  }
+}
 
 /** Direction a column starts in the first time it is tapped. */
 const FIRST_DIR: Record<SortKey, 1 | -1> = { season: 1, rating: -1, rank: 1 }
@@ -22,17 +38,19 @@ const sorters: Record<SortKey, (a: Season, b: Season) => number> = {
 }
 
 export function Home() {
-  const { seen, mode, save, canEdit, setSeen } = useSeen()
+  const { seen, progress, mode, save, canEdit, setSeen } = useSeen()
   const [sort, setSort] = useStored<Sort>('hub.sort', { key: 'season', dir: 1 }, (v: any) => v && v.key in sorters)
-  const [seenOnly, setSeenOnly] = useStored('hub.seenOnly', false, (v) => typeof v === 'boolean')
+  const [filter, setFilter] = useStored<Filter>('hub.filter', firstFilter(), (v) => FILTERS.some((f) => f.value === v))
   const [confirm, setConfirm] = useState<Season | null>(null)
   const [syncOpen, setSyncOpen] = useState(false)
 
+  const watches = useMemo(() => new Map(seasons.map((s) => [s.n, watchOf(s.n, seen, progress)])), [seen, progress])
   const rows = useMemo(() => {
-    const list = seasons.filter((s) => !seenOnly || seen.has(s.n))
+    const list = seasons.filter((s) => filter === 'all' || watches.get(s.n)!.state === filter)
     const by = sorters[sort.key]
     return list.sort((a, b) => by(a, b) * sort.dir || a.n - b.n)
-  }, [sort, seenOnly, seen])
+  }, [sort, filter, watches])
+  const underWay = [...watches.values()].filter((w) => w.state === 'progress').length
 
   const tapSort = (key: SortKey) =>
     setSort((s) => (s.key === key ? { key, dir: (s.dir * -1) as 1 | -1 } : { key, dir: FIRST_DIR[key] }))
@@ -40,7 +58,7 @@ export function Home() {
   const toggleSeen = (s: Season) => {
     if (!canEdit) return setSyncOpen(true)
     if (seen.has(s.n)) setSeen(s.n, false)
-    else setConfirm(s) // marking a season seen reveals its results, so it asks first
+    else setConfirm(s) // marking a season seen reveals its results, so it asks first, also for one under way
   }
 
   const SyncIcon = mode === 'editor' ? Link2Icon : mode === 'viewer' ? LockClosedIcon : MobileIcon
@@ -77,17 +95,22 @@ export function Home() {
       </header>
 
       <div className="table-head">
-        <Flex align="center" justify="between" px="1" pb="2">
-          <Text as="label" size="2" weight="medium">
-            <Flex gap="2" align="center">
-              <Switch checked={seenOnly} onCheckedChange={setSeenOnly} />
-              Seen only
-            </Flex>
-          </Text>
-          <Text size="2" color="gray">
-            {seen.size} seen · {seasons.length - seen.size} to go
-          </Text>
-        </Flex>
+        <SegmentedControl.Root
+          value={filter}
+          onValueChange={(v) => setFilter(v as Filter)}
+          size="2"
+          className="filter"
+          aria-label="Show seasons"
+        >
+          {FILTERS.map((f) => (
+            <SegmentedControl.Item key={f.value} value={f.value}>
+              {f.label}
+            </SegmentedControl.Item>
+          ))}
+        </SegmentedControl.Root>
+        <Text as="div" size="1" color="gray" align="right" className="tally">
+          {seen.size} seen{underWay > 0 ? ` · ${underWay} in progress` : ''} · {seasons.length - seen.size - underWay} to go
+        </Text>
         <div className="row cols" role="row">
           <SortButton label="Season" active={sort.key === 'season'} dir={sort.dir} onClick={() => tapSort('season')} />
           <SortButton label="Rating" active={sort.key === 'rating'} dir={sort.dir} onClick={() => tapSort('rating')} />
@@ -100,11 +123,11 @@ export function Home() {
 
       <ol className="rows">
         {rows.map((s) => (
-          <SeasonRow key={s.n} season={s} seen={seen.has(s.n)} onToggle={() => toggleSeen(s)} />
+          <SeasonRow key={s.n} season={s} watch={watches.get(s.n)!} onToggle={() => toggleSeen(s)} />
         ))}
         {rows.length === 0 && (
           <Text as="p" color="gray" size="2" align="center" my="6">
-            No seasons marked as seen yet.
+            {FILTERS.find((f) => f.value === filter)!.empty}
           </Text>
         )}
       </ol>
@@ -154,13 +177,16 @@ function SortButton(props: { label: string; active: boolean; dir: 1 | -1; onClic
   )
 }
 
-function SeasonRow({ season: s, seen, onToggle }: { season: Season; seen: boolean; onToggle: () => void }) {
+function SeasonRow({ season: s, watch, onToggle }: { season: Season; watch: Watch; onToggle: () => void }) {
+  const seen = watch.state === 'seen'
+  const underWay = watch.state === 'progress'
   return (
     <motion.li
       layout="position"
       transition={{ type: 'spring', stiffness: 420, damping: 38 }}
       className="season"
       data-seen={seen}
+      data-progress={underWay}
       data-sub={!!s.subtitle}
     >
       <button className="row season-main" onClick={() => goSeason(s.n)} aria-label={`Open Season ${s.n}`}>
@@ -187,7 +213,12 @@ function SeasonRow({ season: s, seen, onToggle }: { season: Season; seen: boolea
         <span />
       </button>
       <label className="seen-hit">
-        <Checkbox size="3" checked={seen} onCheckedChange={onToggle} aria-label={`Season ${s.n} seen`} />
+        <Checkbox
+          size="3"
+          checked={seen ? true : underWay ? 'indeterminate' : false}
+          onCheckedChange={onToggle}
+          aria-label={underWay ? `Season ${s.n} in progress. Mark the whole season as seen.` : `Season ${s.n} seen`}
+        />
       </label>
       {s.subtitle && (
         <span className="subtitle">
@@ -195,6 +226,25 @@ function SeasonRow({ season: s, seen, onToggle }: { season: Season; seen: boolea
             {s.subtitle}
           </Text>
         </span>
+      )}
+      {underWay && (
+        // A season under way shows how far along it is, and nothing about who is ahead.
+        <button className="under-way" onClick={() => goSeason(s.n)} tabIndex={-1} aria-label={`Season ${s.n}: seen ${watch.ep} of ${watch.total} episodes`}>
+          <span className="under-way-bar" aria-hidden>
+            {Array.from({ length: watch.total }, (_, i) => (
+              <i key={i} data-on={i < watch.ep} />
+            ))}
+          </span>
+          <span className="under-way-text">
+            <Text size="2" weight="medium" as="span">
+              Episode {watch.ep} of {watch.total}
+            </Text>
+            <Text size="2" as="span" className="results-link">
+              Standings
+              <ChevronRightIcon />
+            </Text>
+          </span>
+        </button>
       )}
       {seen && (
         <button className="winners" onClick={() => goSeason(s.n)} tabIndex={-1} aria-label={`Season ${s.n} winners: ${s.winner.name}`}>

@@ -113,6 +113,19 @@ button {
 .home {
   --cols: 78px minmax(0, 1fr) 40px 44px;
 }
+/* Four equal segments that still fit a narrow phone. */
+.filter {
+  width: 100%;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.filter .rt-SegmentedControlItemLabel {
+  padding: 0 4px;
+  white-space: nowrap;
+}
+.tally {
+  padding: 8px 4px 6px;
+  font-variant-numeric: tabular-nums;
+}
 .row {
   display: grid;
   grid-template-columns: var(--cols);
@@ -255,6 +268,44 @@ button {
 .season[data-sub='true'] .cell-rank {
   margin-top: 11px;
 }
+/* A season under way: how far along it is, and nothing about who is ahead. */
+.season[data-progress='true'] {
+  box-shadow: inset 0 0 0 1px var(--accent-a5);
+}
+.under-way {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 12px 12px;
+  cursor: pointer;
+}
+.under-way:focus-visible {
+  outline: 2px solid var(--focus-8);
+  outline-offset: -2px;
+  border-radius: var(--radius-4);
+}
+.under-way-bar {
+  display: flex;
+  gap: 3px;
+}
+.under-way-bar i {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--gray-a5);
+}
+.under-way-bar i[data-on='true'] {
+  background: var(--accent-9);
+}
+.under-way-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
 .winners {
   all: unset;
   box-sizing: border-box;
@@ -383,6 +434,12 @@ button {
     0 0 0 2px var(--color-background),
     0 0 0 4px var(--accent-9);
 }
+.strip-item[data-out] img {
+  filter: grayscale(1);
+}
+.strip-item[data-out]:not([data-active='true']) {
+  opacity: 0.38;
+}
 .strip-item:focus-visible {
   outline: 2px solid var(--focus-8);
   outline-offset: 3px;
@@ -471,19 +528,78 @@ button {
   opacity: 0;
 }
 /* Sits in the open corner above the stack, clear of the cards. */
-.replay-entry {
+.season-actions {
   position: absolute;
   left: 16px;
+  right: 16px;
   top: calc(env(safe-area-inset-top) + 132px);
   z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  pointer-events: none;
   transition:
     opacity 0.3s,
     transform 0.3s;
 }
-.replay-entry[data-mode='focus'] {
+.season-actions > * {
+  pointer-events: auto;
+}
+.season-actions[data-mode='focus'] {
   opacity: 0;
   transform: translateY(-6px);
+}
+.season-actions[data-mode='focus'] > * {
   pointer-events: none;
+}
+
+/* The episode picker. */
+.ep-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: 8px;
+  margin: 14px 0 12px;
+}
+.ep-chip {
+  all: unset;
+  box-sizing: border-box;
+  height: 44px;
+  border-radius: var(--radius-3);
+  display: grid;
+  place-items: center;
+  font-size: var(--font-size-3);
+  font-weight: var(--font-weight-medium);
+  font-variant-numeric: tabular-nums;
+  color: var(--gray-11);
+  background: var(--gray-a3);
+  box-shadow: inset 0 0 0 1px var(--gray-a5);
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    box-shadow 0.15s;
+}
+.ep-chip[data-on='true'] {
+  color: var(--accent-11);
+  background: var(--accent-a4);
+  box-shadow: inset 0 0 0 1px var(--accent-a7);
+}
+.ep-chip[data-last='true'] {
+  color: var(--accent-contrast);
+  background: var(--accent-9);
+  box-shadow: none;
+  font-weight: var(--font-weight-bold);
+}
+.ep-chip:focus-visible {
+  outline: 2px solid var(--focus-8);
+  outline-offset: 2px;
+}
+.ep-summary {
+  min-height: 5.4em;
+  padding: 10px 12px;
+  border-radius: var(--radius-3);
+  background: var(--gray-a2);
+  box-shadow: inset 0 0 0 1px var(--gray-a4);
 }
 .season-main-view {
   display: flex;
@@ -617,6 +733,12 @@ button {
   margin-left: 1px;
   transform: translateY(-9px);
 }
+/* A team that is out keeps its number, in a quieter badge. */
+.place[data-out] {
+  background: rgba(20, 20, 28, 0.5);
+  color: rgba(255, 255, 255, 0.72);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
 .place[data-place='1'] {
   background: linear-gradient(135deg, var(--amber-9), var(--orange-9));
   color: #1f1300;
@@ -652,5 +774,12 @@ button {
   .glow,
   .stage[data-mode='stack'] .card-float {
     animation: none;
+  }
+}
+@media (max-width: 350px) {
+  .filter .rt-SegmentedControlItemLabel {
+    padding: 0 2px;
+    font-size: var(--font-size-1);
+    letter-spacing: 0;
   }
 }
