@@ -746,10 +746,11 @@ button {
   color: rgba(255, 255, 255, 0.86);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
 }
+/* Sits to the left of the place badge, level with it. */
 .out-label {
   position: absolute;
-  top: 72px;
-  right: 12px;
+  top: 23px;
+  right: 72px;
   padding: 6px 12px 6px 13px;
   border-radius: 999px;
   font-size: 15px;
@@ -760,6 +761,10 @@ button {
   color: #fff;
   background: var(--red-9);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+}
+/* On a card further back in the stack, the name drops below that row so the two never collide. */
+.card[data-out] .card-tag {
+  top: 72px;
 }
 .place[data-place='1'] {
   background: linear-gradient(135deg, var(--amber-9), var(--orange-9));

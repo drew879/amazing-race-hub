@@ -152,8 +152,9 @@ async function pushRemote(token: string, lists: Lists, sha: string) {
 function reason(e: unknown) {
   const status = e instanceof Error ? e.message : ''
   if (status === '401') return 'GitHub did not accept the access token. It may have expired.'
-  if (status === '403' || status === '404')
-    return 'The access token cannot save to the repository. It needs Contents set to read and write.'
+  if (status === '404') return 'The access token is not allowed to reach this repository. Add the repository to the token on GitHub.'
+  if (status === '403')
+    return 'The access token can read the repository but not save to it. On GitHub, set its Contents permission to read and write.'
   if (status === '409' || status === '422') return 'The shared list changed at the same moment.'
   return 'GitHub could not be reached.'
 }
