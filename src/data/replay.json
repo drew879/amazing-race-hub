@@ -22,8 +22,8 @@
      "s1-lenny-karyn",
      "s1-pat-brenda",
      "s1-kim-leslie",
-     "s1-dave-margaretta",
      "s1-paul-amie",
+     "s1-dave-margaretta",
      "s1-kevin-drew",
      "s1-nancy-emily",
      "s1-matt-ana"
@@ -47,9 +47,9 @@
      "s1-rob-brennan",
      "s1-frank-margarita",
      "s1-kevin-drew",
-     "s1-dave-margaretta",
      "s1-paul-amie",
      "s1-nancy-emily",
+     "s1-dave-margaretta",
      "s1-lenny-karyn",
      "s1-kim-leslie"
     ],
@@ -94,8 +94,8 @@
      "s1-joe-bill",
      "s1-kevin-drew",
      "s1-nancy-emily",
-     "s1-frank-margarita",
      "s1-paul-amie",
+     "s1-frank-margarita",
      "s1-rob-brennan",
      "s1-lenny-karyn",
      "s1-dave-margaretta"
@@ -376,8 +376,8 @@
     },
     "order": [
      "s2-oswald-danny",
-     "s2-gary-dave",
      "s2-tara-wil",
+     "s2-gary-dave",
      "s2-blake-paige",
      "s2-mary-peach",
      "s2-cyndi-russell",
@@ -590,9 +590,9 @@
      "s3-michael-kathy",
      "s3-john-vito-jill",
      "s3-heather-eve",
-     "s3-andre-damon",
      "s3-dennis-andrew",
      "s3-teri-ian",
+     "s3-andre-damon",
      "s3-tramel-talicia",
      "s3-derek-drew",
      "s3-gina-sylvia"
@@ -1484,8 +1484,8 @@
      "s6-hayden-aaron",
      "s6-lori-bolo",
      "s6-adam-rebecca",
-     "s6-don-mary-jean",
      "s6-freddy-kendra",
+     "s6-don-mary-jean",
      "s6-lena-kristy",
      "s6-meredith-maria"
     ],
@@ -3391,9 +3391,9 @@
     "order": [
      "s13-nick-starr",
      "s13-toni-dallas",
-     "s13-terence-sarah",
      "s13-ken-tina",
      "s13-kelly-christy",
+     "s13-terence-sarah",
      "s13-andrew-dan",
      "s13-aja-ty"
     ],
@@ -6249,14 +6249,14 @@
     "order": [
      "s24-jet-cord",
      "s24-brendon-rachel",
-     "s24-dave-connor",
      "s24-margie-luke",
+     "s24-dave-connor",
      "s24-leo-jamal",
      "s24-mark-mallory",
      "s24-flight-time-big-easy",
+     "s24-joey-meghan",
      "s24-jessica-john",
      "s24-caroline-jennifer",
-     "s24-joey-meghan",
      "s24-natalie-nadiya"
     ],
     "out": [

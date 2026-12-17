@@ -73,6 +73,18 @@ def build(n):
         legs.append(leg)
     return {'start': route['start'], 'legs': legs}
 
+# Check-in orders where English Wikipedia's results table differs from the wiki leaderboard.
+# Wikipedia wins. Only the order changes: the same teams, the same first and last place.
+WIKIPEDIA = json.load(open(os.path.join(HERE, 'wikipedia_orders.json')))
+
+def apply_wikipedia(n, data):
+    for leg_n, order in WIKIPEDIA.get(str(n), {}).items():
+        leg = data['legs'][int(leg_n) - 1]
+        assert leg['n'] == int(leg_n) and sorted(leg['order']) == sorted(order), (n, leg_n)
+        assert leg['order'][0] == order[0] and leg['order'][-1] == order[-1], (n, leg_n)
+        leg['order'] = order
+    return data
+
 _raw = json.load(open(os.path.join(HERE, 'seasons_raw.json')))
 by_page = {int(k): {t[1]: t[2] for t in v['teams']} for k, v in _raw.items()}
 
@@ -80,7 +92,7 @@ if __name__ == '__main__':
     out = {}
     for n in range(1, 38):
         if not have_route(n): continue
-        out[str(n)] = build(n)
+        out[str(n)] = apply_wikipedia(n, build(n))
         legs = out[str(n)]['legs']
         print(n, len(legs), 'legs;', ' > '.join(l['to']['place'] for l in legs))
         for l in legs:
