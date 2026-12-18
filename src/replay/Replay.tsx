@@ -236,6 +236,8 @@ export default function Replay({ n, onClose, cut }: { n: number; onClose: () => 
   const elapsed = useRef(0)
   /** Progress of the standings reshuffle in the current board beat, 0 to 1. */
   const shuffle = useMotionValue(0)
+  /** The beat that progress belongs to. Rows of any other beat ignore it, so winding it back to 0 moves nothing. */
+  const shuffleBeat = useRef(0)
   const index = useRef(0)
   index.current = beatIndex
 
@@ -304,11 +306,12 @@ export default function Replay({ n, onClose, cut }: { n: number; onClose: () => 
       const b = model.beats[index.current]
       elapsed.current += dt
       if (b.fly) scene.current?.setPlayhead(headOf(b, elapsed.current))
-      if (b.kind === 'board') shuffle.set(Math.min(1, elapsed.current / MOVE))
+      if (b.kind === 'board' || b.kind === 'break') shuffle.set(Math.min(1, elapsed.current / MOVE))
       if (elapsed.current >= b.dur) {
         elapsed.current = 0
-        shuffle.set(0)
         index.current += 1
+        shuffleBeat.current = index.current
+        shuffle.set(0)
         setBeatIndex(index.current)
         if (model.beats[index.current].dur === Infinity) setPlaying(false)
       }
@@ -319,8 +322,9 @@ export default function Replay({ n, onClose, cut }: { n: number; onClose: () => 
 
   const jump = useCallback((to: number, play?: boolean) => {
     elapsed.current = 0
-    shuffle.set(0)
     index.current = to
+    shuffleBeat.current = to
+    shuffle.set(0)
     setBeatIndex(to)
     if (play !== undefined) setPlaying(play)
   }, [shuffle])
@@ -475,6 +479,8 @@ export default function Replay({ n, onClose, cut }: { n: number; onClose: () => 
                 index={i}
                 pitch={pitch}
                 shuffle={shuffle}
+                beat={beatIndex}
+                shuffleBeat={shuffleBeat}
                 lag={rows.length > 1 ? i / (rows.length - 1) : 0}
                 team={model.byId.get(r.id)!}
                 fx={model.fxOf.get(`${beat.leg}:${r.id}`)}
@@ -588,9 +594,12 @@ const RowView = memo(function RowView(props: {
   index: number
   pitch: number
   shuffle: MotionValue<number>
+  /** This row's beat, and the beat the reshuffle progress currently belongs to. */
+  beat: number
+  shuffleBeat: { current: number }
   lag: number
 }) {
-  const { row, team, fx, gold, index, pitch, shuffle, lag } = props
+  const { row, team, fx, gold, index, pitch, shuffle, lag, beat, shuffleBeat } = props
   const out = row.status === 'out'
   const from = row.from
   const y = useMotionValue((from ?? index) * pitch)
@@ -605,13 +614,15 @@ const RowView = memo(function RowView(props: {
     }
     // During a reshuffle the replay clock moves the row, so pause and speed apply to it too.
     const place = (v: number) => {
+      // Progress being wound back for the next beat is not this row's to follow.
+      if (shuffleBeat.current !== beat) return
       const t = Math.min(1, Math.max(0, v * (1 + STAGGER) - lag * STAGGER))
       y.set((from + (index - from) * easeInOut(t)) * pitch)
       if (t >= 1) setArrived(true)
     }
     place(shuffle.get())
     return shuffle.on('change', place)
-  }, [from, index, pitch, lag, shuffle, y])
+  }, [from, index, pitch, lag, shuffle, y, beat, shuffleBeat])
   const moved = from !== null && !arrived && row.delta ? (row.delta > 0 ? 'up' : 'down') : undefined
   const body = (
     <div className="rp-body">
