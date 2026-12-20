@@ -14,6 +14,7 @@ import { useSystemAppearance } from '../lib/appearance'
 import { GlobeScene, palettes } from './globe'
 import { replays, type ReplayData } from './data'
 import { RowView, type Fx, type Row } from './Row'
+import { dealGags, gagOf } from './gags'
 import './replay.css'
 
 // 'break' reshuffles the board to the order at the break in a leg that is still running.
@@ -37,8 +38,8 @@ const HOLD = 0.9
 /** Share of the flight that plays before the standings start to move. */
 const LEAD = 0.45
 
-/** Each elimination gets the next gag in this order, so a given team always goes out the same way. */
-const FX: Fx[] = ['sword', 'trap', 'anvil', 'smoke']
+/** How long one row takes to rise into place at the first pit stop. Matches the entrance in fx.css. */
+const RISE = 0.75
 const RAD = Math.PI / 180
 
 function angleBetween(a: { lat: number; lon: number }, b: { lat: number; lon: number }) {
@@ -49,6 +50,7 @@ function angleBetween(a: { lat: number; lon: number }, b: { lat: number; lon: nu
 }
 
 function buildModel(data: ReplayData, teams: Team[], cut?: Cut) {
+  // A fresh deal every time a replay opens, so no two viewings go the same way.
   /** Legs in the whole race, and legs this replay plays. Later legs are never read. */
   const total = data.legs.length
   const shown = cut ? Math.min(cut.legs, total) : total
@@ -62,7 +64,13 @@ function buildModel(data: ReplayData, teams: Team[], cut?: Cut) {
   const first = [0]
   // Keyed by leg and team: a team brought back can be eliminated a second time.
   const fxOf = new Map<string, Fx>()
+  const deck = dealGags(played.reduce((n, leg) => n + leg.out.length, 0))
   let gags = 0
+  /** Deals a gag to each team going out, and gives the beat room for the longest of them. */
+  const outBeat = (k: number, out: string[]): Beat => {
+    for (const id of out) fxOf.set(`${k}:${id}`, deck[gags++])
+    return { leg: k, kind: 'out', dur: Math.max(...out.map((id) => gagOf(fxOf.get(`${k}:${id}`)!).dur)) }
+  }
   played.forEach((leg, i) => {
     const k = i + 1
     const angle = angleBetween(stops[i], stops[k])
@@ -74,18 +82,13 @@ function buildModel(data: ReplayData, teams: Team[], cut?: Cut) {
     beats.push({ leg: k, kind: 'board', dur: MOVE + HOLD, fly: [flight * LEAD, flight] })
     if (!cut && k === total) {
       // A few finales start with four teams and cut one on the way to the finish line.
-      if (leg.out.length) {
-        beats.push({ leg: k, kind: 'out', dur: 3 })
-        for (const id of leg.out) fxOf.set(`${k}:${id}`, FX[gags++ % FX.length])
-      }
+      if (leg.out.length) beats.push(outBeat(k, leg.out))
       settled[k] = beats.length
       beats.push({ leg: k, kind: 'finish', dur: Infinity })
       return
     }
-    if (leg.out.length) {
-      beats.push({ leg: k, kind: 'out', dur: 3 })
-      for (const id of leg.out) fxOf.set(`${k}:${id}`, FX[gags++ % FX.length])
-    } else if (leg.saved.length) beats.push({ leg: k, kind: 'saved', dur: 2.2 })
+    if (leg.out.length) beats.push(outBeat(k, leg.out))
+    else if (leg.saved.length) beats.push({ leg: k, kind: 'saved', dur: 2.2 })
     settled[k] = beats.length
     // The last leg seen settles on the closing beat, unless a break in the next leg follows it.
     if (cut && k === shown && !mid) beats.push({ leg: k, kind: 'caught', dur: Infinity })
@@ -144,7 +147,8 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
   let ranked = true
   let from = k
   if (kind === 'intro' || k === 0 || (kind === 'travel' && k === 1)) {
-    ids = model.startOrder
+    // Nobody is on the board until the first pit stop, where the teams arrive in the order they checked in.
+    ids = []
     ranked = false
   } else if (kind === 'travel') {
     ids = lineup(k)
@@ -152,8 +156,9 @@ function boardAt(model: Model, data: ReplayData, beat: Beat) {
   } else if (settledKind) ids = after(k)
   else ids = orderOf(k)
 
-  // During the board beat each row travels from where it stood before the leg.
-  const before = kind === 'board' || kind === 'break' ? lineup(k) : null
+  // During the board beat each row travels from where it stood before the leg. At the first pit stop
+  // there is no "before": the rows make an entrance instead.
+  const before = (kind === 'board' && k > 1) || kind === 'break' ? lineup(k) : null
 
   const rows: Row[] = ids.map((id, i) => ({
     id,
@@ -380,7 +385,17 @@ export default function Replay({ n, onClose, cut }: { n: number; onClose: () => 
   const liveLeg = settledBeat || beat.kind === 'intro' ? 0 : beat.leg
   /** The last leg the timeline can play: a leg at its break counts, later legs stay locked. */
   const lastLeg = model.shown + (model.mid ? 1 : 0)
-  const style = { '--pitch': `${pitch}px`, '--speed': speed, '--beat': `${beat.dur}s` } as CSSProperties
+  /** At the first pit stop the rows rise into place one after another, the leader first. */
+  const arriving = beat.kind === 'board' && beat.leg === 1
+  /** Before that, the board's space shows who is racing, in no order at all. */
+  const waiting = rows.length === 0
+  const style = {
+    '--pitch': `${pitch}px`,
+    '--speed': speed,
+    '--beat': `${beat.dur}s`,
+    // Spaced so the last team has landed by the time the reshuffle would have ended.
+    '--stagger': `${Math.min(0.2, (MOVE - RISE) / Math.max(1, teams.length - 1)).toFixed(3)}s`,
+  } as CSSProperties
 
   return (
     <div className="rp" ref={rootRef} style={style} data-paused={!playing} data-kind={beat.kind}>
@@ -465,25 +480,48 @@ export default function Replay({ n, onClose, cut }: { n: number; onClose: () => 
           </AnimatePresence>
         </div>
 
-        <ol className="rp-board" style={{ height: rows.length * pitch }} aria-label="Standings">
+        <div className="rp-boardwrap">
+          <ol className="rp-board" style={{ height: (waiting ? teams.length : rows.length) * pitch }} aria-label="Standings">
+            <AnimatePresence initial={false}>
+              {rows.map((r, i) => (
+                <RowView
+                  key={r.id}
+                  row={r}
+                  index={i}
+                  pitch={pitch}
+                  shuffle={shuffle}
+                  beat={beatIndex}
+                  shuffleBeat={shuffleBeat}
+                  lag={rows.length > 1 ? i / (rows.length - 1) : 0}
+                  team={model.byId.get(r.id)!}
+                  fx={model.fxOf.get(`${beat.leg}:${r.id}`)}
+                  gold={atEnd && r.place === 1}
+                  enter={arriving ? 'rise' : undefined}
+                />
+              ))}
+            </AnimatePresence>
+          </ol>
           <AnimatePresence initial={false}>
-            {rows.map((r, i) => (
-              <RowView
-                key={r.id}
-                row={r}
-                index={i}
-                pitch={pitch}
-                shuffle={shuffle}
-                beat={beatIndex}
-                shuffleBeat={shuffleBeat}
-                lag={rows.length > 1 ? i / (rows.length - 1) : 0}
-                team={model.byId.get(r.id)!}
-                fx={model.fxOf.get(`${beat.leg}:${r.id}`)}
-                gold={atEnd && r.place === 1}
-              />
-            ))}
+            {waiting && (
+              <motion.div
+                className="rp-field"
+                aria-label={`${teams.length} teams at the starting line`}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0, scale: 0.94, transition: { duration: 0.3 } }}
+              >
+                <Text as="div" size="1" color="gray" className="rp-field-label">
+                  {teams.length} teams
+                </Text>
+                <div className="rp-field-faces">
+                  {model.startOrder.map((id) => (
+                    <img key={id} src={thumbUrl(id)} alt={model.byId.get(id)?.name ?? ''} draggable={false} />
+                  ))}
+                </div>
+              </motion.div>
+            )}
           </AnimatePresence>
-        </ol>
+        </div>
 
         <div className="rp-outs" data-empty={outs.length === 0} aria-label="Eliminated teams">
           <Text size="1" color="gray" className="rp-outs-label">

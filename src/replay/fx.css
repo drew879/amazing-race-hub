@@ -1535,20 +1535,28 @@
 /* ---------- First-leg entrances: rows arrive in finishing order, the leader first ---------- */
 .rp-row[data-enter] .rp-body {
   animation-duration: calc(0.75s / var(--speed));
-  animation-delay: calc(var(--i) * 0.2s / var(--speed));
+  animation-delay: calc(var(--i) * var(--stagger, 0.2s) / var(--speed));
   animation-fill-mode: both;
 }
 .rp-row[data-enter='rise'] .rp-body {
   animation-name: fx-enter-rise;
-  animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1.12);
 }
+/* Up from below, slowing into its slot. It passes the slot by a few pixels and settles: a nudge, not a bounce. */
 @keyframes fx-enter-rise {
   from {
     transform: translateY(100vh);
     opacity: 0;
+    animation-timing-function: cubic-bezier(0.16, 0.8, 0.3, 1);
   }
-  35% {
+  30% {
     opacity: 1;
+  }
+  80% {
+    transform: translateY(-4px);
+    animation-timing-function: ease-in-out;
+  }
+  to {
+    transform: none;
   }
 }
 .rp-row[data-enter='sides'] .rp-body {

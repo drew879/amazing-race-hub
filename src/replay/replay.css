@@ -142,6 +142,40 @@
 }
 
 /* ---------- Standings ---------- */
+.rp-boardwrap {
+  position: relative;
+  flex: none;
+}
+/* Before the first pit stop: everyone who is racing, in no order. */
+.rp-field {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 20px;
+}
+.rp-field-label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: var(--font-weight-bold);
+}
+.rp-field-faces {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 400px;
+}
+.rp-field-faces img {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-3);
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--gray-a5);
+}
 .rp-board {
   position: relative;
   flex: none;
@@ -368,8 +402,6 @@
   animation-play-state: paused !important;
 }
 .rp-half,
-.rp-clip,
-.rp-hole,
 .rp-slash,
 .rp-puffs {
   position: absolute;
@@ -485,57 +517,6 @@
   100% {
     left: calc(100% + 40px);
     top: -10%;
-    opacity: 0;
-  }
-}
-
-/* Trapdoor: the floor opens, the team hangs in the air long enough to notice, then drops. */
-.rp-clip {
-  clip-path: inset(-40px 0 0 0 round var(--radius-3));
-}
-.rp-clip .rp-body {
-  animation: rp-drop var(--d) both;
-}
-@keyframes rp-drop {
-  0%,
-  26% {
-    transform: none;
-  }
-  30% {
-    transform: translateY(-6px) rotate(-1deg);
-  }
-  35% {
-    transform: translateY(-6px) rotate(1deg);
-  }
-  40% {
-    transform: translateY(-5px) rotate(-0.6deg);
-    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
-  }
-  56%,
-  100% {
-    transform: translateY(160%) rotate(3deg);
-  }
-}
-.rp-hole {
-  border-radius: var(--radius-3);
-  background: #06070d;
-  box-shadow: inset 0 5px 12px rgba(0, 0, 0, 0.9);
-  animation: rp-hole var(--d) both;
-}
-@keyframes rp-hole {
-  0%,
-  24% {
-    transform: scaleX(0);
-    opacity: 0;
-  }
-  30%,
-  60% {
-    transform: scaleX(1);
-    opacity: 0.92;
-  }
-  70%,
-  100% {
-    transform: scaleX(0);
     opacity: 0;
   }
 }
@@ -746,7 +727,6 @@
   .rp-sword,
   .rp-anvil,
   .rp-slash,
-  .rp-hole,
   .rp-puffs,
   .rp-dust,
   .rp-half-b {

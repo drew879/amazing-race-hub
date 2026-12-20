@@ -1,9 +1,8 @@
 import type { CSSProperties, ReactNode } from 'react'
 
-/** Every way a team can leave the board. The first four are the ones the replay has always had. */
+/** Every way a team can leave the board. */
 export type Fx =
   | 'sword'
-  | 'trap'
   | 'anvil'
   | 'smoke'
   | 'boulder'
@@ -29,7 +28,6 @@ export type Gag = {
 
 export const GAGS: Gag[] = [
   { id: 'sword', name: 'Sword', blurb: 'A blade slices the row corner to corner.', dur: 3 },
-  { id: 'trap', name: 'Trapdoor (old)', blurb: 'The floor opens and the row drops.', dur: 3 },
   { id: 'anvil', name: 'Anvil', blurb: 'An anvil lands on the row.', dur: 3 },
   { id: 'smoke', name: 'Puff of smoke', blurb: 'Gone in a small cloud.', dur: 3 },
   { id: 'boulder', name: 'Boulder', blurb: 'A boulder rolls through and flattens the row.', dur: 3.4 },
@@ -42,9 +40,27 @@ export const GAGS: Gag[] = [
   { id: 'balloons', name: 'Balloons', blurb: 'Three balloons carry the row off into the sky.', dur: 4.4 },
   { id: 'wreck', name: 'Wrecking ball', blurb: 'A wrecking ball swings in and knocks the row off the screen.', dur: 3.6 },
   { id: 'shred', name: 'Shredder', blurb: 'The row feeds into a paper shredder and comes out in strips.', dur: 4.2 },
-  { id: 'trapdoor', name: 'Trapdoor (redone)', blurb: 'Two doors swing open, the row hangs for a beat, then drops.', dur: 3.4 },
+  { id: 'trapdoor', name: 'Trapdoor', blurb: 'Two doors swing open, the row hangs for a beat, then drops.', dur: 3.4 },
 ]
 export const gagOf = (id: Fx) => GAGS.find((g) => g.id === id)!
+
+/**
+ * Deals `count` gags in a random order. Every gag is used once before any comes round again,
+ * and the same gag never plays twice in a row.
+ */
+export function dealGags(count: number, random: () => number = Math.random): Fx[] {
+  const dealt: Fx[] = []
+  while (dealt.length < count) {
+    const deck = GAGS.map((g) => g.id)
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1))
+      ;[deck[i], deck[j]] = [deck[j], deck[i]]
+    }
+    if (dealt.length && deck[0] === dealt[dealt.length - 1]) [deck[0], deck[1]] = [deck[1], deck[0]]
+    dealt.push(...deck)
+  }
+  return dealt.slice(0, count)
+}
 
 const v = (vars: Record<string, string | number>) => vars as CSSProperties
 const many = (n: number, style?: (i: number) => Record<string, string | number>) =>

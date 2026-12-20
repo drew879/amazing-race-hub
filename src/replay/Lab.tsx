@@ -8,18 +8,14 @@ import { RowView, type Row } from './Row'
 import { GAGS, gagOf, type Fx } from './gags'
 import './lab.css'
 
-/** A place to try every elimination gag and first-leg entrance on a small board, before any of it goes into the replay. */
+/** A place to play any elimination gag, or the first-leg entrance, on a small board. */
 const GROUPS: { title: string; note: string; ids: Fx[] }[] = [
   { title: 'Your ideas', note: 'The five you and Aidan came up with.', ids: ['boulder', 'monster', 'blackhole', 'fire', 'tilt'] },
   { title: 'Five more', note: 'Mine, built in the same spirit.', ids: ['ufo', 'ice', 'balloons', 'wreck', 'shred'] },
-  {
-    title: 'In the replay today',
-    note: 'The four it has now, plus a clearer take on the trapdoor.',
-    ids: ['sword', 'anvil', 'smoke', 'trap', 'trapdoor'],
-  },
+  { title: 'The originals', note: 'With the trapdoor rebuilt so it reads as one.', ids: ['sword', 'anvil', 'smoke', 'trapdoor'] },
 ]
 const ENTRANCES = [
-  { id: 'rise', name: 'Up from the bottom', blurb: 'One at a time, first place first.' },
+  { id: 'rise', name: 'Up from the bottom', blurb: 'One at a time, first place first. This is the one the replay uses.' },
   { id: 'sides', name: 'From all sides', blurb: 'Each team arrives its own way: spinning, dropping, skidding, zooming, flipping.' },
 ] as const
 type Entrance = (typeof ENTRANCES)[number]['id']
@@ -109,7 +105,7 @@ export default function Lab() {
               Elimination lab
             </Heading>
             <Text size="1" color="gray">
-              Try them before they go in
+              Every way off the board
             </Text>
           </div>
           <span />
@@ -195,7 +191,7 @@ export default function Lab() {
             First leg: how the teams arrive
           </Heading>
           <Text as="p" size="1" color="gray">
-            Two ways for the board to fill in at the first pit stop, in finishing order.
+            How the board fills in at the first pit stop, in finishing order.
           </Text>
           <div className="lab-list">
             {ENTRANCES.map((e) => (
@@ -208,7 +204,7 @@ export default function Lab() {
         </section>
 
         <Text as="p" size="1" color="gray" align="center" className="lab-foot">
-          Nothing here changes the replay yet. {GAGS.length} gags, and counting.
+          All {GAGS.length} gags are in the replay, dealt in a new random order each time it opens.
         </Text>
       </div>
     </div>

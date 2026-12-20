@@ -2,7 +2,7 @@ import { memo, useEffect, useState, type CSSProperties } from 'react'
 import { animate, motion, useMotionValue, type MotionValue } from 'motion/react'
 import { TriangleDownIcon, TriangleUpIcon } from '@radix-ui/react-icons'
 import { thumbUrl, type Team } from '../data'
-import { gagMarkup, type Fx } from './gags'
+import { gagMarkup, gagOf, type Fx } from './gags'
 import './replay.css'
 import './fx.css'
 
@@ -84,7 +84,14 @@ export const RowView = memo(function RowView(props: {
   return (
     <motion.li
       className="rp-row"
-      style={{ y, '--i': index } as unknown as CSSProperties & { y: MotionValue<number> }}
+      style={
+        {
+          y,
+          '--i': index,
+          // A gag runs for its own length, even when two teams go out on the same beat.
+          ...(out && fx ? { '--d': `calc(${gagOf(fx).dur}s / var(--speed))` } : {}),
+        } as unknown as CSSProperties & { y: MotionValue<number> }
+      }
       data-status={row.status}
       data-enter={enter}
       data-enter-v={enter === 'sides' ? index % 5 : undefined}
@@ -101,11 +108,6 @@ export const RowView = memo(function RowView(props: {
           <div className="rp-half rp-half-b">{body}</div>
           <span className="rp-slash" aria-hidden />
           <Sword />
-        </>
-      ) : out && fx === 'trap' ? (
-        <>
-          <span className="rp-hole" aria-hidden />
-          <div className="rp-clip">{body}</div>
         </>
       ) : out && fx === 'anvil' ? (
         <>
