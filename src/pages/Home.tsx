@@ -5,7 +5,7 @@ import { motion } from 'motion/react'
 import { headUrl, seasons, type Season } from '../data'
 import { watchOf, type Watch } from '../data/episodes'
 import { useStored } from '../lib/prefs'
-import { goSeason } from '../lib/router'
+import { goLab, goSeason } from '../lib/router'
 import { useSeen } from '../lib/seen'
 import { SyncDialog } from '../components/SyncDialog'
 
@@ -135,6 +135,11 @@ export function Home() {
       <Text as="p" size="1" color="gray" mt="5" align="center">
         Rankings and ratings from a post on r/TheAmazingRace. Team details and photos via the Amazing Race Wiki.
       </Text>
+      <Flex justify="center" mt="3">
+        <Button variant="ghost" size="1" onClick={goLab}>
+          Elimination lab
+        </Button>
+      </Flex>
 
       <AlertDialog.Root open={!!confirm} onOpenChange={(o) => !o && setConfirm(null)}>
         <AlertDialog.Content maxWidth="400px">

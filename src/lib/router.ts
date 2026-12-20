@@ -1,11 +1,12 @@
 import { useSyncExternalStore } from 'react'
 
-export type Route = { name: 'home' } | { name: 'season'; n: number; replay: boolean }
+export type Route = { name: 'home' } | { name: 'lab' } | { name: 'season'; n: number; replay: boolean }
 
 function parse(hash: string): Route {
   // Plain names only (#season-17), so links survive any host that rewrites fancier hashes.
   const m = hash.match(/^#season-(\d+)(-replay)?$/)
   if (m) return { name: 'season', n: Number(m[1]), replay: !!m[2] }
+  if (hash === '#lab') return { name: 'lab' }
   return { name: 'home' }
 }
 
@@ -25,6 +26,11 @@ let navigated = false
 export function goSeason(n: number) {
   navigated = true
   window.location.hash = `#season-${n}`
+}
+
+export function goLab() {
+  navigated = true
+  window.location.hash = '#lab'
 }
 
 export function goHome() {

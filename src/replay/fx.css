@@ -1,0 +1,1623 @@
+/* The newer elimination gags, and the first-leg entrances. Each gag runs once over --d, the length of its beat.
+   Like the older ones in replay.css: a moment for the bad news to sink in, then the gag, then nothing left. */
+.rp-row {
+  --h: calc(var(--pitch) - 4px);
+}
+.fx-box {
+  position: absolute;
+  inset: 0 0 4px 0;
+}
+.fx-prop {
+  pointer-events: none;
+}
+
+/* ---------- Boulder: rolls through and leaves the row flat ---------- */
+.rp-row[data-fx='boulder'] .fx-wipe {
+  animation: fx-boulder-wipe var(--d) linear both;
+}
+.rp-row[data-fx='boulder'] .rp-body {
+  animation: fx-rumble var(--d) linear both;
+}
+@keyframes fx-boulder-wipe {
+  0%,
+  32.9% {
+    clip-path: inset(-6px 0 -6px 0);
+  }
+  59.4%,
+  100% {
+    clip-path: inset(-6px 0 -6px 100%);
+  }
+}
+@keyframes fx-rumble {
+  0%,
+  24%,
+  33%,
+  100% {
+    translate: 0 0;
+  }
+  25.5%,
+  28.5%,
+  31.5% {
+    translate: 0 -1.5px;
+  }
+  27%,
+  30% {
+    translate: 0 1.5px;
+  }
+}
+.fx-boulder {
+  position: absolute;
+  top: 50%;
+  left: -30%;
+  width: calc(var(--h) * 2.9);
+  height: calc(var(--h) * 2.9);
+  margin: calc(var(--h) * -2.4) 0 0 calc(var(--h) * -1.45);
+  filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.35));
+  animation: fx-boulder-roll var(--d) linear both;
+}
+@keyframes fx-boulder-roll {
+  0%,
+  23% {
+    left: -30%;
+    rotate: 0deg;
+    opacity: 0;
+  }
+  25% {
+    left: -30%;
+    rotate: 0deg;
+    opacity: 1;
+  }
+  66% {
+    left: 125%;
+    rotate: 760deg;
+    opacity: 1;
+  }
+  68%,
+  100% {
+    left: 125%;
+    rotate: 760deg;
+    opacity: 0;
+  }
+}
+.fx-flat {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 5px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--red-9);
+  opacity: 0.75;
+  animation: fx-boulder-flat var(--d) linear both;
+}
+@keyframes fx-boulder-flat {
+  0%,
+  32.9% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.75;
+  }
+  59.4%,
+  74% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0.75;
+  }
+  88%,
+  100% {
+    clip-path: inset(0 0 0 0);
+    opacity: 0;
+  }
+}
+
+/* ---------- Monster: runs across, eating the row a bite at a time ---------- */
+.rp-row[data-fx='monster'] .fx-wipe {
+  animation: fx-monster-wipe var(--d) both;
+}
+@keyframes fx-monster-wipe {
+  0%,
+  28.6% {
+    clip-path: inset(-6px 0 -6px 0);
+    animation-timing-function: steps(9, jump-end);
+  }
+  61.4%,
+  100% {
+    clip-path: inset(-6px 0 -6px 100%);
+  }
+}
+.fx-monster {
+  position: absolute;
+  top: 50%;
+  left: -8%;
+  width: calc(var(--h) * 3.1);
+  height: calc(var(--h) * 2.6);
+  /* `left` marks the front of its mouth. */
+  margin: calc(var(--h) * -1.56) 0 0 calc(var(--h) * -2.9);
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.3));
+  animation: fx-monster-run var(--d) linear both;
+}
+.fx-monster svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: fx-bob calc(0.2s / var(--speed)) ease-in-out infinite alternate;
+}
+@keyframes fx-monster-run {
+  0%,
+  23% {
+    left: -8%;
+    opacity: 0;
+  }
+  26% {
+    left: -8%;
+    opacity: 1;
+  }
+  64%,
+  80% {
+    left: 108%;
+    opacity: 1;
+    animation-timing-function: ease-in;
+  }
+  94%,
+  100% {
+    left: 170%;
+    opacity: 0;
+  }
+}
+@keyframes fx-bob {
+  to {
+    translate: 0 -3px;
+  }
+}
+.fx-jaw {
+  transform-box: view-box;
+  transform-origin: 32px 58px;
+}
+.fx-jaw-a {
+  animation: fx-chomp-a calc(0.2s / var(--speed)) ease-in-out infinite alternate;
+}
+.fx-jaw-b {
+  animation: fx-chomp-b calc(0.2s / var(--speed)) ease-in-out infinite alternate;
+}
+@keyframes fx-chomp-a {
+  from {
+    rotate: 3deg;
+  }
+  to {
+    rotate: -19deg;
+  }
+}
+@keyframes fx-chomp-b {
+  from {
+    rotate: -3deg;
+  }
+  to {
+    rotate: 13deg;
+  }
+}
+.fx-foot {
+  animation: fx-step calc(0.2s / var(--speed)) ease-in-out infinite alternate;
+}
+.fx-foot-b {
+  animation-direction: alternate-reverse;
+}
+@keyframes fx-step {
+  to {
+    translate: 5px -5px;
+  }
+}
+.fx-crumbs i {
+  position: absolute;
+  left: calc(8% + var(--i) * 13.5%);
+  top: 55%;
+  width: 5px;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--gray-9);
+  opacity: 0;
+  animation: fx-crumb var(--d) both;
+  animation-delay: calc(var(--i) * var(--d) * 0.044);
+}
+.fx-crumbs i:nth-child(odd) {
+  top: 30%;
+  width: 4px;
+  height: 4px;
+  background: var(--red-9);
+}
+@keyframes fx-crumb {
+  0%,
+  31% {
+    transform: none;
+    opacity: 0;
+  }
+  33% {
+    transform: translate(-6px, -8px) rotate(40deg);
+    opacity: 1;
+  }
+  46%,
+  100% {
+    transform: translate(-14px, 26px) rotate(220deg);
+    opacity: 0;
+  }
+}
+.fx-burp {
+  position: absolute;
+  right: -4px;
+  bottom: calc(100% + var(--h) * 0.9);
+  padding: 3px 9px 4px;
+  border-radius: 999px 999px 999px 4px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #2a1757;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transform-origin: 0 100%;
+  animation: fx-burp var(--d) both;
+}
+@keyframes fx-burp {
+  0%,
+  66% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.15) rotate(-6deg);
+    opacity: 1;
+  }
+  73%,
+  80% {
+    transform: scale(1) rotate(-4deg);
+    opacity: 1;
+  }
+  85%,
+  100% {
+    transform: scale(0.6) translateY(-10px);
+    opacity: 0;
+  }
+}
+
+/* ---------- Black hole: opens in the middle and swallows the row ---------- */
+.fx-hole {
+  position: absolute;
+  left: 50%;
+  top: calc(50% - 2px);
+  width: calc(var(--h) * 3);
+  height: calc(var(--h) * 3);
+  margin: calc(var(--h) * -1.5) 0 0 calc(var(--h) * -1.5);
+  animation: fx-hole var(--d) both;
+}
+.fx-hole i {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #ffb13d, #ff4fa3, #7b5cff, #23c4ff, #fff3c4, #ffb13d);
+  -webkit-mask-image: radial-gradient(circle, transparent 30%, #000 36%, #000 52%, transparent 70%);
+  mask-image: radial-gradient(circle, transparent 30%, #000 36%, #000 52%, transparent 70%);
+  filter: blur(1px);
+  animation: fx-spin calc(0.75s / var(--speed)) linear infinite;
+}
+.fx-hole b {
+  position: absolute;
+  inset: 28%;
+  border-radius: 50%;
+  background: #000;
+  box-shadow:
+    0 0 0 1.5px rgba(255, 226, 170, 0.95),
+    0 0 14px 5px rgba(0, 0, 0, 0.7);
+}
+@keyframes fx-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes fx-hole {
+  0%,
+  22% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  31% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  35%,
+  56% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  63% {
+    transform: scale(1.3);
+    opacity: 1;
+  }
+  68% {
+    transform: scale(1.05);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.3);
+  }
+  78%,
+  100% {
+    transform: scale(0);
+    opacity: 0;
+  }
+}
+.fx-suck {
+  transform-origin: 50% 50%;
+  animation: fx-suck var(--d) both;
+}
+@keyframes fx-suck {
+  0%,
+  33% {
+    transform: none;
+  }
+  /* The ends are pulled in first, then the whole row spirals down the drain. */
+  44% {
+    transform: scaleX(0.62) scaleY(1.18) rotate(-4deg);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.5);
+  }
+  62%,
+  100% {
+    transform: scale(0) rotate(-560deg);
+  }
+}
+
+/* ---------- Match: lit at one corner, burns across, falls to ash ---------- */
+.fx-burn {
+  animation: fx-burn var(--d) both;
+}
+@keyframes fx-burn {
+  0%,
+  61% {
+    opacity: 1;
+  }
+  62%,
+  100% {
+    opacity: 0;
+  }
+}
+.fx-char {
+  border-radius: var(--radius-3);
+  background: linear-gradient(#33221a, #120c09);
+  transform-origin: 50% 100%;
+  animation: fx-char var(--d) linear both;
+}
+.fx-char::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(circle at 20% 40%, #6d6d6d 0 2px, transparent 3px), radial-gradient(circle at 62% 70%, #777 0 2px, transparent 3px),
+    radial-gradient(circle at 84% 30%, #6a6a6a 0 2px, transparent 3px), linear-gradient(#b4b4b4, #8c8c8c);
+  opacity: 0;
+  animation: fx-ashen var(--d) both;
+}
+@keyframes fx-char {
+  0%,
+  28% {
+    clip-path: inset(0 100% 0 0);
+    transform: none;
+    opacity: 1;
+  }
+  62%,
+  72% {
+    clip-path: inset(0 0 0 0);
+    transform: none;
+    opacity: 1;
+    animation-timing-function: ease-in;
+  }
+  86% {
+    clip-path: inset(0 0 0 0);
+    transform: translateY(20%) scaleY(0.16);
+    opacity: 1;
+  }
+  96%,
+  100% {
+    clip-path: inset(0 0 0 0);
+    transform: translateY(20%) scaleY(0.16);
+    opacity: 0;
+  }
+}
+@keyframes fx-ashen {
+  0%,
+  62% {
+    opacity: 0;
+  }
+  70%,
+  100% {
+    opacity: 1;
+  }
+}
+.fx-ember {
+  position: absolute;
+  top: -1px;
+  bottom: 3px;
+  left: 0;
+  width: 7px;
+  margin-left: -5px;
+  border-radius: 3px;
+  background: linear-gradient(to right, transparent, #ffb347 40%, #ff4a12);
+  box-shadow: 0 0 10px 3px rgba(255, 120, 30, 0.75);
+  animation: fx-ember var(--d) linear both;
+}
+@keyframes fx-ember {
+  0%,
+  27% {
+    left: 0;
+    opacity: 0;
+  }
+  28% {
+    left: 0;
+    opacity: 1;
+  }
+  62% {
+    left: 100%;
+    opacity: 1;
+  }
+  64%,
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+.fx-flames {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--h) * 0.45 + 4px);
+  height: 0;
+}
+.fx-flames i {
+  position: absolute;
+  left: calc(var(--i) * 11.5% - 1%);
+  bottom: 0;
+  width: calc(var(--h) * 0.95);
+  height: calc(var(--h) * 1.7);
+  transform-origin: 50% 100%;
+  /* Each flame catches a moment after the one before it. They all die down together once the row is charred. */
+  animation:
+    fx-flame var(--d) both,
+    fx-flame-out var(--d) both;
+  animation-delay: calc(var(--i) * var(--d) * 0.038), 0s;
+}
+.fx-flames i:nth-child(even) {
+  height: calc(var(--h) * 1.35);
+}
+.fx-flames b {
+  position: absolute;
+  inset: 0;
+  border-radius: 50% 50% 50% 50% / 72% 72% 28% 28%;
+  background: radial-gradient(ellipse 50% 60% at 50% 78%, #fffbd1 0 22%, #ffd84a 42%, #ff8a1e 68%, #ff3d12 92%);
+  box-shadow: 0 0 10px 2px rgba(255, 110, 20, 0.55);
+  transform-origin: 50% 100%;
+  animation: fx-flicker calc(0.17s / var(--speed)) ease-in-out infinite alternate;
+  animation-delay: calc(var(--i) * -0.07s);
+}
+@keyframes fx-flame {
+  0%,
+  27% {
+    scale: 0;
+  }
+  30.5% {
+    scale: 1.15;
+  }
+  33%,
+  100% {
+    scale: 1;
+  }
+}
+@keyframes fx-flame-out {
+  0%,
+  63% {
+    opacity: 1;
+    translate: 0 0;
+  }
+  73%,
+  100% {
+    opacity: 0;
+    translate: 0 6px;
+  }
+}
+@keyframes fx-flicker {
+  from {
+    transform: scaleY(0.84) skewX(-7deg);
+  }
+  to {
+    transform: scaleY(1.12) skewX(6deg);
+  }
+}
+.fx-match {
+  position: absolute;
+  left: -2px;
+  top: calc(100% - 8px);
+  width: 10px;
+  height: 40px;
+  transform-origin: 50% 0;
+  animation: fx-match var(--d) both;
+}
+.fx-match svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* The match's own flame. */
+.fx-match i {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% - 6px);
+  width: 11px;
+  height: 17px;
+  margin-left: -5.5px;
+  border-radius: 50% 50% 50% 50% / 72% 72% 28% 28%;
+  background: radial-gradient(ellipse 50% 60% at 50% 78%, #fffbd1 0 22%, #ffd84a 42%, #ff8a1e 68%, #ff3d12 92%);
+  transform-origin: 50% 100%;
+  animation: fx-flicker calc(0.17s / var(--speed)) ease-in-out infinite alternate;
+}
+@keyframes fx-match {
+  0%,
+  16% {
+    transform: translate(-46px, 44px) rotate(-38deg);
+    opacity: 0;
+  }
+  19% {
+    transform: translate(-30px, 30px) rotate(-38deg);
+    opacity: 1;
+  }
+  25%,
+  31% {
+    transform: translate(0, 0) rotate(-38deg);
+    opacity: 1;
+  }
+  38%,
+  100% {
+    transform: translate(-50px, 48px) rotate(-38deg);
+    opacity: 0;
+  }
+}
+.fx-ash i {
+  position: absolute;
+  left: calc(6% + var(--i) * 11%);
+  top: 50%;
+  width: calc(4px * var(--s));
+  height: calc(4px * var(--s));
+  border-radius: 50%;
+  background: #9a9a9a;
+  opacity: 0;
+  animation: fx-ash var(--d) both;
+  animation-delay: calc(var(--i) * var(--d) * 0.008);
+}
+@keyframes fx-ash {
+  0%,
+  72% {
+    transform: none;
+    opacity: 0;
+  }
+  76% {
+    transform: translate(calc(var(--x) * 0.3), 4px);
+    opacity: 0.9;
+  }
+  96%,
+  100% {
+    transform: translate(var(--x), calc(var(--h) * 2.2));
+    opacity: 0;
+  }
+}
+
+/* ---------- Tilt: one end drops, everything slides off, then the row itself goes ---------- */
+.fx-plank {
+  container-type: inline-size;
+  transform-origin: 8px 50%;
+  animation: fx-tilt var(--d) both;
+}
+.fx-letters {
+  overflow: visible;
+  white-space: pre;
+}
+.fx-slide {
+  display: inline-block;
+  animation: fx-slide var(--d) both;
+  animation-delay: calc(var(--t) * var(--d));
+}
+/* The number and photo keep their grid cells while they slide. */
+.rp-body > .fx-slide {
+  display: grid;
+  place-items: center;
+}
+@keyframes fx-tilt {
+  0%,
+  18% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  23% {
+    transform: rotate(18deg);
+  }
+  25.5% {
+    transform: rotate(13deg);
+  }
+  28%,
+  79% {
+    transform: rotate(15deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  100% {
+    transform: translate(40px, 110vh) rotate(64deg);
+    opacity: 1;
+  }
+}
+@keyframes fx-slide {
+  0%,
+  27% {
+    transform: none;
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  42% {
+    transform: translateX(104cqi);
+    opacity: 1;
+    animation-timing-function: ease-in;
+  }
+  53% {
+    transform: translate(122cqi, 70vh) rotate(130deg);
+    opacity: 1;
+  }
+  54%,
+  100% {
+    transform: translate(122cqi, 70vh) rotate(130deg);
+    opacity: 0;
+  }
+}
+/* The bolt that was holding the left-hand end. */
+.fx-bolt {
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #e8ecf4, #7c8598);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3);
+  animation: fx-bolt var(--d) both;
+}
+@keyframes fx-bolt {
+  0%,
+  17% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  19%,
+  77% {
+    transform: scale(1);
+    opacity: 1;
+    animation-timing-function: ease-out;
+  }
+  88%,
+  100% {
+    transform: translate(-30px, -70px) scale(1) rotate(400deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- UFO: hovers over the row and beams it up ---------- */
+.fx-ufo {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--h) * -2.5);
+  width: calc(var(--h) * 3.6);
+  height: calc(var(--h) * 1.92);
+  margin-left: calc(var(--h) * -1.8);
+  filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.3));
+  animation: fx-ufo var(--d) both;
+}
+.fx-lights circle {
+  fill: #ffe066;
+  animation: fx-blink calc(0.3s / var(--speed)) steps(1) infinite;
+}
+.fx-lights circle:nth-child(even) {
+  animation-delay: calc(-0.15s / var(--speed));
+}
+@keyframes fx-blink {
+  50% {
+    fill: #ff5d5d;
+  }
+}
+@keyframes fx-ufo {
+  0%,
+  15% {
+    transform: translate(70vw, -45vh) rotate(-24deg);
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  16% {
+    transform: translate(70vw, -45vh) rotate(-24deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  27% {
+    transform: translate(0, 0) rotate(7deg);
+    opacity: 1;
+  }
+  30% {
+    transform: translate(0, 0) rotate(-3deg);
+  }
+  33% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  45% {
+    transform: translate(0, -3px) rotate(0deg);
+  }
+  56% {
+    transform: translate(0, 2px) rotate(0deg);
+  }
+  68% {
+    transform: translate(0, -2px) rotate(0deg);
+    opacity: 1;
+  }
+  72% {
+    transform: translate(6px, -4px) rotate(16deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  86%,
+  100% {
+    transform: translate(-75vw, -50vh) rotate(26deg) scale(0.6);
+    opacity: 0;
+  }
+}
+.fx-beam {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--h) * -0.95);
+  width: calc(var(--h) * 4.4);
+  height: calc(var(--h) * 1.95 + 2px);
+  margin-left: calc(var(--h) * -2.2);
+  clip-path: polygon(41% 0, 59% 0, 100% 100%, 0 100%);
+  background: linear-gradient(rgba(150, 255, 196, 0.95), rgba(150, 255, 226, 0.28));
+  transform-origin: 50% 0;
+  animation: fx-beam var(--d) both;
+}
+@keyframes fx-beam {
+  0%,
+  33% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  36% {
+    transform: scaleY(1);
+    opacity: 0.9;
+  }
+  37% {
+    opacity: 0.45;
+  }
+  38%,
+  64% {
+    transform: scaleY(1);
+    opacity: 0.9;
+  }
+  67%,
+  100% {
+    transform: scaleY(1);
+    opacity: 0;
+  }
+}
+.fx-abduct {
+  transform-origin: 50% 0;
+  animation: fx-abduct var(--d) both;
+}
+@keyframes fx-abduct {
+  0%,
+  37% {
+    transform: none;
+    opacity: 1;
+  }
+  41% {
+    transform: translateY(-3px) rotate(1.5deg);
+  }
+  44% {
+    transform: translateY(-4px) rotate(-1.5deg);
+    animation-timing-function: ease-in;
+  }
+  52% {
+    transform: translateY(calc(var(--h) * -0.35)) scaleX(0.34) scaleY(0.8) rotate(3deg);
+    opacity: 1;
+  }
+  63% {
+    transform: translateY(calc(var(--h) * -1.35)) scale(0.05) rotate(-8deg);
+    opacity: 1;
+  }
+  64%,
+  100% {
+    transform: translateY(calc(var(--h) * -1.35)) scale(0.05);
+    opacity: 0;
+  }
+}
+
+/* ---------- Deep freeze: ices over, cracks, shatters ---------- */
+.fx-freeze {
+  animation: fx-freeze var(--d) both;
+}
+@keyframes fx-freeze {
+  0%,
+  19%,
+  27%,
+  54% {
+    transform: none;
+    opacity: 1;
+  }
+  21%,
+  25% {
+    transform: translateX(-1.5px);
+  }
+  23% {
+    transform: translateX(1.5px);
+  }
+  56%,
+  58.5% {
+    transform: translate(-1.5px, 1px);
+    opacity: 1;
+  }
+  57%,
+  59.5% {
+    transform: translate(1.5px, -1px);
+    opacity: 1;
+  }
+  60%,
+  100% {
+    transform: none;
+    opacity: 0;
+  }
+}
+.fx-frost {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-3);
+  background: linear-gradient(
+    112deg,
+    rgba(222, 245, 255, 0.86),
+    rgba(150, 212, 255, 0.62) 30%,
+    rgba(240, 252, 255, 0.9) 48%,
+    rgba(136, 200, 250, 0.66) 70%,
+    rgba(226, 246, 255, 0.86)
+  );
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.95),
+    inset 0 2px 5px rgba(255, 255, 255, 0.85),
+    0 0 10px rgba(120, 200, 255, 0.5);
+  animation: fx-frost var(--d) linear both;
+}
+@keyframes fx-frost {
+  0%,
+  22% {
+    clip-path: polygon(0 0, 0 0, -14% 100%, 0 100%);
+  }
+  40%,
+  100% {
+    clip-path: polygon(0 0, 114% 0, 100% 100%, 0 100%);
+  }
+}
+.fx-icicles i {
+  position: absolute;
+  top: calc(100% - 1px);
+  left: calc(6% + var(--i) * 16.5%);
+  width: 7px;
+  height: calc(var(--h) * var(--len));
+  background: linear-gradient(#f0faff, #9fd4ff);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: 50% 0;
+  animation: fx-icicle var(--d) both;
+  animation-delay: calc(var(--i) * var(--d) * 0.022);
+}
+@keyframes fx-icicle {
+  0%,
+  26% {
+    transform: scaleY(0);
+  }
+  36%,
+  100% {
+    transform: scaleY(1);
+  }
+}
+.fx-crack {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.fx-crack polyline {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: bevel;
+  filter: drop-shadow(0 0 1px rgba(40, 110, 170, 0.9));
+}
+/* The crack runs across by being uncovered from the left. */
+.fx-crack {
+  animation: fx-crack var(--d) linear both;
+}
+@keyframes fx-crack {
+  0%,
+  46% {
+    clip-path: inset(-4px 100% -4px 0);
+  }
+  55%,
+  100% {
+    clip-path: inset(-4px 0 -4px 0);
+  }
+}
+.fx-shards {
+  position: absolute;
+  inset: 0 0 4px 0;
+}
+.fx-shards i {
+  position: absolute;
+  top: 8%;
+  left: calc(var(--i) * 7.2% - 1%);
+  width: calc(var(--h) * var(--w));
+  height: calc(var(--h) * 0.86);
+  background: linear-gradient(130deg, #f4fbff, #8fcbff 55%, #d9f1ff);
+  clip-path: polygon(8% 4%, 96% 22%, 62% 96%);
+  opacity: 0;
+  animation: fx-shard var(--d) both;
+}
+.fx-shards i:nth-child(3n) {
+  clip-path: polygon(40% 0, 100% 70%, 0 100%);
+}
+.fx-shards i:nth-child(3n + 1) {
+  clip-path: polygon(0 12%, 88% 0, 100% 84%, 30% 100%);
+}
+@keyframes fx-shard {
+  0%,
+  59.9% {
+    transform: none;
+    opacity: 0;
+  }
+  60% {
+    transform: none;
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
+  }
+  70% {
+    transform: translate(calc(var(--x) * 0.55), var(--u)) rotate(calc(var(--r) * 0.4));
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.5);
+  }
+  92% {
+    opacity: 0.9;
+  }
+  96%,
+  100% {
+    transform: translate(var(--x), calc(var(--h) * 4.5)) rotate(var(--r));
+    opacity: 0;
+  }
+}
+
+/* ---------- Balloons: three of them carry the row away ---------- */
+.fx-float {
+  animation: fx-float var(--d) both;
+}
+@keyframes fx-float {
+  0%,
+  42% {
+    transform: none;
+  }
+  47% {
+    transform: translateY(-3px) rotate(-1.5deg);
+  }
+  53% {
+    transform: translateY(-9px) rotate(1.5deg);
+  }
+  60% {
+    transform: translate(4px, -22px) rotate(-2deg);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.6);
+  }
+  100% {
+    transform: translate(-14px, -115vh) rotate(4deg);
+  }
+}
+.fx-balloons i {
+  --string: calc(var(--h) * 0.8);
+  position: absolute;
+  left: calc(18% + var(--i) * 32%);
+  bottom: calc(100% + var(--string));
+  width: calc(var(--h) * 1.05);
+  height: calc(var(--h) * 1.32);
+  margin-left: calc(var(--h) * -0.52);
+  border-radius: 50% 50% 50% 50% / 46% 46% 54% 54%;
+  background: radial-gradient(circle at 34% 28%, #ffd0d8, #f0506e 38%, #c02c4c);
+  /* Each balloon grows out of the spot where its string is tied to the row. */
+  transform-origin: 50% calc(100% + var(--string));
+  animation:
+    fx-inflate var(--d) both,
+    fx-sway calc(1.1s / var(--speed)) ease-in-out infinite alternate;
+  animation-delay: calc(var(--i) * var(--d) * 0.04), calc(var(--i) * -0.4s);
+}
+.fx-balloons i:nth-child(2) {
+  --string: calc(var(--h) * 1.25);
+  background: radial-gradient(circle at 34% 28%, #fff0c2, #ffb224 38%, #d88a00);
+}
+.fx-balloons i:nth-child(3) {
+  background: radial-gradient(circle at 34% 28%, #cdf4ff, #23b5d3 38%, #0d86a3);
+}
+/* The knot and the string. */
+.fx-balloons i::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: calc(100% - 1px);
+  width: 6px;
+  height: 4px;
+  margin-left: -3px;
+  background: inherit;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+.fx-balloons i::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 1px;
+  height: var(--string);
+  background: var(--gray-10);
+}
+@keyframes fx-inflate {
+  0%,
+  20% {
+    scale: 0;
+  }
+  31% {
+    scale: 1.12;
+  }
+  35%,
+  100% {
+    scale: 1;
+  }
+}
+@keyframes fx-sway {
+  from {
+    rotate: -5deg;
+  }
+  to {
+    rotate: 5deg;
+  }
+}
+
+/* ---------- Wrecking ball: swings in and knocks the row off the screen ---------- */
+.fx-pendulum {
+  --len: calc(var(--h) * 6.5);
+  position: absolute;
+  left: 13%;
+  top: calc(50% - 2px - var(--len));
+  width: 0;
+  height: var(--len);
+  transform-origin: 50% 0;
+  animation: fx-swing var(--d) both;
+}
+.fx-chain {
+  position: absolute;
+  left: -2px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  border-radius: 2px;
+  background: repeating-linear-gradient(#4c5464 0 5px, #a3acbd 5px 8px);
+}
+.fx-ball {
+  position: absolute;
+  left: calc(var(--h) * -1.1);
+  top: calc(100% - var(--h) * 1.1);
+  width: calc(var(--h) * 2.2);
+  height: calc(var(--h) * 2.2);
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #a9b1c2, #4a5263 55%, #1c2029);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+@keyframes fx-swing {
+  0%,
+  22% {
+    transform: rotate(82deg);
+    opacity: 0;
+  }
+  24% {
+    transform: rotate(82deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  41% {
+    transform: rotate(0deg);
+    animation-timing-function: cubic-bezier(0.1, 0.5, 0.4, 1);
+  }
+  56% {
+    transform: rotate(-56deg);
+    animation-timing-function: ease-in-out;
+  }
+  72% {
+    transform: rotate(14deg);
+    animation-timing-function: ease-in-out;
+  }
+  82% {
+    transform: rotate(0deg);
+    opacity: 1;
+    animation-timing-function: ease-in;
+  }
+  96%,
+  100% {
+    transform: translateY(-120vh);
+    opacity: 1;
+  }
+}
+.fx-knock {
+  animation: fx-knock var(--d) both;
+}
+@keyframes fx-knock {
+  0%,
+  40% {
+    transform: none;
+    opacity: 1;
+  }
+  41% {
+    transform: translateX(8px) rotate(-3deg);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.6, 1);
+  }
+  60% {
+    transform: translate(120vw, -26vh) rotate(470deg);
+    opacity: 1;
+  }
+  61%,
+  100% {
+    transform: translate(120vw, -26vh) rotate(470deg);
+    opacity: 0;
+  }
+}
+.fx-pow {
+  position: absolute;
+  left: calc(13% + var(--h) * 0.9);
+  top: 50%;
+  width: calc(var(--h) * 2.6);
+  height: calc(var(--h) * 2.6);
+  margin: calc(var(--h) * -1.3) 0 0 calc(var(--h) * -1.3);
+  background: radial-gradient(circle, #fff 0 22%, #ffe066 24% 60%, #ff9f1a 62%);
+  clip-path: polygon(50% 0, 60% 30%, 88% 12%, 72% 40%, 100% 50%, 72% 60%, 88% 88%, 60% 70%, 50% 100%, 40% 70%, 12% 88%, 28% 60%, 0 50%, 28% 40%, 12% 12%, 40% 30%);
+  animation: fx-pow var(--d) both;
+}
+@keyframes fx-pow {
+  0%,
+  40% {
+    transform: scale(0) rotate(-20deg);
+    opacity: 0;
+  }
+  43% {
+    transform: scale(1.25) rotate(8deg);
+    opacity: 1;
+  }
+  48% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  53%,
+  100% {
+    transform: scale(1.3) rotate(10deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- Shredder: the row feeds in at the top and leaves as strips ---------- */
+.fx-feed {
+  position: absolute;
+  inset: -8px 0 4px 0;
+  overflow: hidden;
+}
+.fx-feed > div {
+  position: absolute;
+  inset: 8px 0 0 0;
+  animation: fx-feed var(--d) linear both;
+}
+@keyframes fx-feed {
+  0%,
+  30% {
+    transform: none;
+  }
+  64%,
+  100% {
+    transform: translateY(112%);
+  }
+}
+.fx-shredder {
+  --sh: calc(var(--h) * 0.6);
+  position: absolute;
+  left: -7px;
+  right: -7px;
+  top: calc(100% - 5px);
+  height: var(--sh);
+  border-radius: 5px;
+  background: linear-gradient(#69738a, #2c313c);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 3px 6px rgba(0, 0, 0, 0.35);
+  animation:
+    fx-shredder var(--d) both,
+    fx-buzz calc(0.07s / var(--speed)) linear infinite alternate;
+}
+/* The slot, and a light that says it is running. */
+.fx-shredder::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  top: 2px;
+  height: 3px;
+  border-radius: 2px;
+  background: #07080c;
+}
+.fx-shredder::after {
+  content: '';
+  position: absolute;
+  right: 8px;
+  bottom: 3px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #46e07a;
+  box-shadow: 0 0 5px #46e07a;
+}
+@keyframes fx-shredder {
+  0%,
+  17% {
+    transform: translateY(34px);
+    opacity: 0;
+  }
+  25%,
+  86% {
+    transform: none;
+    opacity: 1;
+    animation-timing-function: ease-in;
+  }
+  98%,
+  100% {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+}
+@keyframes fx-buzz {
+  to {
+    translate: 1px 0;
+  }
+}
+.fx-strips {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% - 7px + var(--h) * 0.6);
+  height: var(--h);
+}
+.fx-strips i {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - (var(--i) + 1) * 10% + 2.5px) 0 calc(var(--i) * 10% + 2.5px));
+  transform-origin: calc(var(--i) * 10% + 5%) 0;
+  animation: fx-strip var(--d) both;
+  animation-delay: calc(var(--t) * var(--d));
+}
+.fx-strips i > div {
+  position: absolute;
+  inset: 0;
+  animation: fx-emerge var(--d) linear both;
+}
+/* Solid paper, so the strips read against whatever is behind them. */
+.fx-strips .rp-body {
+  background: color-mix(in oklab, var(--red-9) 16%, var(--color-panel-solid));
+  border-radius: 0;
+}
+@keyframes fx-emerge {
+  0%,
+  33% {
+    transform: translateY(-104%);
+  }
+  66%,
+  100% {
+    transform: none;
+  }
+}
+@keyframes fx-strip {
+  0%,
+  66% {
+    transform: none;
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  90% {
+    opacity: 1;
+  }
+  94%,
+  100% {
+    transform: translate(var(--x), 60vh) rotate(var(--r));
+    opacity: 0;
+  }
+}
+
+/* ---------- Trapdoor, redone: two doors swing open, a beat in mid-air, then the drop ---------- */
+.fx-pit {
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: calc(100% - 7px);
+  height: calc(var(--h) * 1.7);
+  border-radius: 2px 2px 10px 10px;
+  background: linear-gradient(#000, #0a0c14 60%, #1a1e2c);
+  box-shadow: inset 0 6px 10px #000;
+  transform-origin: 50% 0;
+  animation: fx-pit var(--d) both;
+}
+@keyframes fx-pit {
+  0%,
+  27% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  32%,
+  72% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  80%,
+  100% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+}
+.fx-fall {
+  position: absolute;
+  inset: -40px 0 calc(var(--h) * -1.7 + 7px) 0;
+  /* The row is cut off at the bottom of the pit, as if it has dropped out of sight. */
+  clip-path: inset(0 0 0 0);
+}
+.fx-fall > div {
+  position: absolute;
+  inset: 40px 0 auto 0;
+  height: var(--h);
+  animation: fx-fall var(--d) both;
+}
+@keyframes fx-fall {
+  0%,
+  30% {
+    transform: none;
+  }
+  /* Hanging in the air, legs still going. */
+  34% {
+    transform: translateY(-5px) rotate(-1.2deg);
+  }
+  38% {
+    transform: translateY(-5px) rotate(1.2deg);
+  }
+  42% {
+    transform: translateY(-5px) rotate(-1.2deg);
+  }
+  46% {
+    transform: translateY(-4px) rotate(0.8deg);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  62%,
+  100% {
+    transform: translateY(calc(var(--h) * 3.2)) rotate(4deg);
+  }
+}
+.fx-door {
+  position: absolute;
+  top: calc(100% - 9px);
+  width: 50%;
+  height: 6px;
+  border-radius: 2px;
+  background: linear-gradient(#c79a5e, #8b5e2f);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.fx-door-a {
+  left: 0;
+  transform-origin: 0 50%;
+  animation: fx-door-a var(--d) both;
+}
+.fx-door-b {
+  right: 0;
+  transform-origin: 100% 50%;
+  animation: fx-door-b var(--d) both;
+}
+@keyframes fx-door-a {
+  0%,
+  16% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  22%,
+  27% {
+    transform: none;
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.5);
+  }
+  31% {
+    transform: rotate(86deg) scaleX(0.3);
+  }
+  34% {
+    transform: rotate(70deg) scaleX(0.3);
+  }
+  37%,
+  70% {
+    transform: rotate(78deg) scaleX(0.3);
+    opacity: 1;
+  }
+  78%,
+  88% {
+    transform: none;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    transform: none;
+    opacity: 0;
+  }
+}
+@keyframes fx-door-b {
+  0%,
+  16% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  22%,
+  27% {
+    transform: none;
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.5);
+  }
+  31% {
+    transform: rotate(-86deg) scaleX(0.3);
+  }
+  34% {
+    transform: rotate(-70deg) scaleX(0.3);
+  }
+  37%,
+  70% {
+    transform: rotate(-78deg) scaleX(0.3);
+    opacity: 1;
+  }
+  78%,
+  88% {
+    transform: none;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    transform: none;
+    opacity: 0;
+  }
+}
+.fx-bang {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 2px);
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  font-weight: 900;
+  color: #1f1300;
+  background: var(--amber-9);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  animation: fx-bang var(--d) both;
+}
+@keyframes fx-bang {
+  0%,
+  32% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  36% {
+    transform: scale(1.3);
+    opacity: 1;
+  }
+  39%,
+  45% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  49%,
+  100% {
+    transform: scale(0.4) translateY(8px);
+    opacity: 0;
+  }
+}
+
+/* ---------- First-leg entrances: rows arrive in finishing order, the leader first ---------- */
+.rp-row[data-enter] .rp-body {
+  animation-duration: calc(0.75s / var(--speed));
+  animation-delay: calc(var(--i) * 0.2s / var(--speed));
+  animation-fill-mode: both;
+}
+.rp-row[data-enter='rise'] .rp-body {
+  animation-name: fx-enter-rise;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1.12);
+}
+@keyframes fx-enter-rise {
+  from {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+}
+.rp-row[data-enter='sides'] .rp-body {
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1.12);
+}
+.rp-row[data-enter-v='0'] .rp-body {
+  animation-name: fx-enter-left;
+}
+.rp-row[data-enter-v='1'] .rp-body {
+  animation-name: fx-enter-drop;
+  animation-timing-function: cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.rp-row[data-enter-v='2'] .rp-body {
+  animation-name: fx-enter-right;
+}
+.rp-row[data-enter-v='3'] .rp-body {
+  animation-name: fx-enter-zoom;
+}
+.rp-row[data-enter-v='4'] .rp-body {
+  animation-name: fx-enter-flip;
+}
+@keyframes fx-enter-left {
+  from {
+    transform: translateX(-110vw) rotate(-200deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+}
+@keyframes fx-enter-drop {
+  from {
+    transform: translateY(-80vh);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+}
+@keyframes fx-enter-right {
+  from {
+    transform: translateX(110vw) skewX(-28deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+}
+@keyframes fx-enter-zoom {
+  from {
+    transform: scale(5);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+@keyframes fx-enter-flip {
+  from {
+    transform: perspective(500px) translateY(60vh) rotateX(540deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-prop {
+    display: none;
+  }
+}
