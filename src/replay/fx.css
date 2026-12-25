@@ -1532,6 +1532,342 @@
   }
 }
 
+/* ---------- Mosasaurus: the row cracks into a V, everything slides into the gap, and up it comes ---------- */
+.fx-vee {
+  container-type: inline-size;
+  /* How far the middle of the V hangs below the row: half the row's width, swung down 16 degrees. */
+  --dip: 13.8cqi;
+  animation: fx-vee-shake var(--d) linear both;
+}
+@keyframes fx-vee-shake {
+  0%,
+  15.5%,
+  19.5%,
+  100% {
+    translate: 0 0;
+  }
+  16.3%,
+  17.9% {
+    translate: -2px 1px;
+  }
+  17.1%,
+  18.7% {
+    translate: 2px -1px;
+  }
+}
+.fx-vcrack {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: fx-vcrack var(--d) both;
+}
+.fx-vcrack polyline {
+  fill: none;
+  stroke: var(--gray-12);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: bevel;
+}
+@keyframes fx-vcrack {
+  0%,
+  15.8% {
+    opacity: 0;
+  }
+  16.4%,
+  19.4% {
+    opacity: 1;
+  }
+  20.5%,
+  100% {
+    opacity: 0;
+  }
+}
+.fx-vhalf {
+  position: absolute;
+  inset: 0;
+}
+/* The two halves share one jagged edge down the middle. */
+.fx-vhalf-l {
+  --dir: 1;
+  clip-path: polygon(-4% -150%, 51% -150%, 51% 0%, 49% 30%, 51.5% 55%, 48.5% 80%, 50.5% 100%, 50.5% 250%, -4% 250%);
+  transform-origin: 0 50%;
+  animation: fx-vhalf-l var(--d) both;
+}
+.fx-vhalf-r {
+  --dir: -1;
+  clip-path: polygon(104% -150%, 51% -150%, 51% 0%, 49% 30%, 51.5% 55%, 48.5% 80%, 50.5% 100%, 50.5% 250%, 104% 250%);
+  transform-origin: 100% 50%;
+  animation: fx-vhalf-r var(--d) both;
+}
+@keyframes fx-vhalf-l {
+  0%,
+  19.5% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  23.5% {
+    transform: rotate(19deg);
+  }
+  25.5% {
+    transform: rotate(14.5deg);
+  }
+  28%,
+  66% {
+    transform: rotate(16deg);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  90%,
+  100% {
+    transform: translate(-24px, 115vh) rotate(62deg);
+  }
+}
+@keyframes fx-vhalf-r {
+  0%,
+  19.5% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  23.5% {
+    transform: rotate(-19deg);
+  }
+  25.5% {
+    transform: rotate(-14.5deg);
+  }
+  28%,
+  70% {
+    transform: rotate(-16deg);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  94%,
+  100% {
+    transform: translate(24px, 115vh) rotate(-62deg);
+  }
+}
+/* Everything on a half slides down its slope and off the broken end. */
+.fx-vslide {
+  display: inline-block;
+  animation: fx-vslide var(--d) both;
+  animation-delay: calc(var(--t) * var(--d));
+}
+.rp-body > .fx-vslide {
+  display: grid;
+  place-items: center;
+}
+@keyframes fx-vslide {
+  0%,
+  26% {
+    translate: 0 0;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+  }
+  43%,
+  100% {
+    translate: calc(var(--dir) * 56cqi) 0;
+  }
+}
+/* The letters, tumbling out of the bottom of the crack and into the waiting mouth. */
+.fx-drops {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + var(--dip) - 8px);
+  width: 0;
+  height: 0;
+}
+.fx-drops i {
+  position: absolute;
+  left: -0.3em;
+  top: 0;
+  font-style: normal;
+  font-size: var(--font-size-2);
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  color: var(--gray-12);
+  scale: 0;
+  animation:
+    fx-drop var(--d) both,
+    fx-drop-out var(--d) both;
+  animation-delay: calc(var(--t) * var(--d)), 0s;
+}
+@keyframes fx-drop {
+  0%,
+  29% {
+    scale: 0;
+    translate: calc(var(--x) * 0.2) 0;
+    rotate: 0deg;
+  }
+  30% {
+    scale: 1;
+    translate: calc(var(--x) * 0.2) 0;
+    rotate: 0deg;
+    animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.7);
+  }
+  40%,
+  100% {
+    scale: 1;
+    translate: var(--x) calc(var(--h) * 1.7);
+    rotate: var(--r);
+  }
+}
+@keyframes fx-drop-out {
+  0%,
+  49.6% {
+    opacity: 1;
+  }
+  50.2%,
+  100% {
+    opacity: 0;
+  }
+}
+.fx-mosa {
+  position: absolute;
+  left: 50%;
+  /* Its open jaws come up either side of the crack, behind the two halves, so the head still fits on a phone
+     when the row is the last one on the board. */
+  top: calc(50% + var(--dip) - var(--h) * 0.9);
+  width: calc(var(--h) * 4.2);
+  margin-left: calc(var(--h) * -2.1);
+  aspect-ratio: 188 / 520;
+  overflow: visible;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+  transform-origin: 50% 30%;
+  animation: fx-mosa var(--d) both;
+}
+@keyframes fx-mosa {
+  0%,
+  33% {
+    translate: 0 120vh;
+    rotate: -5deg;
+    animation-timing-function: cubic-bezier(0.12, 0.75, 0.3, 1);
+  }
+  48% {
+    translate: 0 0;
+    rotate: 2deg;
+  }
+  53% {
+    translate: 0 5px;
+    rotate: -2deg;
+  }
+  58% {
+    translate: 0 0;
+    rotate: 0deg;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4);
+  }
+  78%,
+  100% {
+    translate: 0 125vh;
+    rotate: 6deg;
+  }
+}
+.fx-mjaw {
+  transform-box: view-box;
+  transform-origin: 80px 166px;
+}
+.fx-mjaw-a {
+  animation: fx-mjaw-a var(--d) both;
+}
+.fx-mjaw-b {
+  animation: fx-mjaw-b var(--d) both;
+}
+/* The inside of the mouth narrows to nothing as the jaws meet. */
+.fx-mmouth {
+  transform-box: view-box;
+  transform-origin: 80px 166px;
+  animation: fx-mmouth var(--d) both;
+}
+@keyframes fx-mmouth {
+  0%,
+  46% {
+    scale: 1 1;
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  50% {
+    scale: 0 1;
+  }
+  53.5% {
+    scale: 0.62 1;
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  57%,
+  100% {
+    scale: 0 1;
+  }
+}
+/* Wide open on the way up, shut on the letters, once more for luck. */
+@keyframes fx-mjaw-a {
+  0%,
+  46% {
+    rotate: -21deg;
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  50% {
+    rotate: 0deg;
+  }
+  53.5% {
+    rotate: -13deg;
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  57%,
+  100% {
+    rotate: 0deg;
+  }
+}
+@keyframes fx-mjaw-b {
+  0%,
+  46% {
+    rotate: 21deg;
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  50% {
+    rotate: 0deg;
+  }
+  53.5% {
+    rotate: 13deg;
+    animation-timing-function: cubic-bezier(0.7, 0, 1, 0.6);
+  }
+  57%,
+  100% {
+    rotate: 0deg;
+  }
+}
+.fx-chomp {
+  position: absolute;
+  left: calc(50% + var(--h) * 1.5);
+  top: calc(50% + var(--dip) + var(--h) * 0.9);
+  padding: 3px 9px 4px;
+  border-radius: 999px 999px 999px 4px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  color: #1f1300;
+  background: var(--amber-9);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transform-origin: 0 100%;
+  animation: fx-chomp var(--d) both;
+}
+@keyframes fx-chomp {
+  0%,
+  49.5% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  52% {
+    transform: scale(1.2) rotate(7deg);
+    opacity: 1;
+  }
+  54.5%,
+  60% {
+    transform: scale(1) rotate(4deg);
+    opacity: 1;
+  }
+  65%,
+  100% {
+    transform: scale(0.6) translateY(-10px);
+    opacity: 0;
+  }
+}
+
 /* ---------- First-leg entrances: rows arrive in finishing order, the leader first ---------- */
 .rp-row[data-enter] .rp-body {
   animation-duration: calc(0.75s / var(--speed));

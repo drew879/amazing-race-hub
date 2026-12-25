@@ -10,7 +10,7 @@ import './lab.css'
 
 /** A place to play any elimination gag, or the first-leg entrance, on a small board. */
 const GROUPS: { title: string; note: string; ids: Fx[] }[] = [
-  { title: 'Your ideas', note: 'The five you and Aidan came up with.', ids: ['boulder', 'monster', 'blackhole', 'fire', 'tilt'] },
+  { title: 'Your ideas', note: 'The ones you and Aidan came up with.', ids: ['mosasaur', 'boulder', 'monster', 'blackhole', 'fire', 'tilt'] },
   { title: 'Five more', note: 'Mine, built in the same spirit.', ids: ['ufo', 'ice', 'balloons', 'wreck', 'shred'] },
   { title: 'The originals', note: 'With the trapdoor rebuilt so it reads as one.', ids: ['sword', 'anvil', 'smoke', 'trapdoor'] },
 ]

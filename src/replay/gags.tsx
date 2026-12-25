@@ -16,6 +16,7 @@ export type Fx =
   | 'wreck'
   | 'shred'
   | 'trapdoor'
+  | 'mosasaur'
 
 export type Gag = {
   id: Fx
@@ -41,6 +42,12 @@ export const GAGS: Gag[] = [
   { id: 'wreck', name: 'Wrecking ball', blurb: 'A wrecking ball swings in and knocks the row off the screen.', dur: 3.6 },
   { id: 'shred', name: 'Shredder', blurb: 'The row feeds into a paper shredder and comes out in strips.', dur: 4.2 },
   { id: 'trapdoor', name: 'Trapdoor', blurb: 'Two doors swing open, the row hangs for a beat, then drops.', dur: 3.4 },
+  {
+    id: 'mosasaur',
+    name: 'Mosasaurus',
+    blurb: 'The row cracks into a V, everything slides into the gap, and a mosasaurus leaps up to gobble it all.',
+    dur: 5.4,
+  },
 ]
 export const gagOf = (id: Fx) => GAGS.find((g) => g.id === id)!
 
@@ -230,6 +237,66 @@ export function gagMarkup(fx: Fx, body: ReactNode, parts: RowParts): ReactNode {
           <span className="fx-prop fx-shredder" aria-hidden />
         </>
       )
+    case 'mosasaur': {
+      // Each half is the whole row cut down to its side of the crack, so whatever slides past the middle is gone.
+      const letters = [...parts.name]
+      const total = letters.length + 3
+      const half = (side: 'l' | 'r') => {
+        // Whatever is nearest the crack sets off first.
+        const t = (k: number) => v({ '--t': (((side === 'l' ? total - k : k) / total) * 0.05).toFixed(4) })
+        return (
+          <div className={`fx-vhalf fx-vhalf-${side}`} aria-hidden={side === 'r' || undefined}>
+            <div className="rp-body">
+              <span className="fx-vslide" style={t(0)}>
+                {parts.num}
+              </span>
+              <span className="fx-vslide" style={t(1)}>
+                {parts.thumb}
+              </span>
+              <span className="rp-name fx-letters" aria-label={parts.name}>
+                {letters.map((ch, i) => (
+                  <span key={i} className="fx-vslide" style={t(i + 2)} aria-hidden>
+                    {ch}
+                  </span>
+                ))}
+              </span>
+              <span className="fx-vslide" style={t(total)}>
+                {parts.tag}
+              </span>
+            </div>
+          </div>
+        )
+      }
+      // The same letters, tumbling out of the bottom of the crack.
+      const bits = letters.filter((ch) => ch.trim())
+      return (
+        <div className="fx-box fx-vee">
+          <Mosasaurus />
+          <span className="fx-prop fx-drops" aria-hidden>
+            {bits.map((ch, i) => (
+              <i
+                key={i}
+                style={v({
+                  '--t': ((i / bits.length) * 0.1).toFixed(4),
+                  '--x': `${Math.round((rnd(i, 3) - 0.5) * 30)}px`,
+                  '--r': `${Math.round((rnd(i, 5) - 0.5) * 560)}deg`,
+                })}
+              >
+                {ch}
+              </i>
+            ))}
+          </span>
+          {half('l')}
+          {half('r')}
+          <svg className="fx-prop fx-vcrack" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden>
+            <polyline points="51,0 49,30 51.5,55 48.5,80 50.5,100" />
+          </svg>
+          <span className="fx-prop fx-chomp" aria-hidden>
+            Chomp!
+          </span>
+        </div>
+      )
+    }
     case 'trapdoor':
       return (
         <>
@@ -298,6 +365,46 @@ function Monster() {
         </g>
       </svg>
     </span>
+  )
+}
+
+/** Seen from the side, leaping straight up: the upper jaw on the left, the lower on the right. */
+function Mosasaurus() {
+  return (
+    <svg className="fx-prop fx-mosa" viewBox="-14 0 188 520" aria-hidden>
+      {/* tail, body and flippers */}
+      <path d="M80 440C70 470 62 492 40 512C62 512 76 504 80 492C84 504 98 512 120 512C98 492 90 470 80 440Z" fill="#17495c" />
+      <path d="M22 318C2 322 -10 340 -12 360C6 356 22 346 32 334Z" fill="#17495c" />
+      <path d="M138 318C158 322 170 340 172 360C154 356 138 346 128 334Z" fill="#17495c" />
+      <path d="M36 214C6 222 -10 250 -12 282C12 272 34 256 46 236Z" fill="#1a5266" />
+      <path d="M124 214C154 222 170 250 172 282C148 272 126 256 114 236Z" fill="#1a5266" />
+      <path
+        d="M46 158C34 200 26 250 30 300C34 360 58 420 80 462C102 420 126 360 130 300C134 250 126 200 114 158Z"
+        fill="#1f6079"
+        stroke="#123c4c"
+        strokeWidth="2"
+      />
+      <path d="M64 178C56 230 56 300 64 360C68 392 74 420 80 440C86 420 92 392 96 360C104 300 104 230 96 178Z" fill="#cfeaf0" />
+      <path d="M40 220C46 226 52 228 58 226M36 262C44 270 52 272 60 270M38 306C46 314 54 316 62 314" fill="none" stroke="#123c4c" strokeWidth="3" strokeLinecap="round" />
+      {/* the inside of the mouth */}
+      <g className="fx-mmouth">
+        <path d="M80 166L38 40C62 22 98 22 122 40Z" fill="#7d1f3c" />
+        <path d="M80 160L62 70C74 62 86 62 98 70Z" fill="#e2708d" />
+      </g>
+      <g className="fx-mjaw fx-mjaw-b">
+        <path d="M80 166L80 22C90 14 100 22 102 40C106 80 110 122 112 166Z" fill="#2a7890" stroke="#123c4c" strokeWidth="2" />
+        <path d="M96 40C100 80 104 122 106 162L112 166C110 122 106 80 102 40Z" fill="#cfeaf0" />
+        <path d="M81 40L71 46L81 52ZM81 60L71 66L81 72ZM81 80L71 86L81 92ZM81 100L71 106L81 112ZM81 120L72 126L81 132Z" fill="#fff" />
+      </g>
+      <g className="fx-mjaw fx-mjaw-a">
+        <path d="M80 166L80 12C68 4 54 12 50 32C44 74 44 122 46 166Z" fill="#1f6079" stroke="#123c4c" strokeWidth="2" />
+        <path d="M79 30L90 36L79 42ZM79 50L90 56L79 62ZM79 70L90 76L79 82ZM79 90L90 96L79 102ZM79 110L89 116L79 122ZM79 130L88 135L79 140Z" fill="#fff" />
+        <circle cx="60" cy="128" r="8" fill="#ffd43b" stroke="#123c4c" strokeWidth="1.5" />
+        <ellipse cx="60" cy="128" rx="2.4" ry="6" fill="#10202a" />
+        <path d="M50 114C56 108 66 108 72 114" fill="none" stroke="#123c4c" strokeWidth="3" strokeLinecap="round" />
+        <ellipse cx="60" cy="30" rx="2.4" ry="3.6" fill="#123c4c" />
+      </g>
+    </svg>
   )
 }
 
