@@ -137,7 +137,7 @@ export function Home() {
       </Text>
       <Flex justify="center" mt="3">
         <Button variant="ghost" size="1" onClick={goLab}>
-          Elimination lab
+          Pick your elimination animations
         </Button>
       </Flex>
 

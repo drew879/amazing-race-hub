@@ -52,18 +52,20 @@ export const GAGS: Gag[] = [
 export const gagOf = (id: Fx) => GAGS.find((g) => g.id === id)!
 
 /**
- * Deals `count` gags in a random order. Every gag is used once before any comes round again,
- * and the same gag never plays twice in a row.
+ * Deals `count` gags from `pool` in a random order. Every gag in the pool is used once before any
+ * comes round again, and the same gag never plays twice in a row unless it is the only one.
+ * An empty pool means every gag there is.
  */
-export function dealGags(count: number, random: () => number = Math.random): Fx[] {
+export function dealGags(count: number, pool: readonly Fx[], random: () => number = Math.random): Fx[] {
+  const from = pool.length ? pool : GAGS.map((g) => g.id)
   const dealt: Fx[] = []
   while (dealt.length < count) {
-    const deck = GAGS.map((g) => g.id)
+    const deck = [...from]
     for (let i = deck.length - 1; i > 0; i--) {
       const j = Math.floor(random() * (i + 1))
       ;[deck[i], deck[j]] = [deck[j], deck[i]]
     }
-    if (dealt.length && deck[0] === dealt[dealt.length - 1]) [deck[0], deck[1]] = [deck[1], deck[0]]
+    if (deck.length > 1 && deck[0] === dealt[dealt.length - 1]) [deck[0], deck[1]] = [deck[1], deck[0]]
     dealt.push(...deck)
   }
   return dealt.slice(0, count)

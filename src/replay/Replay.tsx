@@ -15,6 +15,7 @@ import { GlobeScene, palettes } from './globe'
 import { replays, type ReplayData } from './data'
 import { RowView, type Fx, type Row } from './Row'
 import { dealGags, gagOf } from './gags'
+import { readPicks } from './picks'
 import './replay.css'
 
 // 'break' reshuffles the board to the order at the break in a leg that is still running.
@@ -64,7 +65,7 @@ function buildModel(data: ReplayData, teams: Team[], cut?: Cut) {
   const first = [0]
   // Keyed by leg and team: a team brought back can be eliminated a second time.
   const fxOf = new Map<string, Fx>()
-  const deck = dealGags(played.reduce((n, leg) => n + leg.out.length, 0))
+  const deck = dealGags(played.reduce((n, leg) => n + leg.out.length, 0), readPicks())
   let gags = 0
   /** Deals a gag to each team going out, and gives the beat room for the longest of them. */
   const outBeat = (k: number, out: string[]): Beat => {

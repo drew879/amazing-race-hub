@@ -1,38 +1,29 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { AnimatePresence, useMotionValue } from 'motion/react'
-import { Button, Heading, SegmentedControl, Text } from '@radix-ui/themes'
+import { Button, Heading, SegmentedControl, Switch, Text } from '@radix-ui/themes'
 import { ChevronLeftIcon, PlayIcon, StopIcon } from '@radix-ui/react-icons'
 import { teamsBySeason } from '../data'
 import { goHome } from '../lib/router'
 import { RowView, type Row } from './Row'
 import { GAGS, gagOf, type Fx } from './gags'
+import { ALL, usePicks } from './picks'
 import './lab.css'
 
-/** A place to play any elimination gag, or the first-leg entrance, on a small board. */
-const GROUPS: { title: string; note: string; ids: Fx[] }[] = [
-  { title: 'Your ideas', note: 'The ones you and Aidan came up with.', ids: ['mosasaur', 'boulder', 'monster', 'blackhole', 'fire', 'tilt'] },
-  { title: 'Five more', note: 'Mine, built in the same spirit.', ids: ['ufo', 'ice', 'balloons', 'wreck', 'shred'] },
-  { title: 'The originals', note: 'With the trapdoor rebuilt so it reads as one.', ids: ['sword', 'anvil', 'smoke', 'trapdoor'] },
-]
-const ENTRANCES = [
-  { id: 'rise', name: 'Up from the bottom', blurb: 'One at a time, first place first. This is the one the replay uses.' },
-  { id: 'sides', name: 'From all sides', blurb: 'Each team arrives its own way: spinning, dropping, skidding, zooming, flipping.' },
-] as const
-type Entrance = (typeof ENTRANCES)[number]['id']
 const SPEEDS = [0.5, 1, 2]
 const PITCH = 36
 const SIZE = 6
 
+/** Where you pick the ways a team can leave the board in your replays, and try each one on a small board. */
 export default function Lab() {
   // Six teams off the Season 17 board, in name order. The last row is the one that goes.
   const teams = useMemo(
     () => [...teamsBySeason['17']].sort((a, b) => a.name.localeCompare(b.name)).slice(0, SIZE),
     [],
   )
+  const { picks, setPicks, toggle } = usePicks()
   const [speed, setSpeed] = useState(1)
   const [fx, setFx] = useState<Fx | null>(null)
   const [gone, setGone] = useState(false)
-  const [enter, setEnter] = useState<Entrance | null>(null)
   /** Goes up whenever the board should be drawn afresh. */
   const [epoch, setEpoch] = useState(0)
   const [queue, setQueue] = useState<Fx[]>([])
@@ -49,7 +40,6 @@ export default function Lab() {
   const play = useCallback(
     (id: Fx, rest: Fx[] = []) => {
       clear()
-      setEnter(null)
       setGone(false)
       setFx(id)
       setQueue(rest)
@@ -75,17 +65,8 @@ export default function Lab() {
     setGone(false)
     setEpoch((e) => e + 1)
   }
-  const arrive = (kind: Entrance) => {
-    clear()
-    setQueue([])
-    setFx(null)
-    setGone(false)
-    setEnter(kind)
-    setEpoch((e) => e + 1)
-  }
 
   const playing = fx ? gagOf(fx) : null
-  const everything = GROUPS.flatMap((g) => g.ids)
   const style = {
     '--pitch': `${PITCH}px`,
     '--speed': speed,
@@ -102,10 +83,10 @@ export default function Lab() {
           </Button>
           <div className="season-title">
             <Heading as="h1" size="3" weight="bold">
-              Elimination lab
+              Pick your animations
             </Heading>
             <Text size="1" color="gray">
-              Every way off the board
+              For when a team goes out
             </Text>
           </div>
           <span />
@@ -113,7 +94,7 @@ export default function Lab() {
 
         <div className="lab-stage" style={style}>
           <Text as="div" size="1" weight="bold" className="lab-now" aria-live="polite">
-            {playing ? playing.name : enter ? ENTRANCES.find((e) => e.id === enter)!.name : 'Tap a gag to play it'}
+            {playing ? playing.name : 'Tap a name to watch it'}
           </Text>
           <ol className="rp-board" style={{ height: SIZE * PITCH }} aria-label="Demo standings">
             <AnimatePresence initial={false}>
@@ -123,8 +104,8 @@ export default function Lab() {
                 const row: Row = { id: team.id, place: i + 1, delta: null, status: last && fx ? 'out' : 'in', from: null }
                 return (
                   <RowView
-                    // An entrance redraws every row. A gag redraws only the row it plays on.
-                    key={`${team.id}-${enter || last ? epoch : 0}`}
+                    // Only the row the gag plays on is drawn afresh.
+                    key={`${team.id}-${last ? epoch : 0}`}
                     row={row}
                     team={team}
                     fx={last ? (fx ?? undefined) : undefined}
@@ -135,7 +116,6 @@ export default function Lab() {
                     beat={0}
                     shuffleBeat={shuffleBeat}
                     lag={0}
-                    enter={enter ?? undefined}
                   />
                 )
               })}
@@ -157,54 +137,59 @@ export default function Lab() {
               Stop
             </Button>
           ) : (
-            <Button size="1" variant="soft" onClick={() => play(everything[0], everything.slice(1))}>
+            <Button size="1" variant="soft" onClick={() => play(ALL[0], ALL.slice(1))}>
               <PlayIcon />
               Play them all
             </Button>
           )}
         </div>
 
-        {GROUPS.map((g) => (
-          <section className="lab-group" key={g.title}>
-            <Heading as="h2" size="2">
-              {g.title}
+        <section className="lab-picks">
+          <div className="lab-picks-head">
+            <Heading as="h2" size="4" aria-live="polite">
+              {picks.length} of {ALL.length} in your replays
             </Heading>
-            <Text as="p" size="1" color="gray">
-              {g.note}
-            </Text>
-            <div className="lab-list">
-              {g.ids.map((id) => {
-                const gag = gagOf(id)
-                return (
-                  <button key={id} className="lab-gag" data-on={fx === id} onClick={() => play(id)} aria-pressed={fx === id}>
-                    <span className="lab-gag-name">{gag.name}</span>
-                    <span className="lab-gag-blurb">{gag.blurb}</span>
-                  </button>
-                )
-              })}
+            <div className="lab-picks-all">
+              <Button size="2" variant="soft" disabled={picks.length === ALL.length} onClick={() => setPicks(ALL)}>
+                All on
+              </Button>
+              <Button size="2" variant="soft" color="gray" disabled={picks.length === 0} onClick={() => setPicks([])}>
+                All off
+              </Button>
             </div>
-          </section>
-        ))}
-
-        <section className="lab-group">
-          <Heading as="h2" size="2">
-            First leg: how the teams arrive
-          </Heading>
-          <Text as="p" size="1" color="gray">
-            How the board fills in at the first pit stop, in finishing order.
-          </Text>
-          <div className="lab-list">
-            {ENTRANCES.map((e) => (
-              <button key={e.id} className="lab-gag" data-on={enter === e.id} onClick={() => arrive(e.id)} aria-pressed={enter === e.id}>
-                <span className="lab-gag-name">{e.name}</span>
-                <span className="lab-gag-blurb">{e.blurb}</span>
-              </button>
-            ))}
           </div>
+          <Text as="p" size="2" color="gray" className="lab-note" aria-live="polite">
+            {picks.length === 0
+              ? `None are on, so replays will use all ${ALL.length}.`
+              : picks.length === 1
+                ? 'Every team that goes out will get this one.'
+                : 'Replays shuffle the ones that are on.'}
+          </Text>
+          <ul className="lab-list">
+            {GAGS.map((gag) => {
+              const on = picks.includes(gag.id)
+              return (
+                <li key={gag.id} className="lab-gag" data-on={on} data-playing={fx === gag.id}>
+                  <button className="lab-gag-play" onClick={() => play(gag.id)}>
+                    <PlayIcon aria-hidden />
+                    <span>
+                      <span className="lab-gag-name">{gag.name}</span>
+                      <span className="lab-gag-blurb">{gag.blurb}</span>
+                    </span>
+                  </button>
+                  {/* The whole end of the card flips the switch, not only the switch itself. */}
+                  <label className="lab-gag-switch">
+                    <Switch size="3" checked={on} onCheckedChange={() => toggle(gag.id)} aria-label={`${gag.name} in your replays`} />
+                    <span aria-hidden>{on ? 'On' : 'Off'}</span>
+                  </label>
+                </li>
+              )
+            })}
+          </ul>
         </section>
 
         <Text as="p" size="1" color="gray" align="center" className="lab-foot">
-          All {GAGS.length} gags are in the replay, dealt in a new random order each time it opens.
+          Your picks are saved on this device.
         </Text>
       </div>
     </div>

@@ -1,4 +1,4 @@
-/* The newer elimination gags, and the first-leg entrances. Each gag runs once over --d, the length of its beat.
+/* The newer elimination gags, and the first-leg entrance. Each gag runs once over --d, the length of its beat.
    Like the older ones in replay.css: a moment for the bad news to sink in, then the gag, then nothing left. */
 .rp-row {
   --h: calc(var(--pitch) - 4px);
@@ -1868,7 +1868,7 @@
   }
 }
 
-/* ---------- First-leg entrances: rows arrive in finishing order, the leader first ---------- */
+/* ---------- First-leg entrance: rows arrive in finishing order, the leader first ---------- */
 .rp-row[data-enter] .rp-body {
   animation-duration: calc(0.75s / var(--speed));
   animation-delay: calc(var(--i) * var(--stagger, 0.2s) / var(--speed));
@@ -1893,70 +1893,6 @@
   }
   to {
     transform: none;
-  }
-}
-.rp-row[data-enter='sides'] .rp-body {
-  animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1.12);
-}
-.rp-row[data-enter-v='0'] .rp-body {
-  animation-name: fx-enter-left;
-}
-.rp-row[data-enter-v='1'] .rp-body {
-  animation-name: fx-enter-drop;
-  animation-timing-function: cubic-bezier(0.3, 1.5, 0.5, 1);
-}
-.rp-row[data-enter-v='2'] .rp-body {
-  animation-name: fx-enter-right;
-}
-.rp-row[data-enter-v='3'] .rp-body {
-  animation-name: fx-enter-zoom;
-}
-.rp-row[data-enter-v='4'] .rp-body {
-  animation-name: fx-enter-flip;
-}
-@keyframes fx-enter-left {
-  from {
-    transform: translateX(-110vw) rotate(-200deg);
-    opacity: 0;
-  }
-  30% {
-    opacity: 1;
-  }
-}
-@keyframes fx-enter-drop {
-  from {
-    transform: translateY(-80vh);
-    opacity: 0;
-  }
-  30% {
-    opacity: 1;
-  }
-}
-@keyframes fx-enter-right {
-  from {
-    transform: translateX(110vw) skewX(-28deg);
-    opacity: 0;
-  }
-  30% {
-    opacity: 1;
-  }
-}
-@keyframes fx-enter-zoom {
-  from {
-    transform: scale(5);
-    opacity: 0;
-  }
-  40% {
-    opacity: 1;
-  }
-}
-@keyframes fx-enter-flip {
-  from {
-    transform: perspective(500px) translateY(60vh) rotateX(540deg);
-    opacity: 0;
-  }
-  30% {
-    opacity: 1;
   }
 }
 

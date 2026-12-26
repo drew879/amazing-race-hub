@@ -8,7 +8,7 @@ import './fx.css'
 
 export type { Fx }
 
-/** One row of the standings board, and every way a team can leave it. Shared by the replay and the gag lab. */
+/** One row of the standings board, and every way a team can leave it. Shared by the replay and the animation picker. */
 export type RowStatus = 'in' | 'out' | 'saved'
 export type Row = { id: string; place: number | null; delta: number | null; status: RowStatus; from: number | null }
 
@@ -30,7 +30,7 @@ export const RowView = memo(function RowView(props: {
   shuffleBeat: { current: number }
   lag: number
   /** How the row arrives on the board, when it should make an entrance. */
-  enter?: 'rise' | 'sides'
+  enter?: 'rise'
 }) {
   const { row, team, fx, gold, index, pitch, shuffle, lag, beat, shuffleBeat, enter } = props
   const out = row.status === 'out'
@@ -94,7 +94,6 @@ export const RowView = memo(function RowView(props: {
       }
       data-status={row.status}
       data-enter={enter}
-      data-enter-v={enter === 'sides' ? index % 5 : undefined}
       data-move={moved}
       data-fx={out ? fx : undefined}
       data-gold={gold}

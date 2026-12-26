@@ -8,7 +8,7 @@ import { Backdrop } from './components/Backdrop'
 import { Home } from './pages/Home'
 import { SeasonPage } from './pages/Season'
 
-// The gag lab is a side room, so it stays out of the first page load.
+// The animation picker is a side room, so it stays out of the first page load.
 const Lab = lazy(() => import('./replay/Lab'))
 
 export function App() {
